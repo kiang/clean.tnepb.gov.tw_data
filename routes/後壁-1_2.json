@@ -1,29 +1,41 @@
 {
     "linename": "後壁-1",
     "clearsec": "2",
-    "stop_count": 2,
+    "stop_count": 3,
     "stops": [
         {
-            "seq": "8906",
+            "seq": "6698",
             "area": "後壁區",
             "village": "後壁里",
             "caption": "後壁里129號(後壁區公所後方)",
-            "lng": 120.362617,
-            "lat": 23.366557,
+            "lng": 120.315102,
+            "lat": 23.348052,
             "task_type": "沿街",
-            "estimated_time": "16:15~16:25",
+            "estimated_time": "16:40~16:40",
             "days": "一.四.",
             "car_licence": "215-UW"
         },
         {
-            "seq": "754",
+            "seq": "984",
             "area": "後壁區",
             "village": "土溝里",
             "caption": "慧禪宮前路口",
-            "lng": 120.362617,
-            "lat": 23.366557,
+            "lng": 120.315102,
+            "lat": 23.348052,
             "task_type": "沿街",
-            "estimated_time": "17:00~17:10",
+            "estimated_time": "17:05~17:05",
+            "days": "一.四.",
+            "car_licence": "215-UW"
+        },
+        {
+            "seq": "1166",
+            "area": "後壁區",
+            "village": "後壁里",
+            "caption": "後壁里萊爾富十字路口",
+            "lng": 120.315102,
+            "lat": 23.348052,
+            "task_type": "沿街",
+            "estimated_time": "18:00~18:00",
             "days": "一.四.",
             "car_licence": "215-UW"
         }

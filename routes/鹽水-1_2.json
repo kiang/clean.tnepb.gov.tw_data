@@ -1,0 +1,163 @@
+{
+    "linename": "鹽水-1",
+    "clearsec": "2",
+    "stop_count": 13,
+    "stops": [
+        {
+            "seq": "3855",
+            "area": "鹽水區",
+            "village": "橋南里",
+            "caption": "治水路126號",
+            "lng": 120.263015,
+            "lat": 23.318973,
+            "task_type": "沿街",
+            "estimated_time": "17:01~17:01",
+            "days": "一.四.",
+            "car_licence": "KEN-3070"
+        },
+        {
+            "seq": "11355",
+            "area": "鹽水區",
+            "village": "三明里",
+            "caption": "舊營1-7號",
+            "lng": 120.263015,
+            "lat": 23.318973,
+            "task_type": "沿街",
+            "estimated_time": "17:04~17:04",
+            "days": "一.四.",
+            "car_licence": "KEN-3070"
+        },
+        {
+            "seq": "3125",
+            "area": "鹽水區",
+            "village": "文昌里",
+            "caption": "後寮73號鈺祥傢俱",
+            "lng": 120.263015,
+            "lat": 23.318973,
+            "task_type": "沿街",
+            "estimated_time": "17:06~17:06",
+            "days": "一.四.",
+            "car_licence": "KEN-3070"
+        },
+        {
+            "seq": "1736",
+            "area": "鹽水區",
+            "village": "三明里",
+            "caption": "大莊1-1邱新照鐵工廠",
+            "lng": 120.263015,
+            "lat": 23.318973,
+            "task_type": "沿街",
+            "estimated_time": "17:11~17:11",
+            "days": "一.四.",
+            "car_licence": "KEN-3070"
+        },
+        {
+            "seq": "2132",
+            "area": "鹽水區",
+            "village": "歡雅里",
+            "caption": "歡雅26號統一超商",
+            "lng": 120.263015,
+            "lat": 23.318973,
+            "task_type": "沿街",
+            "estimated_time": "17:14~17:14",
+            "days": "一.四.",
+            "car_licence": "KEN-3070"
+        },
+        {
+            "seq": "11154",
+            "area": "鹽水區",
+            "village": "歡雅里",
+            "caption": "中州寮16號",
+            "lng": 120.263015,
+            "lat": 23.318973,
+            "task_type": "沿街",
+            "estimated_time": "17:19~17:19",
+            "days": "一.四.",
+            "car_licence": "KEN-3070"
+        },
+        {
+            "seq": "6176",
+            "area": "鹽水區",
+            "village": "歡雅里",
+            "caption": "歡雅50號涼香冰菓店",
+            "lng": 120.263015,
+            "lat": 23.318973,
+            "task_type": "沿街",
+            "estimated_time": "17:27~17:27",
+            "days": "一.四.",
+            "car_licence": "KEN-3070"
+        },
+        {
+            "seq": "9051",
+            "area": "鹽水區",
+            "village": "三明里",
+            "caption": "大莊24號活動中心",
+            "lng": 120.263015,
+            "lat": 23.318973,
+            "task_type": "沿街",
+            "estimated_time": "17:32~17:32",
+            "days": "一.四.",
+            "car_licence": "KEN-3070"
+        },
+        {
+            "seq": "10370",
+            "area": "鹽水區",
+            "village": "三明里",
+            "caption": "中寮廟90號",
+            "lng": 120.263015,
+            "lat": 23.318973,
+            "task_type": "沿街",
+            "estimated_time": "17:39~17:39",
+            "days": "一.四.",
+            "car_licence": "KEN-3070"
+        },
+        {
+            "seq": "1899",
+            "area": "鹽水區",
+            "village": "三明里",
+            "caption": "舊營24-1號雜貨店",
+            "lng": 120.263015,
+            "lat": 23.318973,
+            "task_type": "沿街",
+            "estimated_time": "17:49~17:49",
+            "days": "一.四.",
+            "car_licence": "KEN-3070"
+        },
+        {
+            "seq": "4352",
+            "area": "鹽水區",
+            "village": "三明里",
+            "caption": "舊營104-8號天心療養院",
+            "lng": 120.263015,
+            "lat": 23.318973,
+            "task_type": "沿街",
+            "estimated_time": "17:51~17:51",
+            "days": "一.四.",
+            "car_licence": "KEN-3070"
+        },
+        {
+            "seq": "6401",
+            "area": "鹽水區",
+            "village": "三明里",
+            "caption": "舊營22號陳聖宮",
+            "lng": 120.263015,
+            "lat": 23.318973,
+            "task_type": "沿街",
+            "estimated_time": "17:53~17:53",
+            "days": "一.四.",
+            "car_licence": "KEN-3070"
+        },
+        {
+            "seq": "9481",
+            "area": "鹽水區",
+            "village": "三明里",
+            "caption": "舊營116號活動中心",
+            "lng": 120.263015,
+            "lat": 23.318973,
+            "task_type": "沿街",
+            "estimated_time": "17:57~17:57",
+            "days": "一.四.",
+            "car_licence": "KEN-3070"
+        }
+    ]
+}

@@ -1,0 +1,139 @@
+{
+    "linename": "麻豆-1",
+    "clearsec": "3",
+    "stop_count": 11,
+    "stops": [
+        {
+            "seq": "9147",
+            "area": "麻豆區",
+            "village": "巷口里",
+            "caption": "民族路18號前",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "18:03~18:03",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "13978",
+            "area": "麻豆區",
+            "village": "東角里",
+            "caption": "麻豆教會前",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "18:10~18:10",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "9185",
+            "area": "麻豆區",
+            "village": "清水里",
+            "caption": "清水里總榮3-6號前",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "18:18~18:18",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "3038",
+            "area": "麻豆區",
+            "village": "清水里",
+            "caption": "清水里總榮62-3號前",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "18:20~18:20",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "5776",
+            "area": "麻豆區",
+            "village": "清水里",
+            "caption": "總爺國小旁路口",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "18:30~18:30",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "8625",
+            "area": "麻豆區",
+            "village": "東角里",
+            "caption": "忠孝路天后宮對面",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "18:43~18:43",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "12566",
+            "area": "麻豆區",
+            "village": "東角里",
+            "caption": "綠的世界社區興中路251巷口",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "18:55~18:55",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "12095",
+            "area": "麻豆區",
+            "village": "寮廍里",
+            "caption": "萊爾富超商",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "19:02~19:02",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "9419",
+            "area": "麻豆區",
+            "village": "寮廍里",
+            "caption": "寮仔廍127-4號前",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "19:05~19:05",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "13984",
+            "area": "麻豆區",
+            "village": "寮廍里",
+            "caption": "芳茗冰品店前",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "19:24~19:24",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "3028",
+            "area": "麻豆區",
+            "village": "寮廍里",
+            "caption": "黃江男宅前(終點)",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "19:33~19:33",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        }
+    ]
+}

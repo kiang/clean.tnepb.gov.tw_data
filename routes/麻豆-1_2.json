@@ -1,0 +1,151 @@
+{
+    "linename": "麻豆-1",
+    "clearsec": "2",
+    "stop_count": 12,
+    "stops": [
+        {
+            "seq": "5559",
+            "area": "麻豆區",
+            "village": "東角里",
+            "caption": "三益鐘錶行興中路205號",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "16:57~16:57",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "2890",
+            "area": "麻豆區",
+            "village": "東角里",
+            "caption": "宏安電器行前",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "17:02~17:02",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "6996",
+            "area": "麻豆區",
+            "village": "巷口里",
+            "caption": "興中路167號前",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "17:05~17:05",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "9348",
+            "area": "麻豆區",
+            "village": "巷口里",
+            "caption": "全家超商前",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "17:09~17:09",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "1355",
+            "area": "麻豆區",
+            "village": "巷口里",
+            "caption": "中華電信前",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "17:14~17:14",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "5038",
+            "area": "麻豆區",
+            "village": "巷口里",
+            "caption": "示範國宅",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "17:22~17:22",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "14026",
+            "area": "麻豆區",
+            "village": "巷口里",
+            "caption": "建南街200號前",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "17:27~17:27",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "7506",
+            "area": "麻豆區",
+            "village": "巷口里",
+            "caption": "建南一街6號前",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "17:30~17:30",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "1289",
+            "area": "麻豆區",
+            "village": "巷口里",
+            "caption": "和平路3-2號前",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "17:37~17:37",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "3339",
+            "area": "麻豆區",
+            "village": "巷口里",
+            "caption": "信義路6號前",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "17:46~17:46",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "6028",
+            "area": "麻豆區",
+            "village": "巷口里",
+            "caption": "牛光千牛肉湯前",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "17:54~17:54",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        },
+        {
+            "seq": "6510",
+            "area": "麻豆區",
+            "village": "巷口里",
+            "caption": "信義路20號前",
+            "lng": 120.248467,
+            "lat": 23.204772,
+            "task_type": "沿街",
+            "estimated_time": "17:56~17:56",
+            "days": "二.六.",
+            "car_licence": "376-UT"
+        }
+    ]
+}

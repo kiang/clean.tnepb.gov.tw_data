@@ -39,7 +39,7 @@
         "linename": "中區-6",
         "clearsec": "2",
         "file": "routes/中區-6_2.json",
-        "stop_count": 36,
+        "stop_count": 33,
         "areas": [
             "中西區"
         ]
@@ -252,6 +252,24 @@
         ]
     },
     {
+        "linename": "北區-04",
+        "clearsec": "2",
+        "file": "routes/北區-04_2.json",
+        "stop_count": 37,
+        "areas": [
+            "北區"
+        ]
+    },
+    {
+        "linename": "北區-04",
+        "clearsec": "3",
+        "file": "routes/北區-04_3.json",
+        "stop_count": 26,
+        "areas": [
+            "北區"
+        ]
+    },
+    {
         "linename": "北區-06",
         "clearsec": "2",
         "file": "routes/北區-06_2.json",
@@ -327,7 +345,7 @@
         "linename": "北區-11",
         "clearsec": "2",
         "file": "routes/北區-11_2.json",
-        "stop_count": 35,
+        "stop_count": 37,
         "areas": [
             "北區"
         ]
@@ -336,7 +354,7 @@
         "linename": "北區-11",
         "clearsec": "3",
         "file": "routes/北區-11_3.json",
-        "stop_count": 22,
+        "stop_count": 23,
         "areas": [
             "北區"
         ]
@@ -363,7 +381,7 @@
         "linename": "北區-13",
         "clearsec": "2",
         "file": "routes/北區-13_2.json",
-        "stop_count": 36,
+        "stop_count": 35,
         "areas": [
             "北區"
         ]
@@ -372,7 +390,7 @@
         "linename": "北區-13",
         "clearsec": "3",
         "file": "routes/北區-13_3.json",
-        "stop_count": 24,
+        "stop_count": 22,
         "areas": [
             "北區"
         ]
@@ -435,7 +453,7 @@
         "linename": "南區-01",
         "clearsec": "2",
         "file": "routes/南區-01_2.json",
-        "stop_count": 18,
+        "stop_count": 20,
         "areas": [
             "南區"
         ]
@@ -444,7 +462,7 @@
         "linename": "南區-01",
         "clearsec": "3",
         "file": "routes/南區-01_3.json",
-        "stop_count": 19,
+        "stop_count": 21,
         "areas": [
             "南區"
         ]
@@ -471,7 +489,7 @@
         "linename": "南區-03",
         "clearsec": "2",
         "file": "routes/南區-03_2.json",
-        "stop_count": 12,
+        "stop_count": 13,
         "areas": [
             "南區"
         ]
@@ -480,7 +498,7 @@
         "linename": "南區-03",
         "clearsec": "3",
         "file": "routes/南區-03_3.json",
-        "stop_count": 19,
+        "stop_count": 20,
         "areas": [
             "南區"
         ]
@@ -525,7 +543,7 @@
         "linename": "南區-06",
         "clearsec": "2",
         "file": "routes/南區-06_2.json",
-        "stop_count": 12,
+        "stop_count": 14,
         "areas": [
             "南區"
         ]
@@ -534,7 +552,7 @@
         "linename": "南區-06",
         "clearsec": "3",
         "file": "routes/南區-06_3.json",
-        "stop_count": 14,
+        "stop_count": 15,
         "areas": [
             "南區"
         ]
@@ -543,7 +561,7 @@
         "linename": "南區-07",
         "clearsec": "2",
         "file": "routes/南區-07_2.json",
-        "stop_count": 17,
+        "stop_count": 21,
         "areas": [
             "南區"
         ]
@@ -552,7 +570,7 @@
         "linename": "南區-07",
         "clearsec": "3",
         "file": "routes/南區-07_3.json",
-        "stop_count": 18,
+        "stop_count": 21,
         "areas": [
             "南區"
         ]
@@ -570,7 +588,25 @@
         "linename": "南區-08",
         "clearsec": "3",
         "file": "routes/南區-08_3.json",
-        "stop_count": 16,
+        "stop_count": 17,
+        "areas": [
+            "南區"
+        ]
+    },
+    {
+        "linename": "南區-10",
+        "clearsec": "2",
+        "file": "routes/南區-10_2.json",
+        "stop_count": 14,
+        "areas": [
+            "南區"
+        ]
+    },
+    {
+        "linename": "南區-10",
+        "clearsec": "3",
+        "file": "routes/南區-10_3.json",
+        "stop_count": 18,
         "areas": [
             "南區"
         ]
@@ -579,7 +615,7 @@
         "linename": "南區-11",
         "clearsec": "2",
         "file": "routes/南區-11_2.json",
-        "stop_count": 18,
+        "stop_count": 19,
         "areas": [
             "南區"
         ]
@@ -588,7 +624,7 @@
         "linename": "南區-11",
         "clearsec": "3",
         "file": "routes/南區-11_3.json",
-        "stop_count": 17,
+        "stop_count": 18,
         "areas": [
             "南區"
         ]
@@ -615,7 +651,7 @@
         "linename": "南區-13",
         "clearsec": "2",
         "file": "routes/南區-13_2.json",
-        "stop_count": 16,
+        "stop_count": 17,
         "areas": [
             "南區"
         ]
@@ -624,7 +660,7 @@
         "linename": "南區-13",
         "clearsec": "3",
         "file": "routes/南區-13_3.json",
-        "stop_count": 23,
+        "stop_count": 24,
         "areas": [
             "南區"
         ]
@@ -633,7 +669,7 @@
         "linename": "南區-14",
         "clearsec": "2",
         "file": "routes/南區-14_2.json",
-        "stop_count": 16,
+        "stop_count": 18,
         "areas": [
             "南區"
         ]
@@ -642,7 +678,7 @@
         "linename": "南區-14",
         "clearsec": "3",
         "file": "routes/南區-14_3.json",
-        "stop_count": 13,
+        "stop_count": 14,
         "areas": [
             "南區"
         ]
@@ -669,7 +705,7 @@
         "linename": "南區-16",
         "clearsec": "2",
         "file": "routes/南區-16_2.json",
-        "stop_count": 15,
+        "stop_count": 16,
         "areas": [
             "南區"
         ]
@@ -678,7 +714,7 @@
         "linename": "南區-16",
         "clearsec": "3",
         "file": "routes/南區-16_3.json",
-        "stop_count": 16,
+        "stop_count": 17,
         "areas": [
             "南區"
         ]
@@ -687,7 +723,7 @@
         "linename": "南區-17",
         "clearsec": "2",
         "file": "routes/南區-17_2.json",
-        "stop_count": 11,
+        "stop_count": 12,
         "areas": [
             "南區"
         ]
@@ -696,7 +732,7 @@
         "linename": "南區-17",
         "clearsec": "3",
         "file": "routes/南區-17_3.json",
-        "stop_count": 22,
+        "stop_count": 23,
         "areas": [
             "南區"
         ]
@@ -706,6 +742,15 @@
         "clearsec": "1",
         "file": "routes/安南-日2_1.json",
         "stop_count": 18,
+        "areas": [
+            "安南區"
+        ]
+    },
+    {
+        "linename": "安南-日4",
+        "clearsec": "1",
+        "file": "routes/安南-日4_1.json",
+        "stop_count": 20,
         "areas": [
             "安南區"
         ]
@@ -786,7 +831,7 @@
         "linename": "安南08線",
         "clearsec": "2",
         "file": "routes/安南08線_2.json",
-        "stop_count": 31,
+        "stop_count": 32,
         "areas": [
             "安南區"
         ]
@@ -795,7 +840,7 @@
         "linename": "安南08線",
         "clearsec": "3",
         "file": "routes/安南08線_3.json",
-        "stop_count": 44,
+        "stop_count": 46,
         "areas": [
             "安南區"
         ]
@@ -814,6 +859,24 @@
         "clearsec": "3",
         "file": "routes/安南09線_3.json",
         "stop_count": 39,
+        "areas": [
+            "安南區"
+        ]
+    },
+    {
+        "linename": "安南10線",
+        "clearsec": "2",
+        "file": "routes/安南10線_2.json",
+        "stop_count": 22,
+        "areas": [
+            "安南區"
+        ]
+    },
+    {
+        "linename": "安南10線",
+        "clearsec": "3",
+        "file": "routes/安南10線_3.json",
+        "stop_count": 35,
         "areas": [
             "安南區"
         ]
@@ -876,7 +939,7 @@
         "linename": "安南16線",
         "clearsec": "2",
         "file": "routes/安南16線_2.json",
-        "stop_count": 39,
+        "stop_count": 41,
         "areas": [
             "安南區"
         ]
@@ -885,7 +948,7 @@
         "linename": "安南16線",
         "clearsec": "3",
         "file": "routes/安南16線_3.json",
-        "stop_count": 35,
+        "stop_count": 36,
         "areas": [
             "安南區"
         ]
@@ -894,7 +957,7 @@
         "linename": "安南17線",
         "clearsec": "2",
         "file": "routes/安南17線_2.json",
-        "stop_count": 46,
+        "stop_count": 48,
         "areas": [
             "安南區"
         ]
@@ -903,7 +966,7 @@
         "linename": "安南17線",
         "clearsec": "3",
         "file": "routes/安南17線_3.json",
-        "stop_count": 49,
+        "stop_count": 51,
         "areas": [
             "安南區"
         ]
@@ -939,7 +1002,25 @@
         "linename": "安南19線",
         "clearsec": "3",
         "file": "routes/安南19線_3.json",
-        "stop_count": 37,
+        "stop_count": 39,
+        "areas": [
+            "安南區"
+        ]
+    },
+    {
+        "linename": "安南20線",
+        "clearsec": "2",
+        "file": "routes/安南20線_2.json",
+        "stop_count": 31,
+        "areas": [
+            "安南區"
+        ]
+    },
+    {
+        "linename": "安南20線",
+        "clearsec": "3",
+        "file": "routes/安南20線_3.json",
+        "stop_count": 36,
         "areas": [
             "安南區"
         ]
@@ -993,7 +1074,7 @@
         "linename": "官田-1",
         "clearsec": "2",
         "file": "routes/官田-1_2.json",
-        "stop_count": 16,
+        "stop_count": 18,
         "areas": [
             "官田區"
         ]
@@ -1011,7 +1092,7 @@
         "linename": "官田-2",
         "clearsec": "2",
         "file": "routes/官田-2_2.json",
-        "stop_count": 19,
+        "stop_count": 16,
         "areas": [
             "官田區"
         ]
@@ -1020,7 +1101,7 @@
         "linename": "官田-2",
         "clearsec": "3",
         "file": "routes/官田-2_3.json",
-        "stop_count": 10,
+        "stop_count": 12,
         "areas": [
             "官田區"
         ]
@@ -1029,7 +1110,7 @@
         "linename": "官田-3",
         "clearsec": "2",
         "file": "routes/官田-3_2.json",
-        "stop_count": 15,
+        "stop_count": 16,
         "areas": [
             "官田區"
         ]
@@ -1038,7 +1119,7 @@
         "linename": "官田-3",
         "clearsec": "3",
         "file": "routes/官田-3_3.json",
-        "stop_count": 11,
+        "stop_count": 9,
         "areas": [
             "官田區"
         ]
@@ -1047,7 +1128,7 @@
         "linename": "官田-4",
         "clearsec": "2",
         "file": "routes/官田-4_2.json",
-        "stop_count": 12,
+        "stop_count": 14,
         "areas": [
             "官田區"
         ]
@@ -1056,7 +1137,7 @@
         "linename": "官田-4",
         "clearsec": "3",
         "file": "routes/官田-4_3.json",
-        "stop_count": 13,
+        "stop_count": 15,
         "areas": [
             "官田區"
         ]
@@ -1065,7 +1146,7 @@
         "linename": "後壁-1",
         "clearsec": "2",
         "file": "routes/後壁-1_2.json",
-        "stop_count": 2,
+        "stop_count": 3,
         "areas": [
             "後壁區"
         ]
@@ -1074,7 +1155,7 @@
         "linename": "後壁-1",
         "clearsec": "3",
         "file": "routes/後壁-1_3.json",
-        "stop_count": 4,
+        "stop_count": 5,
         "areas": [
             "後壁區"
         ]
@@ -1101,7 +1182,7 @@
         "linename": "新化-1.1(夜間)",
         "clearsec": "2",
         "file": "routes/新化-1.1(夜間)_2.json",
-        "stop_count": 17,
+        "stop_count": 18,
         "areas": [
             "新化區"
         ]
@@ -1110,7 +1191,7 @@
         "linename": "新化-1.1(夜間)",
         "clearsec": "3",
         "file": "routes/新化-1.1(夜間)_3.json",
-        "stop_count": 29,
+        "stop_count": 30,
         "areas": [
             "新化區"
         ]
@@ -1155,7 +1236,7 @@
         "linename": "新化-3.1(夜間)",
         "clearsec": "2",
         "file": "routes/新化-3.1(夜間)_2.json",
-        "stop_count": 20,
+        "stop_count": 22,
         "areas": [
             "新化區"
         ]
@@ -1164,7 +1245,7 @@
         "linename": "新化-3.1(夜間)",
         "clearsec": "3",
         "file": "routes/新化-3.1(夜間)_3.json",
-        "stop_count": 31,
+        "stop_count": 32,
         "areas": [
             "新化區"
         ]
@@ -1182,7 +1263,7 @@
         "linename": "新化-4.1(夜間)",
         "clearsec": "3",
         "file": "routes/新化-4.1(夜間)_3.json",
-        "stop_count": 21,
+        "stop_count": 22,
         "areas": [
             "新化區"
         ]
@@ -1191,7 +1272,7 @@
         "linename": "新化-5.1(夜間)",
         "clearsec": "2",
         "file": "routes/新化-5.1(夜間)_2.json",
-        "stop_count": 21,
+        "stop_count": 22,
         "areas": [
             "新化區"
         ]
@@ -1200,7 +1281,7 @@
         "linename": "新化-5.1(夜間)",
         "clearsec": "3",
         "file": "routes/新化-5.1(夜間)_3.json",
-        "stop_count": 26,
+        "stop_count": 27,
         "areas": [
             "新化區"
         ]
@@ -1209,7 +1290,7 @@
         "linename": "新化-6.1(夜間)",
         "clearsec": "2",
         "file": "routes/新化-6.1(夜間)_2.json",
-        "stop_count": 10,
+        "stop_count": 11,
         "areas": [
             "新化區"
         ]
@@ -1218,7 +1299,25 @@
         "linename": "新化-6.1(夜間)",
         "clearsec": "3",
         "file": "routes/新化-6.1(夜間)_3.json",
-        "stop_count": 26,
+        "stop_count": 27,
+        "areas": [
+            "新化區"
+        ]
+    },
+    {
+        "linename": "新化-7.1(夜間)",
+        "clearsec": "2",
+        "file": "routes/新化-7.1(夜間)_2.json",
+        "stop_count": 9,
+        "areas": [
+            "新化區"
+        ]
+    },
+    {
+        "linename": "新化-7.1(夜間)",
+        "clearsec": "3",
+        "file": "routes/新化-7.1(夜間)_3.json",
+        "stop_count": 17,
         "areas": [
             "新化區"
         ]
@@ -1407,7 +1506,7 @@
         "linename": "東區-11",
         "clearsec": "2",
         "file": "routes/東區-11_2.json",
-        "stop_count": 25,
+        "stop_count": 26,
         "areas": [
             "東區"
         ]
@@ -1416,7 +1515,7 @@
         "linename": "東區-11",
         "clearsec": "3",
         "file": "routes/東區-11_3.json",
-        "stop_count": 38,
+        "stop_count": 37,
         "areas": [
             "東區"
         ]
@@ -1623,7 +1722,7 @@
         "linename": "歸仁-2",
         "clearsec": "2",
         "file": "routes/歸仁-2_2.json",
-        "stop_count": 20,
+        "stop_count": 21,
         "areas": [
             "歸仁區"
         ]
@@ -1651,6 +1750,24 @@
         "clearsec": "3",
         "file": "routes/歸仁-3_3.json",
         "stop_count": 17,
+        "areas": [
+            "歸仁區"
+        ]
+    },
+    {
+        "linename": "歸仁-4",
+        "clearsec": "2",
+        "file": "routes/歸仁-4_2.json",
+        "stop_count": 22,
+        "areas": [
+            "歸仁區"
+        ]
+    },
+    {
+        "linename": "歸仁-4",
+        "clearsec": "3",
+        "file": "routes/歸仁-4_3.json",
+        "stop_count": 14,
         "areas": [
             "歸仁區"
         ]
@@ -1728,6 +1845,15 @@
         ]
     },
     {
+        "linename": "歸仁-日間輔助點1",
+        "clearsec": "1",
+        "file": "routes/歸仁-日間輔助點1_1.json",
+        "stop_count": 5,
+        "areas": [
+            "歸仁區"
+        ]
+    },
+    {
         "linename": "歸仁-日間輔助點2",
         "clearsec": "1",
         "file": "routes/歸仁-日間輔助點2_1.json",
@@ -1740,7 +1866,7 @@
         "linename": "永康-夜間01",
         "clearsec": "2",
         "file": "routes/永康-夜間01_2.json",
-        "stop_count": 28,
+        "stop_count": 22,
         "areas": [
             "永康區"
         ]
@@ -1749,7 +1875,7 @@
         "linename": "永康-夜間01",
         "clearsec": "3",
         "file": "routes/永康-夜間01_3.json",
-        "stop_count": 43,
+        "stop_count": 45,
         "areas": [
             "永康區"
         ]
@@ -1776,7 +1902,7 @@
         "linename": "永康-夜間06",
         "clearsec": "2",
         "file": "routes/永康-夜間06_2.json",
-        "stop_count": 39,
+        "stop_count": 40,
         "areas": [
             "永康區"
         ]
@@ -1794,7 +1920,7 @@
         "linename": "永康-夜間08",
         "clearsec": "2",
         "file": "routes/永康-夜間08_2.json",
-        "stop_count": 38,
+        "stop_count": 39,
         "areas": [
             "永康區"
         ]
@@ -1803,7 +1929,7 @@
         "linename": "永康-夜間08",
         "clearsec": "3",
         "file": "routes/永康-夜間08_3.json",
-        "stop_count": 31,
+        "stop_count": 34,
         "areas": [
             "永康區"
         ]
@@ -1812,7 +1938,7 @@
         "linename": "永康-夜間10",
         "clearsec": "2",
         "file": "routes/永康-夜間10_2.json",
-        "stop_count": 26,
+        "stop_count": 27,
         "areas": [
             "永康區"
         ]
@@ -1821,7 +1947,7 @@
         "linename": "永康-夜間10",
         "clearsec": "3",
         "file": "routes/永康-夜間10_3.json",
-        "stop_count": 31,
+        "stop_count": 32,
         "areas": [
             "永康區"
         ]
@@ -1848,7 +1974,7 @@
         "linename": "永康-夜間15",
         "clearsec": "2",
         "file": "routes/永康-夜間15_2.json",
-        "stop_count": 36,
+        "stop_count": 38,
         "areas": [
             "永康區"
         ]
@@ -1857,7 +1983,7 @@
         "linename": "永康-夜間15",
         "clearsec": "3",
         "file": "routes/永康-夜間15_3.json",
-        "stop_count": 40,
+        "stop_count": 43,
         "areas": [
             "永康區"
         ]
@@ -1893,7 +2019,7 @@
         "linename": "永康-夜間19",
         "clearsec": "3",
         "file": "routes/永康-夜間19_3.json",
-        "stop_count": 24,
+        "stop_count": 25,
         "areas": [
             "永康區"
         ]
@@ -1911,7 +2037,7 @@
         "linename": "永康-夜間22",
         "clearsec": "3",
         "file": "routes/永康-夜間22_3.json",
-        "stop_count": 22,
+        "stop_count": 23,
         "areas": [
             "永康區"
         ]
@@ -1920,7 +2046,7 @@
         "linename": "永康-夜間23",
         "clearsec": "2",
         "file": "routes/永康-夜間23_2.json",
-        "stop_count": 45,
+        "stop_count": 50,
         "areas": [
             "永康區"
         ]
@@ -1929,7 +2055,7 @@
         "linename": "永康-夜間23",
         "clearsec": "3",
         "file": "routes/永康-夜間23_3.json",
-        "stop_count": 49,
+        "stop_count": 54,
         "areas": [
             "永康區"
         ]
@@ -1938,7 +2064,7 @@
         "linename": "永康-夜間25",
         "clearsec": "2",
         "file": "routes/永康-夜間25_2.json",
-        "stop_count": 18,
+        "stop_count": 19,
         "areas": [
             "永康區"
         ]
@@ -1947,7 +2073,7 @@
         "linename": "永康-夜間25",
         "clearsec": "3",
         "file": "routes/永康-夜間25_3.json",
-        "stop_count": 34,
+        "stop_count": 36,
         "areas": [
             "永康區"
         ]
@@ -1956,7 +2082,7 @@
         "linename": "永康-夜間28",
         "clearsec": "2",
         "file": "routes/永康-夜間28_2.json",
-        "stop_count": 43,
+        "stop_count": 47,
         "areas": [
             "永康區"
         ]
@@ -1965,7 +2091,7 @@
         "linename": "永康-夜間28",
         "clearsec": "3",
         "file": "routes/永康-夜間28_3.json",
-        "stop_count": 65,
+        "stop_count": 69,
         "areas": [
             "永康區"
         ]
@@ -1992,7 +2118,7 @@
         "linename": "永康-夜間31",
         "clearsec": "2",
         "file": "routes/永康-夜間31_2.json",
-        "stop_count": 33,
+        "stop_count": 37,
         "areas": [
             "永康區"
         ]
@@ -2001,7 +2127,7 @@
         "linename": "永康-夜間31",
         "clearsec": "3",
         "file": "routes/永康-夜間31_3.json",
-        "stop_count": 48,
+        "stop_count": 50,
         "areas": [
             "永康區"
         ]
@@ -2010,7 +2136,7 @@
         "linename": "永康-夜間32",
         "clearsec": "2",
         "file": "routes/永康-夜間32_2.json",
-        "stop_count": 27,
+        "stop_count": 29,
         "areas": [
             "永康區"
         ]
@@ -2019,7 +2145,7 @@
         "linename": "永康-夜間32",
         "clearsec": "3",
         "file": "routes/永康-夜間32_3.json",
-        "stop_count": 19,
+        "stop_count": 20,
         "areas": [
             "永康區"
         ]
@@ -2037,7 +2163,7 @@
         "linename": "永康-夜間33",
         "clearsec": "3",
         "file": "routes/永康-夜間33_3.json",
-        "stop_count": 31,
+        "stop_count": 50,
         "areas": [
             "永康區"
         ]
@@ -2046,7 +2172,7 @@
         "linename": "永康-夜間35",
         "clearsec": "2",
         "file": "routes/永康-夜間35_2.json",
-        "stop_count": 20,
+        "stop_count": 22,
         "areas": [
             "永康區"
         ]
@@ -2055,7 +2181,7 @@
         "linename": "永康-夜間35",
         "clearsec": "3",
         "file": "routes/永康-夜間35_3.json",
-        "stop_count": 14,
+        "stop_count": 15,
         "areas": [
             "永康區"
         ]
@@ -2295,10 +2421,46 @@
         ]
     },
     {
+        "linename": "鹽水-1",
+        "clearsec": "2",
+        "file": "routes/鹽水-1_2.json",
+        "stop_count": 13,
+        "areas": [
+            "鹽水區"
+        ]
+    },
+    {
+        "linename": "鹽水-1",
+        "clearsec": "3",
+        "file": "routes/鹽水-1_3.json",
+        "stop_count": 20,
+        "areas": [
+            "鹽水區"
+        ]
+    },
+    {
+        "linename": "麻豆-1",
+        "clearsec": "2",
+        "file": "routes/麻豆-1_2.json",
+        "stop_count": 12,
+        "areas": [
+            "麻豆區"
+        ]
+    },
+    {
+        "linename": "麻豆-1",
+        "clearsec": "3",
+        "file": "routes/麻豆-1_3.json",
+        "stop_count": 11,
+        "areas": [
+            "麻豆區"
+        ]
+    },
+    {
         "linename": "麻豆-2",
         "clearsec": "2",
         "file": "routes/麻豆-2_2.json",
-        "stop_count": 11,
+        "stop_count": 13,
         "areas": [
             "麻豆區"
         ]
@@ -2307,7 +2469,7 @@
         "linename": "麻豆-2",
         "clearsec": "3",
         "file": "routes/麻豆-2_3.json",
-        "stop_count": 10,
+        "stop_count": 11,
         "areas": [
             "麻豆區"
         ]
@@ -2316,7 +2478,7 @@
         "linename": "麻豆-3",
         "clearsec": "2",
         "file": "routes/麻豆-3_2.json",
-        "stop_count": 8,
+        "stop_count": 9,
         "areas": [
             "麻豆區"
         ]
@@ -2325,7 +2487,7 @@
         "linename": "麻豆-3",
         "clearsec": "3",
         "file": "routes/麻豆-3_3.json",
-        "stop_count": 13,
+        "stop_count": 14,
         "areas": [
             "麻豆區"
         ]
@@ -2334,7 +2496,7 @@
         "linename": "麻豆-5",
         "clearsec": "2",
         "file": "routes/麻豆-5_2.json",
-        "stop_count": 9,
+        "stop_count": 10,
         "areas": [
             "麻豆區"
         ]
@@ -2352,7 +2514,7 @@
         "linename": "麻豆-6",
         "clearsec": "2",
         "file": "routes/麻豆-6_2.json",
-        "stop_count": 7,
+        "stop_count": 8,
         "areas": [
             "麻豆區"
         ]
@@ -2370,7 +2532,7 @@
         "linename": "麻豆-7",
         "clearsec": "2",
         "file": "routes/麻豆-7_2.json",
-        "stop_count": 7,
+        "stop_count": 8,
         "areas": [
             "麻豆區"
         ]

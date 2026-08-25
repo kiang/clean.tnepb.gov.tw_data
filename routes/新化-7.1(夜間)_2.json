@@ -1,0 +1,115 @@
+{
+    "linename": "新化-7.1(夜間)",
+    "clearsec": "2",
+    "stop_count": 9,
+    "stops": [
+        {
+            "seq": "3916",
+            "area": "新化區",
+            "village": "太平里",
+            "caption": "大德路40號",
+            "lng": 120.335563,
+            "lat": 23.029082,
+            "task_type": "沿街",
+            "estimated_time": "16:55~16:55",
+            "days": "二.六.",
+            "car_licence": "KEH-6506"
+        },
+        {
+            "seq": "557",
+            "area": "新化區",
+            "village": "唪口里",
+            "caption": "大德路182號",
+            "lng": 120.335563,
+            "lat": 23.029082,
+            "task_type": "沿街",
+            "estimated_time": "17:03~17:03",
+            "days": "二.六.",
+            "car_licence": "KEH-6506"
+        },
+        {
+            "seq": "1227",
+            "area": "新化區",
+            "village": "唪口里",
+            "caption": "唪口117號",
+            "lng": 120.335563,
+            "lat": 23.029082,
+            "task_type": "沿街",
+            "estimated_time": "17:15~17:15",
+            "days": "二.六.",
+            "car_licence": "KEH-6506"
+        },
+        {
+            "seq": "8787",
+            "area": "新化區",
+            "village": "唪口里",
+            "caption": "唪口50-1號",
+            "lng": 120.335563,
+            "lat": 23.029082,
+            "task_type": "沿街",
+            "estimated_time": "17:22~17:22",
+            "days": "二.六.",
+            "car_licence": "KEH-6506"
+        },
+        {
+            "seq": "13783",
+            "area": "新化區",
+            "village": "唪口里",
+            "caption": "唪口129號",
+            "lng": 120.335563,
+            "lat": 23.029082,
+            "task_type": "沿街",
+            "estimated_time": "17:26~17:26",
+            "days": "二.六.",
+            "car_licence": "KEH-6506"
+        },
+        {
+            "seq": "1119",
+            "area": "新化區",
+            "village": "唪口里",
+            "caption": "唪口172號",
+            "lng": 120.335563,
+            "lat": 23.029082,
+            "task_type": "沿街",
+            "estimated_time": "17:29~17:29",
+            "days": "二.六.",
+            "car_licence": "KEH-6506"
+        },
+        {
+            "seq": "13974",
+            "area": "新化區",
+            "village": "北勢里",
+            "caption": "北勢16號",
+            "lng": 120.335563,
+            "lat": 23.029082,
+            "task_type": "沿街",
+            "estimated_time": "17:38~17:38",
+            "days": "二.六.",
+            "car_licence": "KEH-6506"
+        },
+        {
+            "seq": "8215",
+            "area": "新化區",
+            "village": "北勢里",
+            "caption": "北勢活動中心",
+            "lng": 120.335563,
+            "lat": 23.029082,
+            "task_type": "沿街",
+            "estimated_time": "17:49~17:49",
+            "days": "二.六.",
+            "car_licence": "KEH-6506"
+        },
+        {
+            "seq": "7050",
+            "area": "新化區",
+            "village": "北勢里",
+            "caption": "北勢里62-10號",
+            "lng": 120.335563,
+            "lat": 23.029082,
+            "task_type": "沿街",
+            "estimated_time": "17:54~17:54",
+            "days": "二.六.",
+            "car_licence": "KEH-6506"
+        }
+    ]
+}

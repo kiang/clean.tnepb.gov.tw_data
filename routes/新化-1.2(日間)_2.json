@@ -1,0 +1,55 @@
+{
+    "linename": "新化-1.2(日間)",
+    "clearsec": "2",
+    "stop_count": 4,
+    "stops": [
+        {
+            "seq": "12138",
+            "area": "新化區",
+            "village": "護國里",
+            "caption": "信義路14巷50號",
+            "lng": 120.335525,
+            "lat": 23.029173,
+            "task_type": "沿街",
+            "estimated_time": "12:00~12:10",
+            "days": "二.五.",
+            "car_licence": "221-UW"
+        },
+        {
+            "seq": "13869",
+            "area": "新化區",
+            "village": "護國里",
+            "caption": "中山路3巷99號",
+            "lng": 120.335525,
+            "lat": 23.029173,
+            "task_type": "沿街",
+            "estimated_time": "12:04~12:14",
+            "days": "二.五.",
+            "car_licence": "221-UW"
+        },
+        {
+            "seq": "10840",
+            "area": "新化區",
+            "village": "機關學校",
+            "caption": "國小國中高中高工",
+            "lng": 120.335525,
+            "lat": 23.029173,
+            "task_type": "沿街",
+            "estimated_time": "12:25~12:35",
+            "days": "二.五.",
+            "car_licence": "221-UW"
+        },
+        {
+            "seq": "10477",
+            "area": "新化區",
+            "village": "全興里",
+            "caption": "統一社區",
+            "lng": 120.335525,
+            "lat": 23.029173,
+            "task_type": "沿街",
+            "estimated_time": "13:35~13:45",
+            "days": "二.五.",
+            "car_licence": "221-UW"
+        }
+    ]
+}

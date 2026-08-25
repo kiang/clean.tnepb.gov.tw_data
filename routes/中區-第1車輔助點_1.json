@@ -1,0 +1,115 @@
+{
+    "linename": "中區-第1車輔助點",
+    "clearsec": "1",
+    "stop_count": 9,
+    "stops": [
+        {
+            "seq": "12556",
+            "area": "中西區",
+            "village": "南門里",
+            "caption": "府前路1段、舊地方法院前",
+            "lng": 120.190127,
+            "lat": 22.997337,
+            "task_type": "沿街",
+            "estimated_time": "06:29~06:39",
+            "days": "",
+            "car_licence": "662-Y5"
+        },
+        {
+            "seq": "14114",
+            "area": "中西區",
+            "village": "郡王里",
+            "caption": "南門路159號對面(舊中廣前)",
+            "lng": 120.190127,
+            "lat": 22.997337,
+            "task_type": "沿街",
+            "estimated_time": "07:04~07:14",
+            "days": "",
+            "car_licence": "662-Y5"
+        },
+        {
+            "seq": "13270",
+            "area": "中西區",
+            "village": "郡王里",
+            "caption": "大埔街49號對面(延平郡王祠停車場入口處旁)",
+            "lng": 120.190127,
+            "lat": 22.997337,
+            "task_type": "沿街",
+            "estimated_time": "07:44~07:54",
+            "days": "",
+            "car_licence": "662-Y5"
+        },
+        {
+            "seq": "9608",
+            "area": "中西區",
+            "village": "西門里",
+            "caption": "西門路1段674號(通訊行) ",
+            "lng": 120.190127,
+            "lat": 22.997337,
+            "task_type": "沿街",
+            "estimated_time": "08:24~08:34",
+            "days": "",
+            "car_licence": "662-Y5"
+        },
+        {
+            "seq": "10302",
+            "area": "中西區",
+            "village": "南門里",
+            "caption": "忠義路1段85巷口",
+            "lng": 120.190127,
+            "lat": 22.997337,
+            "task_type": "沿街",
+            "estimated_time": "09:04~09:14",
+            "days": "",
+            "car_licence": "662-Y5"
+        },
+        {
+            "seq": "3915",
+            "area": "中西區",
+            "village": "郡王里",
+            "caption": "五妃街與南門路口(中山館前)",
+            "lng": 120.190127,
+            "lat": 22.997337,
+            "task_type": "沿街",
+            "estimated_time": "09:29~09:39",
+            "days": "",
+            "car_licence": "662-Y5"
+        },
+        {
+            "seq": "13617",
+            "area": "中西區",
+            "village": "南門里",
+            "caption": "健康路1段與忠義路1段路口",
+            "lng": 120.190127,
+            "lat": 22.997337,
+            "task_type": "沿街",
+            "estimated_time": "10:04~10:14",
+            "days": "",
+            "car_licence": "662-Y5"
+        },
+        {
+            "seq": "12841",
+            "area": "中西區",
+            "village": "小西門里",
+            "caption": "西門路1段442號旁(嘉南停車場前)",
+            "lng": 120.190127,
+            "lat": 22.997337,
+            "task_type": "沿街",
+            "estimated_time": "10:24~10:34",
+            "days": "",
+            "car_licence": "662-Y5"
+        },
+        {
+            "seq": "11514",
+            "area": "中西區",
+            "village": "南美里",
+            "caption": "民生路1段80號前",
+            "lng": 120.190127,
+            "lat": 22.997337,
+            "task_type": "沿街",
+            "estimated_time": "10:44~10:54",
+            "days": "",
+            "car_licence": "662-Y5"
+        }
+    ]
+}

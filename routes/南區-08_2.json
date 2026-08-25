@@ -1,0 +1,163 @@
+{
+    "linename": "南區-08",
+    "clearsec": "2",
+    "stop_count": 13,
+    "stops": [
+        {
+            "seq": "8585",
+            "area": "南區",
+            "village": "大林里",
+            "caption": "國民路583巷口",
+            "lng": 120.194512,
+            "lat": 22.937858,
+            "task_type": "沿街",
+            "estimated_time": "16:55~17:05",
+            "days": "一.四.",
+            "car_licence": "KER-2691"
+        },
+        {
+            "seq": "10983",
+            "area": "南區",
+            "village": "大林里",
+            "caption": "國民路567巷口",
+            "lng": 120.194512,
+            "lat": 22.937858,
+            "task_type": "沿街",
+            "estimated_time": "16:59~17:09",
+            "days": "一.四.",
+            "car_licence": "KER-2691"
+        },
+        {
+            "seq": "9134",
+            "area": "南區",
+            "village": "大林里",
+            "caption": "國民路511巷口",
+            "lng": 120.194512,
+            "lat": 22.937858,
+            "task_type": "沿街",
+            "estimated_time": "17:03~17:13",
+            "days": "一.四.",
+            "car_licence": "KER-2691"
+        },
+        {
+            "seq": "4882",
+            "area": "南區",
+            "village": "大恩里",
+            "caption": "國民路217巷口",
+            "lng": 120.194512,
+            "lat": 22.937858,
+            "task_type": "沿街",
+            "estimated_time": "17:09~17:19",
+            "days": "一.四.",
+            "car_licence": "KER-2691"
+        },
+        {
+            "seq": "8967",
+            "area": "南區",
+            "village": "大恩里",
+            "caption": "國民路165巷口",
+            "lng": 120.194512,
+            "lat": 22.937858,
+            "task_type": "沿街",
+            "estimated_time": "17:13~17:23",
+            "days": "一.四.",
+            "car_licence": "KER-2691"
+        },
+        {
+            "seq": "12578",
+            "area": "南區",
+            "village": "大恩里",
+            "caption": "國民路60巷口",
+            "lng": 120.194512,
+            "lat": 22.937858,
+            "task_type": "沿街",
+            "estimated_time": "17:20~17:30",
+            "days": "一.四.",
+            "car_licence": "KER-2691"
+        },
+        {
+            "seq": "8381",
+            "area": "南區",
+            "village": "大恩里",
+            "caption": "國民路116巷口",
+            "lng": 120.194512,
+            "lat": 22.937858,
+            "task_type": "沿街",
+            "estimated_time": "17:25~17:35",
+            "days": "一.四.",
+            "car_licence": "KER-2691"
+        },
+        {
+            "seq": "2663",
+            "area": "南區",
+            "village": "大恩里",
+            "caption": "國民路158巷口",
+            "lng": 120.194512,
+            "lat": 22.937858,
+            "task_type": "沿街",
+            "estimated_time": "17:28~17:38",
+            "days": "一.四.",
+            "car_licence": "KER-2691"
+        },
+        {
+            "seq": "68",
+            "area": "南區",
+            "village": "竹溪里",
+            "caption": "南門路341號",
+            "lng": 120.194512,
+            "lat": 22.937858,
+            "task_type": "沿街",
+            "estimated_time": "17:35~17:45",
+            "days": "一.四.",
+            "car_licence": "KER-2691"
+        },
+        {
+            "seq": "10049",
+            "area": "南區",
+            "village": "竹溪里",
+            "caption": "南門路315號前",
+            "lng": 120.194512,
+            "lat": 22.937858,
+            "task_type": "沿街",
+            "estimated_time": "17:38~17:48",
+            "days": "一.四.",
+            "car_licence": "KER-2691"
+        },
+        {
+            "seq": "13389",
+            "area": "南區",
+            "village": "竹溪里",
+            "caption": "健康路一段185號",
+            "lng": 120.194512,
+            "lat": 22.937858,
+            "task_type": "沿街",
+            "estimated_time": "17:42~17:52",
+            "days": "一.四.",
+            "car_licence": "KER-2691"
+        },
+        {
+            "seq": "1855",
+            "area": "南區",
+            "village": "竹溪里",
+            "caption": "健康路一段129號",
+            "lng": 120.194512,
+            "lat": 22.937858,
+            "task_type": "沿街",
+            "estimated_time": "17:45~17:55",
+            "days": "一.四.",
+            "car_licence": "KER-2691"
+        },
+        {
+            "seq": "10357",
+            "area": "南區",
+            "village": "新生里",
+            "caption": "大同路二段112巷(原垃圾坑邊)",
+            "lng": 120.194512,
+            "lat": 22.937858,
+            "task_type": "沿街",
+            "estimated_time": "17:50~18:00",
+            "days": "一.四.",
+            "car_licence": "KER-2691"
+        }
+    ]
+}

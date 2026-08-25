@@ -1,0 +1,139 @@
+{
+    "linename": "麻豆-2",
+    "clearsec": "2",
+    "stop_count": 11,
+    "stops": [
+        {
+            "seq": "1262",
+            "area": "麻豆區",
+            "village": "北勢里",
+            "caption": "番仔巷中華豆腐冷凍廠(起點)",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "16:47~16:57",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "6980",
+            "area": "麻豆區",
+            "village": "南勢里",
+            "caption": "福佑幼稚園關帝廟14-18號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "16:52~17:02",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "10427",
+            "area": "麻豆區",
+            "village": "井東里",
+            "caption": "麻善橋邊合味檳榔磚子井1號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "16:57~17:07",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "3609",
+            "area": "麻豆區",
+            "village": "井東里",
+            "caption": "潭墘再清巷道口磚子井98號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "17:05~17:15",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "231",
+            "area": "麻豆區",
+            "village": "井東里",
+            "caption": "清水殿井東里磚子井31-2號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "17:14~17:24",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "12573",
+            "area": "麻豆區",
+            "village": "安正里",
+            "caption": "金山巖前班1-6號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "17:21~17:31",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "1608",
+            "area": "麻豆區",
+            "village": "安正里",
+            "caption": "社仔28-6號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "17:26~17:36",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "3448",
+            "area": "麻豆區",
+            "village": "安正里",
+            "caption": "永安宮邊社區方厝寮1-5號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "17:28~17:38",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "4295",
+            "area": "麻豆區",
+            "village": "安正里",
+            "caption": "天后宮邊社區社子9-2號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "17:33~17:43",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "8727",
+            "area": "麻豆區",
+            "village": "安業里",
+            "caption": "安業里長厝前社區安業236號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "17:37~17:47",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "1093",
+            "area": "麻豆區",
+            "village": "安業里",
+            "caption": "太子宮安業123-13號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "17:50~18:00",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        }
+    ]
+}

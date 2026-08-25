@@ -1,0 +1,139 @@
+{
+    "linename": "南區-17",
+    "clearsec": "2",
+    "stop_count": 11,
+    "stops": [
+        {
+            "seq": "12082",
+            "area": "南區",
+            "village": "省躬里",
+            "caption": "灣裡路88巷13號",
+            "lng": 120.194168,
+            "lat": 22.937955,
+            "task_type": "沿街",
+            "estimated_time": "16:40~16:50",
+            "days": "一.四.",
+            "car_licence": "501-US"
+        },
+        {
+            "seq": "1246",
+            "area": "南區",
+            "village": "省躬里",
+            "caption": "灣裡路88巷44號",
+            "lng": 120.194168,
+            "lat": 22.937955,
+            "task_type": "沿街",
+            "estimated_time": "16:44~16:54",
+            "days": "一.四.",
+            "car_licence": "501-US"
+        },
+        {
+            "seq": "511",
+            "area": "南區",
+            "village": "永寧里",
+            "caption": "灣裡路88巷82號",
+            "lng": 120.194168,
+            "lat": 22.937955,
+            "task_type": "沿街",
+            "estimated_time": "16:48~16:58",
+            "days": "一.四.",
+            "car_licence": "501-US"
+        },
+        {
+            "seq": "5946",
+            "area": "南區",
+            "village": "永寧里",
+            "caption": "灣裡路88巷136號之1",
+            "lng": 120.194168,
+            "lat": 22.937955,
+            "task_type": "沿街",
+            "estimated_time": "16:53~17:03",
+            "days": "一.四.",
+            "car_licence": "501-US"
+        },
+        {
+            "seq": "9014",
+            "area": "南區",
+            "village": "永寧里",
+            "caption": "灣裡路88巷182號對面空地",
+            "lng": 120.194168,
+            "lat": 22.937955,
+            "task_type": "沿街",
+            "estimated_time": "17:00~17:10",
+            "days": "一.四.",
+            "car_licence": "501-US"
+        },
+        {
+            "seq": "9520",
+            "area": "南區",
+            "village": "松安里",
+            "caption": "灣裡路368號",
+            "lng": 120.194168,
+            "lat": 22.937955,
+            "task_type": "沿街",
+            "estimated_time": "17:09~17:19",
+            "days": "一.四.",
+            "car_licence": "501-US"
+        },
+        {
+            "seq": "13708",
+            "area": "南區",
+            "village": "佛壇里",
+            "caption": "灣裡路與興南街口",
+            "lng": 120.194168,
+            "lat": 22.937955,
+            "task_type": "沿街",
+            "estimated_time": "17:14~17:24",
+            "days": "一.四.",
+            "car_licence": "501-US"
+        },
+        {
+            "seq": "578",
+            "area": "南區",
+            "village": "佛壇里",
+            "caption": "興南街168號(超峰寺)",
+            "lng": 120.194168,
+            "lat": 22.937955,
+            "task_type": "沿街",
+            "estimated_time": "17:19~17:29",
+            "days": "一.四.",
+            "car_licence": "501-US"
+        },
+        {
+            "seq": "1152",
+            "area": "南區",
+            "village": "同安里",
+            "caption": "明興路1216號",
+            "lng": 120.194168,
+            "lat": 22.937955,
+            "task_type": "沿街",
+            "estimated_time": "17:25~17:35",
+            "days": "一.四.",
+            "car_licence": "501-US"
+        },
+        {
+            "seq": "4275",
+            "area": "南區",
+            "village": "同安里",
+            "caption": "灣裡路351巷21號(同安宮)",
+            "lng": 120.194168,
+            "lat": 22.937955,
+            "task_type": "沿街",
+            "estimated_time": "17:45~17:55",
+            "days": "一.四.",
+            "car_licence": "501-US"
+        },
+        {
+            "seq": "3006",
+            "area": "南區",
+            "village": "佛壇里",
+            "caption": "興南街55巷27弄口",
+            "lng": 120.194168,
+            "lat": 22.937955,
+            "task_type": "沿街",
+            "estimated_time": "17:49~17:59",
+            "days": "一.四.",
+            "car_licence": "501-US"
+        }
+    ]
+}

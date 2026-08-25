@@ -1,0 +1,115 @@
+{
+    "linename": "中區-第2車輔助點",
+    "clearsec": "1",
+    "stop_count": 9,
+    "stops": [
+        {
+            "seq": "12722",
+            "area": "中西區",
+            "village": "城隍里",
+            "caption": "青年路132巷口(城隍廟前)",
+            "lng": 120.204342,
+            "lat": 22.996138,
+            "task_type": "沿街",
+            "estimated_time": "06:31~06:41",
+            "days": "",
+            "car_licence": "KEA-1001"
+        },
+        {
+            "seq": "4483",
+            "area": "中西區",
+            "village": "赤崁里",
+            "caption": "民族路2段80號旁(護校旁巷口)",
+            "lng": 120.204342,
+            "lat": 22.996138,
+            "task_type": "沿街",
+            "estimated_time": "07:01~07:11",
+            "days": "",
+            "car_licence": "KEA-1001"
+        },
+        {
+            "seq": "5701",
+            "area": "中西區",
+            "village": "赤崁里",
+            "caption": "民族路2段317巷口對面(赤崁停車場前)",
+            "lng": 120.204342,
+            "lat": 22.996138,
+            "task_type": "沿街",
+            "estimated_time": "07:41~07:51",
+            "days": "",
+            "car_licence": "KEA-1001"
+        },
+        {
+            "seq": "1581",
+            "area": "中西區",
+            "village": "永華里",
+            "caption": "開山路61號旁",
+            "lng": 120.204342,
+            "lat": 22.996138,
+            "task_type": "沿街",
+            "estimated_time": "08:21~08:31",
+            "days": "",
+            "car_licence": "KEA-1001"
+        },
+        {
+            "seq": "6661",
+            "area": "中西區",
+            "village": "城隍里",
+            "caption": "府前路1段與萬昌街口",
+            "lng": 120.204342,
+            "lat": 22.996138,
+            "task_type": "沿街",
+            "estimated_time": "08:56~09:06",
+            "days": "",
+            "car_licence": "KEA-1001"
+        },
+        {
+            "seq": "12639",
+            "area": "中西區",
+            "village": "城隍里",
+            "caption": "中山路76號",
+            "lng": 120.204342,
+            "lat": 22.996138,
+            "task_type": "沿街",
+            "estimated_time": "09:36~09:46",
+            "days": "",
+            "car_licence": "KEA-1001"
+        },
+        {
+            "seq": "13",
+            "area": "中西區",
+            "village": "城隍里",
+            "caption": "青年路7號前",
+            "lng": 120.204342,
+            "lat": 22.996138,
+            "task_type": "沿街",
+            "estimated_time": "10:06~10:16",
+            "days": "",
+            "car_licence": "KEA-1001"
+        },
+        {
+            "seq": "8939",
+            "area": "中西區",
+            "village": "赤崁里",
+            "caption": "中山路台南醫院大門旁",
+            "lng": 120.204342,
+            "lat": 22.996138,
+            "task_type": "沿街",
+            "estimated_time": "10:21~10:31",
+            "days": "",
+            "car_licence": "KEA-1001"
+        },
+        {
+            "seq": "12261",
+            "area": "中西區",
+            "village": "赤崁里",
+            "caption": "民族路2段132號前",
+            "lng": 120.204342,
+            "lat": 22.996138,
+            "task_type": "沿街",
+            "estimated_time": "10:41~10:51",
+            "days": "",
+            "car_licence": "KEA-1001"
+        }
+    ]
+}

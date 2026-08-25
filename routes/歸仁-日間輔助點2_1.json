@@ -1,0 +1,31 @@
+{
+    "linename": "歸仁-日間輔助點2",
+    "clearsec": "1",
+    "stop_count": 2,
+    "stops": [
+        {
+            "seq": "727",
+            "area": "歸仁區",
+            "village": "許厝里",
+            "caption": "文化中心(信義南路方向)",
+            "lng": 120.296043,
+            "lat": 22.972772,
+            "task_type": "沿街",
+            "estimated_time": "07:01~07:11",
+            "days": "一.二.四.六.",
+            "car_licence": "087-UT"
+        },
+        {
+            "seq": "10288",
+            "area": "歸仁區",
+            "village": "南興里",
+            "caption": "歸南北極殿",
+            "lng": 120.296043,
+            "lat": 22.972772,
+            "task_type": "沿街",
+            "estimated_time": "08:16~08:26",
+            "days": "一.二.四.六.",
+            "car_licence": "087-UT"
+        }
+    ]
+}

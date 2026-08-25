@@ -1,0 +1,91 @@
+{
+    "linename": "麻豆-6",
+    "clearsec": "2",
+    "stop_count": 7,
+    "stops": [
+        {
+            "seq": "3733",
+            "area": "麻豆區",
+            "village": "大埕里",
+            "caption": "王萬法宅前 大埕66號",
+            "lng": 120.248337,
+            "lat": 23.204802,
+            "task_type": "沿街",
+            "estimated_time": "16:55~17:05",
+            "days": "二.六.",
+            "car_licence": "AAQ-061"
+        },
+        {
+            "seq": "10655",
+            "area": "麻豆區",
+            "village": "油車里",
+            "caption": "市召會路口自助洗車旁",
+            "lng": 120.248337,
+            "lat": 23.204802,
+            "task_type": "沿街",
+            "estimated_time": "17:04~17:14",
+            "days": "二.六.",
+            "car_licence": "AAQ-061"
+        },
+        {
+            "seq": "12558",
+            "area": "麻豆區",
+            "village": "油車里",
+            "caption": "太子宮",
+            "lng": 120.248337,
+            "lat": 23.204802,
+            "task_type": "沿街",
+            "estimated_time": "17:06~17:16",
+            "days": "二.六.",
+            "car_licence": "AAQ-061"
+        },
+        {
+            "seq": "198",
+            "area": "麻豆區",
+            "village": "油車里",
+            "caption": "仁厚宮前",
+            "lng": 120.248337,
+            "lat": 23.204802,
+            "task_type": "沿街",
+            "estimated_time": "17:23~17:33",
+            "days": "二.六.",
+            "car_licence": "AAQ-061"
+        },
+        {
+            "seq": "3973",
+            "area": "麻豆區",
+            "village": "油車里",
+            "caption": "明昌鋁門窗巷口",
+            "lng": 120.248337,
+            "lat": 23.204802,
+            "task_type": "沿街",
+            "estimated_time": "17:30~17:40",
+            "days": "二.六.",
+            "car_licence": "AAQ-061"
+        },
+        {
+            "seq": "165",
+            "area": "麻豆區",
+            "village": "大埕里",
+            "caption": "大同街腳踏車店",
+            "lng": 120.248337,
+            "lat": 23.204802,
+            "task_type": "沿街",
+            "estimated_time": "17:40~17:50",
+            "days": "二.六.",
+            "car_licence": "AAQ-061"
+        },
+        {
+            "seq": "1702",
+            "area": "麻豆區",
+            "village": "大埕里",
+            "caption": "平安宮",
+            "lng": 120.248337,
+            "lat": 23.204802,
+            "task_type": "沿街",
+            "estimated_time": "17:47~17:57",
+            "days": "二.六.",
+            "car_licence": "AAQ-061"
+        }
+    ]
+}

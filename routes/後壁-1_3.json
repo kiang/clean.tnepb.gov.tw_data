@@ -1,0 +1,55 @@
+{
+    "linename": "後壁-1",
+    "clearsec": "3",
+    "stop_count": 4,
+    "stops": [
+        {
+            "seq": "3075",
+            "area": "後壁區",
+            "village": "後壁區",
+            "caption": "後壁里302號黎明江山社區",
+            "lng": 120.362617,
+            "lat": 23.366557,
+            "task_type": "沿街",
+            "estimated_time": "18:25~18:35",
+            "days": "一.四.",
+            "car_licence": "215-UW"
+        },
+        {
+            "seq": "10702",
+            "area": "後壁區",
+            "village": "嘉苳里",
+            "caption": "嘉苳里4號(泰安宮前)",
+            "lng": 120.362617,
+            "lat": 23.366557,
+            "task_type": "沿街",
+            "estimated_time": "18:40~18:50",
+            "days": "一.四.",
+            "car_licence": "215-UW"
+        },
+        {
+            "seq": "13527",
+            "area": "後壁區",
+            "village": "嘉苳里",
+            "caption": "嘉苳里58-6號(公館社區)",
+            "lng": 120.362617,
+            "lat": 23.366557,
+            "task_type": "沿街",
+            "estimated_time": "18:50~19:00",
+            "days": "一.四.",
+            "car_licence": "215-UW"
+        },
+        {
+            "seq": "2022",
+            "area": "後壁區",
+            "village": "嘉苳里",
+            "caption": "嘉苳里124-42號",
+            "lng": 120.362617,
+            "lat": 23.366557,
+            "task_type": "沿街",
+            "estimated_time": "19:05~19:15",
+            "days": "一.四.",
+            "car_licence": "215-UW"
+        }
+    ]
+}

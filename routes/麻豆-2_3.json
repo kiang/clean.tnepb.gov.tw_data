@@ -1,0 +1,127 @@
+{
+    "linename": "麻豆-2",
+    "clearsec": "3",
+    "stop_count": 10,
+    "stops": [
+        {
+            "seq": "6522",
+            "area": "麻豆區",
+            "village": "安業里",
+            "caption": "太陽宮東溪州1-24號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "18:03~18:13",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "4316",
+            "area": "麻豆區",
+            "village": "謝厝寮里",
+            "caption": "社區前謝安里45-15號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "18:05~18:15",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "7270",
+            "area": "麻豆區",
+            "village": "謝厝寮里",
+            "caption": "肉油工廠謝厝寮125號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "18:08~18:18",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "10296",
+            "area": "麻豆區",
+            "village": "謝厝寮里",
+            "caption": "紀安宮溪底社區謝厝寮44-31號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "18:14~18:24",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "2218",
+            "area": "麻豆區",
+            "village": "謝厝寮里",
+            "caption": "小龍道士壇謝厝寮207-1號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "18:20~18:30",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "5430",
+            "area": "麻豆區",
+            "village": "安正里",
+            "caption": "龍鬢沙發前社區方厝寮38-1號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "18:29~18:39",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "7630",
+            "area": "麻豆區",
+            "village": "安正里",
+            "caption": "安正里長宅前廍地7-1號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "18:31~18:41",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "2072",
+            "area": "麻豆區",
+            "village": "麻口里",
+            "caption": "番仔寮1-5號(終點)A點",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "18:36~18:46",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "5468",
+            "area": "麻豆區",
+            "village": "港尾里",
+            "caption": "大地莊園守衛室門口客子寮116號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "18:53~19:03",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        },
+        {
+            "seq": "10585",
+            "area": "麻豆區",
+            "village": "北勢里",
+            "caption": "四角村落北勢寮66號",
+            "lng": 120.24858,
+            "lat": 23.204958,
+            "task_type": "沿街",
+            "estimated_time": "19:18~19:28",
+            "days": "一.四.",
+            "car_licence": "372-UT"
+        }
+    ]
+}

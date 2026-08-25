@@ -1,0 +1,91 @@
+{
+    "linename": "麻豆-7",
+    "clearsec": "2",
+    "stop_count": 7,
+    "stops": [
+        {
+            "seq": "8493",
+            "area": "麻豆區",
+            "village": "大埕里",
+            "caption": "五叉路阿華鵝肉",
+            "lng": 120.248068,
+            "lat": 23.204817,
+            "task_type": "沿街",
+            "estimated_time": "16:49~16:59",
+            "days": "二.六.",
+            "car_licence": "373-UT"
+        },
+        {
+            "seq": "4193",
+            "area": "麻豆區",
+            "village": "大埕里",
+            "caption": "林眼科",
+            "lng": 120.248068,
+            "lat": 23.204817,
+            "task_type": "沿街",
+            "estimated_time": "16:55~17:05",
+            "days": "二.六.",
+            "car_licence": "373-UT"
+        },
+        {
+            "seq": "3998",
+            "area": "麻豆區",
+            "village": "巷口里",
+            "caption": "北極殿",
+            "lng": 120.248068,
+            "lat": 23.204817,
+            "task_type": "沿街",
+            "estimated_time": "17:01~17:11",
+            "days": "二.六.",
+            "car_licence": "373-UT"
+        },
+        {
+            "seq": "7516",
+            "area": "麻豆區",
+            "village": "巷口里",
+            "caption": "老人活動中心",
+            "lng": 120.248068,
+            "lat": 23.204817,
+            "task_type": "沿街",
+            "estimated_time": "17:07~17:17",
+            "days": "二.六.",
+            "car_licence": "373-UT"
+        },
+        {
+            "seq": "8053",
+            "area": "麻豆區",
+            "village": "晉江里",
+            "caption": "柯厝巷",
+            "lng": 120.248068,
+            "lat": 23.204817,
+            "task_type": "沿街",
+            "estimated_time": "17:25~17:35",
+            "days": "二.六.",
+            "car_licence": "373-UT"
+        },
+        {
+            "seq": "7418",
+            "area": "麻豆區",
+            "village": "東角里",
+            "caption": "全家福大樓",
+            "lng": 120.248068,
+            "lat": 23.204817,
+            "task_type": "沿街",
+            "estimated_time": "17:36~17:46",
+            "days": "二.六.",
+            "car_licence": "373-UT"
+        },
+        {
+            "seq": "13645",
+            "area": "麻豆區",
+            "village": "東角里",
+            "caption": "一口萬水餃",
+            "lng": 120.248068,
+            "lat": 23.204817,
+            "task_type": "沿街",
+            "estimated_time": "17:48~17:58",
+            "days": "二.六.",
+            "car_licence": "373-UT"
+        }
+    ]
+}

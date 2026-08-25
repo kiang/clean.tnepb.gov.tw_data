@@ -1,0 +1,163 @@
+{
+    "linename": "南區-12",
+    "clearsec": "2",
+    "stop_count": 13,
+    "stops": [
+        {
+            "seq": "683",
+            "area": "南區",
+            "village": "府南里",
+            "caption": "大成路二段177巷16號",
+            "lng": 120.195457,
+            "lat": 22.965362,
+            "task_type": "沿街",
+            "estimated_time": "16:35~16:45",
+            "days": "二.六.",
+            "car_licence": "507-US"
+        },
+        {
+            "seq": "10945",
+            "area": "南區",
+            "village": "府南里",
+            "caption": "大成路二段177巷54號",
+            "lng": 120.195457,
+            "lat": 22.965362,
+            "task_type": "沿街",
+            "estimated_time": "16:40~16:50",
+            "days": "二.六.",
+            "car_licence": "507-US"
+        },
+        {
+            "seq": "7539",
+            "area": "南區",
+            "village": "府南里",
+            "caption": "大成路二段143巷35號",
+            "lng": 120.195457,
+            "lat": 22.965362,
+            "task_type": "沿街",
+            "estimated_time": "16:43~16:53",
+            "days": "二.六.",
+            "car_licence": "507-US"
+        },
+        {
+            "seq": "6148",
+            "area": "南區",
+            "village": "府南里",
+            "caption": "大成路二段177巷39號",
+            "lng": 120.195457,
+            "lat": 22.965362,
+            "task_type": "沿街",
+            "estimated_time": "16:46~16:56",
+            "days": "二.六.",
+            "car_licence": "507-US"
+        },
+        {
+            "seq": "7977",
+            "area": "南區",
+            "village": "府南里",
+            "caption": "大成路二段81巷43弄口",
+            "lng": 120.195457,
+            "lat": 22.965362,
+            "task_type": "沿街",
+            "estimated_time": "16:50~17:00",
+            "days": "二.六.",
+            "car_licence": "507-US"
+        },
+        {
+            "seq": "12256",
+            "area": "南區",
+            "village": "府南里",
+            "caption": "金華路一段484巷99弄84號",
+            "lng": 120.195457,
+            "lat": 22.965362,
+            "task_type": "沿街",
+            "estimated_time": "16:54~17:04",
+            "days": "二.六.",
+            "car_licence": "507-US"
+        },
+        {
+            "seq": "11848",
+            "area": "南區",
+            "village": "府南里",
+            "caption": "金華路一段484巷99弄31號",
+            "lng": 120.195457,
+            "lat": 22.965362,
+            "task_type": "沿街",
+            "estimated_time": "16:57~17:07",
+            "days": "二.六.",
+            "car_licence": "507-US"
+        },
+        {
+            "seq": "3676",
+            "area": "南區",
+            "village": "府南里",
+            "caption": "金華路一段484巷99弄1號對面",
+            "lng": 120.195457,
+            "lat": 22.965362,
+            "task_type": "沿街",
+            "estimated_time": "17:00~17:10",
+            "days": "二.六.",
+            "car_licence": "507-US"
+        },
+        {
+            "seq": "5641",
+            "area": "南區",
+            "village": "府南里",
+            "caption": "金華路一段484巷217弄口",
+            "lng": 120.195457,
+            "lat": 22.965362,
+            "task_type": "沿街",
+            "estimated_time": "17:04~17:14",
+            "days": "二.六.",
+            "car_licence": "507-US"
+        },
+        {
+            "seq": "11963",
+            "area": "南區",
+            "village": "府南里",
+            "caption": "金華路一段484巷183弄口",
+            "lng": 120.195457,
+            "lat": 22.965362,
+            "task_type": "沿街",
+            "estimated_time": "17:08~17:18",
+            "days": "二.六.",
+            "car_licence": "507-US"
+        },
+        {
+            "seq": "12360",
+            "area": "南區",
+            "village": "府南里",
+            "caption": "金華路一段484巷151弄口",
+            "lng": 120.195457,
+            "lat": 22.965362,
+            "task_type": "沿街",
+            "estimated_time": "17:11~17:21",
+            "days": "二.六.",
+            "car_licence": "507-US"
+        },
+        {
+            "seq": "8023",
+            "area": "南區",
+            "village": "府南里",
+            "caption": "金華路一段484巷71弄口",
+            "lng": 120.195457,
+            "lat": 22.965362,
+            "task_type": "沿街",
+            "estimated_time": "17:14~17:24",
+            "days": "二.六.",
+            "car_licence": "507-US"
+        },
+        {
+            "seq": "6229",
+            "area": "南區",
+            "village": "府南里",
+            "caption": "金華路一段484巷37弄口",
+            "lng": 120.195457,
+            "lat": 22.965362,
+            "task_type": "沿街",
+            "estimated_time": "17:19~17:29",
+            "days": "二.六.",
+            "car_licence": "507-US"
+        }
+    ]
+}

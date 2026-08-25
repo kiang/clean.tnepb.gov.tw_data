@@ -1,0 +1,163 @@
+{
+    "linename": "南區-14",
+    "clearsec": "3",
+    "stop_count": 13,
+    "stops": [
+        {
+            "seq": "3171",
+            "area": "南區",
+            "village": "開南里",
+            "caption": "新建路63巷口",
+            "lng": 120.194548,
+            "lat": 22.93765,
+            "task_type": "沿街",
+            "estimated_time": "20:10~20:20",
+            "days": "二.六.",
+            "car_licence": "770-N3"
+        },
+        {
+            "seq": "13188",
+            "area": "南區",
+            "village": "開南里",
+            "caption": "新建路57巷口",
+            "lng": 120.194548,
+            "lat": 22.93765,
+            "task_type": "沿街",
+            "estimated_time": "20:16~20:26",
+            "days": "二.六.",
+            "car_licence": "770-N3"
+        },
+        {
+            "seq": "9688",
+            "area": "南區",
+            "village": "開南里",
+            "caption": "新建路51巷口",
+            "lng": 120.194548,
+            "lat": 22.93765,
+            "task_type": "沿街",
+            "estimated_time": "20:21~20:31",
+            "days": "二.六.",
+            "car_licence": "770-N3"
+        },
+        {
+            "seq": "2271",
+            "area": "南區",
+            "village": "開南里",
+            "caption": "新建路37巷口",
+            "lng": 120.194548,
+            "lat": 22.93765,
+            "task_type": "沿街",
+            "estimated_time": "20:26~20:36",
+            "days": "二.六.",
+            "car_licence": "770-N3"
+        },
+        {
+            "seq": "4252",
+            "area": "南區",
+            "village": "開南里",
+            "caption": "新建路37巷中段",
+            "lng": 120.194548,
+            "lat": 22.93765,
+            "task_type": "沿街",
+            "estimated_time": "20:30~20:40",
+            "days": "二.六.",
+            "car_licence": "770-N3"
+        },
+        {
+            "seq": "7178",
+            "area": "南區",
+            "village": "開南里",
+            "caption": "新建路37巷尾段",
+            "lng": 120.194548,
+            "lat": 22.93765,
+            "task_type": "沿街",
+            "estimated_time": "20:33~20:43",
+            "days": "二.六.",
+            "car_licence": "770-N3"
+        },
+        {
+            "seq": "7674",
+            "area": "南區",
+            "village": "光明里",
+            "caption": "新建路27巷口",
+            "lng": 120.194548,
+            "lat": 22.93765,
+            "task_type": "沿街",
+            "estimated_time": "20:36~20:46",
+            "days": "二.六.",
+            "car_licence": "770-N3"
+        },
+        {
+            "seq": "6082",
+            "area": "南區",
+            "village": "光明里",
+            "caption": "新建路19巷口",
+            "lng": 120.194548,
+            "lat": 22.93765,
+            "task_type": "沿街",
+            "estimated_time": "20:41~20:51",
+            "days": "二.六.",
+            "car_licence": "770-N3"
+        },
+        {
+            "seq": "7594",
+            "area": "南區",
+            "village": "光明里",
+            "caption": "新建路15巷口",
+            "lng": 120.194548,
+            "lat": 22.93765,
+            "task_type": "沿街",
+            "estimated_time": "20:46~20:56",
+            "days": "二.六.",
+            "car_licence": "770-N3"
+        },
+        {
+            "seq": "902",
+            "area": "南區",
+            "village": "光明里",
+            "caption": "新興路539號",
+            "lng": 120.194548,
+            "lat": 22.93765,
+            "task_type": "沿街",
+            "estimated_time": "20:50~21:00",
+            "days": "二.六.",
+            "car_licence": "770-N3"
+        },
+        {
+            "seq": "2172",
+            "area": "南區",
+            "village": "光明里",
+            "caption": "新興路533巷27號",
+            "lng": 120.194548,
+            "lat": 22.93765,
+            "task_type": "沿街",
+            "estimated_time": "20:52~21:02",
+            "days": "二.六.",
+            "car_licence": "770-N3"
+        },
+        {
+            "seq": "5243",
+            "area": "南區",
+            "village": "光明里",
+            "caption": "新興路533巷59號",
+            "lng": 120.194548,
+            "lat": 22.93765,
+            "task_type": "沿街",
+            "estimated_time": "20:56~21:06",
+            "days": "二.六.",
+            "car_licence": "770-N3"
+        },
+        {
+            "seq": "8651",
+            "area": "南區",
+            "village": "光明里",
+            "caption": "新建路21巷尾",
+            "lng": 120.194548,
+            "lat": 22.93765,
+            "task_type": "沿街",
+            "estimated_time": "20:59~21:09",
+            "days": "二.六.",
+            "car_licence": "770-N3"
+        }
+    ]
+}

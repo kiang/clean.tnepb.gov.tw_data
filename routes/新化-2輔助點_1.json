@@ -1,0 +1,55 @@
+{
+    "linename": "新化-2輔助點",
+    "clearsec": "1",
+    "stop_count": 4,
+    "stops": [
+        {
+            "seq": "11906",
+            "area": "新化區",
+            "village": "護國里",
+            "caption": "新化青果市場(停車場)",
+            "lng": 120.335717,
+            "lat": 23.027037,
+            "task_type": "沿街",
+            "estimated_time": "07:10~07:20",
+            "days": "一.二.四.五.六.",
+            "car_licence": "211-UT"
+        },
+        {
+            "seq": "10081",
+            "area": "新化區",
+            "village": "協興里",
+            "caption": "忠孝路園環",
+            "lng": 120.335717,
+            "lat": 23.027037,
+            "task_type": "沿街",
+            "estimated_time": "07:45~07:55",
+            "days": "一.二.四.五.六.",
+            "car_licence": "211-UT"
+        },
+        {
+            "seq": "9866",
+            "area": "新化區",
+            "village": "那拔里",
+            "caption": "潭頂路十字路口",
+            "lng": 120.335717,
+            "lat": 23.027037,
+            "task_type": "沿街",
+            "estimated_time": "08:30~08:40",
+            "days": "一.二.四.五.六.",
+            "car_licence": "211-UT"
+        },
+        {
+            "seq": "2439",
+            "area": "新化區",
+            "village": "那拔里",
+            "caption": "那拔里廟前(清水宮)",
+            "lng": 120.335717,
+            "lat": 23.027037,
+            "task_type": "沿街",
+            "estimated_time": "08:45~08:55",
+            "days": "一.二.四.五.六.",
+            "car_licence": "211-UT"
+        }
+    ]
+}

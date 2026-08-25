@@ -1,0 +1,67 @@
+{
+    "linename": "後壁-4",
+    "clearsec": "3",
+    "stop_count": 5,
+    "stops": [
+        {
+            "seq": "13878",
+            "area": "後壁區",
+            "village": "長安里",
+            "caption": "長安里烏樹195之2號(農場)",
+            "lng": 120.352928,
+            "lat": 23.338232,
+            "task_type": "沿街",
+            "estimated_time": "17:56~18:06",
+            "days": "一.四.",
+            "car_licence": "429-VG"
+        },
+        {
+            "seq": "5789",
+            "area": "後壁區",
+            "village": "福安里",
+            "caption": "福安里12-4號巷口",
+            "lng": 120.352928,
+            "lat": 23.338232,
+            "task_type": "沿街",
+            "estimated_time": "18:01~18:11",
+            "days": "一.四.",
+            "car_licence": "429-VG"
+        },
+        {
+            "seq": "4650",
+            "area": "後壁區",
+            "village": "福安里",
+            "caption": "福安里77-2號水果店",
+            "lng": 120.352928,
+            "lat": 23.338232,
+            "task_type": "沿街",
+            "estimated_time": "18:15~18:25",
+            "days": "一.四.",
+            "car_licence": "429-VG"
+        },
+        {
+            "seq": "10863",
+            "area": "後壁區",
+            "village": "福安里",
+            "caption": "福安里200號7-11便利商店長榮社區",
+            "lng": 120.352928,
+            "lat": 23.338232,
+            "task_type": "沿街",
+            "estimated_time": "18:29~18:39",
+            "days": "一.四.",
+            "car_licence": "429-VG"
+        },
+        {
+            "seq": "10148",
+            "area": "後壁區",
+            "village": "竹新里(新厝)",
+            "caption": "竹新里17-8號新厝",
+            "lng": 120.352928,
+            "lat": 23.338232,
+            "task_type": "沿街",
+            "estimated_time": "18:46~18:56",
+            "days": "一.四.",
+            "car_licence": "429-VG"
+        }
+    ]
+}

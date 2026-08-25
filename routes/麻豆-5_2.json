@@ -1,0 +1,115 @@
+{
+    "linename": "麻豆-5",
+    "clearsec": "2",
+    "stop_count": 9,
+    "stops": [
+        {
+            "seq": "12482",
+            "area": "麻豆區",
+            "village": "北勢里",
+            "caption": "北勢里石車宮廟(起點)",
+            "lng": 120.247772,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "16:47~16:57",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "26",
+            "area": "麻豆區",
+            "village": "北勢里",
+            "caption": "過港路林三寶宅後",
+            "lng": 120.247772,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "16:51~17:01",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "6503",
+            "area": "麻豆區",
+            "village": "埤頭里",
+            "caption": "麻佳路入苓仔林",
+            "lng": 120.247772,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "17:02~17:12",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "8856",
+            "area": "麻豆區",
+            "village": "埤頭里",
+            "caption": "普庵寺前",
+            "lng": 120.247772,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "17:11~17:21",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "12843",
+            "area": "麻豆區",
+            "village": "埤頭里",
+            "caption": "普天宮邊巷道",
+            "lng": 120.247772,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "17:20~17:30",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "555",
+            "area": "麻豆區",
+            "village": "埤頭里",
+            "caption": "佳里興大道 蔥仔寮13-10號",
+            "lng": 120.247772,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "17:27~17:37",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "2632",
+            "area": "麻豆區",
+            "village": "海埔里",
+            "caption": "蔥仔寮震安宮前",
+            "lng": 120.247772,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "17:31~17:41",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "11823",
+            "area": "麻豆區",
+            "village": "海埔里",
+            "caption": "信安宮前",
+            "lng": 120.247772,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "17:39~17:49",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "10443",
+            "area": "麻豆區",
+            "village": "海埔里",
+            "caption": "莊禮寮中山堂旁巷道",
+            "lng": 120.247772,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "17:44~17:54",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        }
+    ]
+}

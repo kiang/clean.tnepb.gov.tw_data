@@ -1,0 +1,55 @@
+{
+    "linename": "新化-2輔助點",
+    "clearsec": "2",
+    "stop_count": 4,
+    "stops": [
+        {
+            "seq": "4266",
+            "area": "新化區",
+            "village": "豐榮里",
+            "caption": "大智路309號(週一、六)水廠(週二、五)",
+            "lng": 120.335717,
+            "lat": 23.027037,
+            "task_type": "沿街",
+            "estimated_time": "12:10~12:20",
+            "days": "一.二.四.五.六.",
+            "car_licence": "211-UT"
+        },
+        {
+            "seq": "3792",
+            "area": "新化區",
+            "village": "東榮里",
+            "caption": "武德殿",
+            "lng": 120.335717,
+            "lat": 23.027037,
+            "task_type": "沿街",
+            "estimated_time": "12:45~12:55",
+            "days": "一.二.四.五.六.",
+            "car_licence": "211-UT"
+        },
+        {
+            "seq": "13471",
+            "area": "新化區",
+            "village": "武安里",
+            "caption": "大同街86號(公有零售市場)",
+            "lng": 120.335717,
+            "lat": 23.027037,
+            "task_type": "沿街",
+            "estimated_time": "12:55~13:05",
+            "days": "一.二.四.五.六.",
+            "car_licence": "211-UT"
+        },
+        {
+            "seq": "11889",
+            "area": "新化區",
+            "village": "知義里",
+            "caption": "飛彈基地(木架山營區)",
+            "lng": 120.335717,
+            "lat": 23.027037,
+            "task_type": "沿街",
+            "estimated_time": "13:45~13:55",
+            "days": "一.二.四.五.六.",
+            "car_licence": "211-UT"
+        }
+    ]
+}

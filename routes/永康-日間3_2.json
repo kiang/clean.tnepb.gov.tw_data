@@ -1,0 +1,103 @@
+{
+    "linename": "永康-日間3",
+    "clearsec": "2",
+    "stop_count": 8,
+    "stops": [
+        {
+            "seq": "11570",
+            "area": "永康區",
+            "village": "塩洲里",
+            "caption": "正南二街86巷口",
+            "lng": 120.271575,
+            "lat": 23.053465,
+            "task_type": "沿街",
+            "estimated_time": "12:01~12:11",
+            "days": "一.四.五.",
+            "car_licence": "009-UT"
+        },
+        {
+            "seq": "9607",
+            "area": "永康區",
+            "village": "塩洲里",
+            "caption": "國聖街293巷口",
+            "lng": 120.271575,
+            "lat": 23.053465,
+            "task_type": "沿街",
+            "estimated_time": "12:05~12:15",
+            "days": "一.四.五.",
+            "car_licence": "009-UT"
+        },
+        {
+            "seq": "13468",
+            "area": "永康區",
+            "village": "塩洲里",
+            "caption": "洲尾街72-3號",
+            "lng": 120.271575,
+            "lat": 23.053465,
+            "task_type": "沿街",
+            "estimated_time": "12:06~12:16",
+            "days": "一.四.五.",
+            "car_licence": "009-UT"
+        },
+        {
+            "seq": "1003",
+            "area": "永康區",
+            "village": "蔦菘里",
+            "caption": "蔦松三街",
+            "lng": 120.271575,
+            "lat": 23.053465,
+            "task_type": "沿街",
+            "estimated_time": "12:20~12:30",
+            "days": "一.四.五.",
+            "car_licence": "009-UT"
+        },
+        {
+            "seq": "6863",
+            "area": "永康區",
+            "village": "三民里",
+            "caption": "正北三路91巷7號",
+            "lng": 120.271575,
+            "lat": 23.053465,
+            "task_type": "沿街",
+            "estimated_time": "12:23~12:33",
+            "days": "一.四.五.",
+            "car_licence": "009-UT"
+        },
+        {
+            "seq": "7488",
+            "area": "永康區",
+            "village": "三民里",
+            "caption": "正北三路132號",
+            "lng": 120.271575,
+            "lat": 23.053465,
+            "task_type": "沿街",
+            "estimated_time": "12:24~12:34",
+            "days": "一.四.五.",
+            "car_licence": "009-UT"
+        },
+        {
+            "seq": "12173",
+            "area": "永康區",
+            "village": "三民里",
+            "caption": "正北三路146號",
+            "lng": 120.271575,
+            "lat": 23.053465,
+            "task_type": "沿街",
+            "estimated_time": "12:26~12:36",
+            "days": "一.四.五.",
+            "car_licence": "009-UT"
+        },
+        {
+            "seq": "13045",
+            "area": "永康區",
+            "village": "三民里",
+            "caption": "正北一路136巷",
+            "lng": 120.271575,
+            "lat": 23.053465,
+            "task_type": "沿街",
+            "estimated_time": "12:27~12:37",
+            "days": "一.四.五.",
+            "car_licence": "009-UT"
+        }
+    ]
+}

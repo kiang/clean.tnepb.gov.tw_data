@@ -1,0 +1,103 @@
+{
+    "linename": "麻豆-3",
+    "clearsec": "2",
+    "stop_count": 8,
+    "stops": [
+        {
+            "seq": "974",
+            "area": "麻豆區",
+            "village": "新興里",
+            "caption": "喬英大樓前(起點)",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "16:53~17:03",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "11369",
+            "area": "麻豆區",
+            "village": "新興里",
+            "caption": "中山路與三民路口",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "17:03~17:13",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "13764",
+            "area": "麻豆區",
+            "village": "新興里",
+            "caption": "興華街10號",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "17:08~17:18",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "1047",
+            "area": "麻豆區",
+            "village": "新興里",
+            "caption": "光復路護濟宮前",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "17:13~17:23",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "4398",
+            "area": "麻豆區",
+            "village": "新興里",
+            "caption": "中山路建發家具前",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "17:17~17:27",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "7330",
+            "area": "麻豆區",
+            "village": "新興里",
+            "caption": "圓環阿蘭二店",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "17:25~17:35",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "8303",
+            "area": "麻豆區",
+            "village": "興農里",
+            "caption": "心欣幼稚園",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "17:43~17:53",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "13626",
+            "area": "麻豆區",
+            "village": "興農里",
+            "caption": "前興農里長宅對面",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "17:47~17:57",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        }
+    ]
+}

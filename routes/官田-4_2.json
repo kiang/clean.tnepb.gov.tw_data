@@ -1,0 +1,151 @@
+{
+    "linename": "官田-4",
+    "clearsec": "2",
+    "stop_count": 12,
+    "stops": [
+        {
+            "seq": "8100",
+            "area": "官田區",
+            "village": "隆田里",
+            "caption": "全福超市 (中山路二段隆西街1號)",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "16:40~16:50",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "10773",
+            "area": "官田區",
+            "village": "東西庄里",
+            "caption": "西庄139-27號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "16:50~17:00",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "3933",
+            "area": "官田區",
+            "village": "東西庄里",
+            "caption": "西庄130號 (惠安宮)",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "16:55~17:05",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "364",
+            "area": "官田區",
+            "village": "東西庄里",
+            "caption": "西庄125-2號 (活動中心)",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "17:03~17:13",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "8182",
+            "area": "官田區",
+            "village": "東西庄里",
+            "caption": "西庄4-22號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "17:13~17:23",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "13512",
+            "area": "官田區",
+            "village": "東西庄里",
+            "caption": "西庄152-10號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "17:17~17:27",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "1122",
+            "area": "官田區",
+            "village": "東西庄里",
+            "caption": "西庄29-4號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "17:21~17:31",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "7618",
+            "area": "官田區",
+            "village": "東西庄里",
+            "caption": "瓦瑤3-3號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "17:25~17:35",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "1033",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "拔子林85-4號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "17:37~17:47",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "2780",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "拔子林68號 (派出所後面)",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "17:41~17:51",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "6184",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "拔子林29-1號 (活動中心)",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "17:44~17:54",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "7776",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "拔子林73-5號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "17:50~18:00",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        }
+    ]
+}

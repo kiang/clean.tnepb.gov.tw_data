@@ -1,0 +1,151 @@
+{
+    "linename": "南區-06",
+    "clearsec": "2",
+    "stop_count": 12,
+    "stops": [
+        {
+            "seq": "11076",
+            "area": "南區",
+            "village": "南都里",
+            "caption": "南區區公所內",
+            "lng": 120.19445,
+            "lat": 22.937668,
+            "task_type": "沿街",
+            "estimated_time": "16:48~16:58",
+            "days": "一.四.",
+            "car_licence": "489-N3"
+        },
+        {
+            "seq": "1845",
+            "area": "南區",
+            "village": "南都里",
+            "caption": "明興路88巷口",
+            "lng": 120.19445,
+            "lat": 22.937668,
+            "task_type": "沿街",
+            "estimated_time": "16:50~17:00",
+            "days": "一.四.",
+            "car_licence": "489-N3"
+        },
+        {
+            "seq": "4251",
+            "area": "南區",
+            "village": "建南里",
+            "caption": "明興路119巷1-3號",
+            "lng": 120.19445,
+            "lat": 22.937668,
+            "task_type": "沿街",
+            "estimated_time": "16:55~17:05",
+            "days": "一.四.",
+            "car_licence": "489-N3"
+        },
+        {
+            "seq": "5204",
+            "area": "南區",
+            "village": "建南里",
+            "caption": "明興路95號",
+            "lng": 120.19445,
+            "lat": 22.937668,
+            "task_type": "沿街",
+            "estimated_time": "17:01~17:11",
+            "days": "一.四.",
+            "car_licence": "489-N3"
+        },
+        {
+            "seq": "6585",
+            "area": "南區",
+            "village": "建南里",
+            "caption": "興隆路251號前",
+            "lng": 120.19445,
+            "lat": 22.937668,
+            "task_type": "沿街",
+            "estimated_time": "17:05~17:15",
+            "days": "一.四.",
+            "car_licence": "489-N3"
+        },
+        {
+            "seq": "12524",
+            "area": "南區",
+            "village": "建南里",
+            "caption": "興隆路199號前",
+            "lng": 120.19445,
+            "lat": 22.937668,
+            "task_type": "沿街",
+            "estimated_time": "17:11~17:21",
+            "days": "一.四.",
+            "car_licence": "489-N3"
+        },
+        {
+            "seq": "67",
+            "area": "南區",
+            "village": "建南里",
+            "caption": "中華南路二段233巷36弄口",
+            "lng": 120.19445,
+            "lat": 22.937668,
+            "task_type": "沿街",
+            "estimated_time": "17:15~17:25",
+            "days": "一.四.",
+            "car_licence": "489-N3"
+        },
+        {
+            "seq": "11402",
+            "area": "南區",
+            "village": "建南里",
+            "caption": "中華南路二段233巷19號",
+            "lng": 120.19445,
+            "lat": 22.937668,
+            "task_type": "沿街",
+            "estimated_time": "17:19~17:29",
+            "days": "一.四.",
+            "car_licence": "489-N3"
+        },
+        {
+            "seq": "6878",
+            "area": "南區",
+            "village": "建南里",
+            "caption": "中華南路二段185巷口",
+            "lng": 120.19445,
+            "lat": 22.937668,
+            "task_type": "沿街",
+            "estimated_time": "17:25~17:35",
+            "days": "一.四.",
+            "car_licence": "489-N3"
+        },
+        {
+            "seq": "4198",
+            "area": "南區",
+            "village": "建南里",
+            "caption": "中華南路二段103號前",
+            "lng": 120.19445,
+            "lat": 22.937668,
+            "task_type": "沿街",
+            "estimated_time": "17:30~17:40",
+            "days": "一.四.",
+            "car_licence": "489-N3"
+        },
+        {
+            "seq": "11487",
+            "area": "南區",
+            "village": "建南里",
+            "caption": "永成路二段855號",
+            "lng": 120.19445,
+            "lat": 22.937668,
+            "task_type": "沿街",
+            "estimated_time": "17:39~17:49",
+            "days": "一.四.",
+            "car_licence": "489-N3"
+        },
+        {
+            "seq": "3051",
+            "area": "南區",
+            "village": "建南里",
+            "caption": "中華南路二段53巷92號前",
+            "lng": 120.19445,
+            "lat": 22.937668,
+            "task_type": "沿街",
+            "estimated_time": "17:46~17:56",
+            "days": "一.四.",
+            "car_licence": "489-N3"
+        }
+    ]
+}

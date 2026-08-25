@@ -1,0 +1,127 @@
+{
+    "linename": "官田-2",
+    "clearsec": "3",
+    "stop_count": 10,
+    "stops": [
+        {
+            "seq": "3874",
+            "area": "官田區",
+            "village": "二鎮里",
+            "caption": "工社中街17號",
+            "lng": 120.31575,
+            "lat": 23.200647,
+            "task_type": "沿街",
+            "estimated_time": "18:03~18:13",
+            "days": "二.四.六.",
+            "car_licence": "KEH-0538"
+        },
+        {
+            "seq": "8134",
+            "area": "官田區",
+            "village": "二鎮里",
+            "caption": "二鎮71號",
+            "lng": 120.31575,
+            "lat": 23.200647,
+            "task_type": "沿街",
+            "estimated_time": "18:31~18:41",
+            "days": "二.四.六.",
+            "car_licence": "KEH-0538"
+        },
+        {
+            "seq": "11084",
+            "area": "官田區",
+            "village": "二鎮里",
+            "caption": "鎮中路1-21號",
+            "lng": 120.31575,
+            "lat": 23.200647,
+            "task_type": "沿街",
+            "estimated_time": "18:36~18:46",
+            "days": "二.四.六.",
+            "car_licence": "KEH-0538"
+        },
+        {
+            "seq": "11561",
+            "area": "官田區",
+            "village": "二鎮里",
+            "caption": "二鎮110-5號",
+            "lng": 120.31575,
+            "lat": 23.200647,
+            "task_type": "沿街",
+            "estimated_time": "18:39~18:49",
+            "days": "二.四.六.",
+            "car_licence": "KEH-0538"
+        },
+        {
+            "seq": "7586",
+            "area": "官田區",
+            "village": "二鎮里",
+            "caption": "二鎮87-9號",
+            "lng": 120.31575,
+            "lat": 23.200647,
+            "task_type": "沿街",
+            "estimated_time": "18:40~18:50",
+            "days": "二.四.六.",
+            "car_licence": "KEH-0538"
+        },
+        {
+            "seq": "1968",
+            "area": "官田區",
+            "village": "二鎮里",
+            "caption": "二鎮4-5號",
+            "lng": 120.31575,
+            "lat": 23.200647,
+            "task_type": "沿街",
+            "estimated_time": "18:48~18:58",
+            "days": "二.四.六.",
+            "car_licence": "KEH-0538"
+        },
+        {
+            "seq": "8446",
+            "area": "官田區",
+            "village": "二鎮里",
+            "caption": "二鎮111-56號",
+            "lng": 120.31575,
+            "lat": 23.200647,
+            "task_type": "沿街",
+            "estimated_time": "18:51~19:01",
+            "days": "二.四.六.",
+            "car_licence": "KEH-0538"
+        },
+        {
+            "seq": "12597",
+            "area": "官田區",
+            "village": "二鎮里",
+            "caption": "二鎮96-2號",
+            "lng": 120.31575,
+            "lat": 23.200647,
+            "task_type": "沿街",
+            "estimated_time": "18:53~19:03",
+            "days": "二.四.六.",
+            "car_licence": "KEH-0538"
+        },
+        {
+            "seq": "126",
+            "area": "官田區",
+            "village": "二鎮里",
+            "caption": "二鎮103號",
+            "lng": 120.31575,
+            "lat": 23.200647,
+            "task_type": "沿街",
+            "estimated_time": "18:55~19:05",
+            "days": "二.四.六.",
+            "car_licence": "KEH-0538"
+        },
+        {
+            "seq": "4957",
+            "area": "官田區",
+            "village": "二鎮里",
+            "caption": "程泰5-1號",
+            "lng": 120.31575,
+            "lat": 23.200647,
+            "task_type": "沿街",
+            "estimated_time": "19:00~19:10",
+            "days": "二.四.六.",
+            "car_licence": "KEH-0538"
+        }
+    ]
+}

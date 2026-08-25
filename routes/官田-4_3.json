@@ -1,0 +1,163 @@
+{
+    "linename": "官田-4",
+    "clearsec": "3",
+    "stop_count": 13,
+    "stops": [
+        {
+            "seq": "2588",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "三塊厝3-1號 (84橋下)",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "18:17~18:27",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "5458",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "三塊厝72號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "18:19~18:29",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "11414",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "三塊厝68-12號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "18:21~18:31",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "13761",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "三塊厝89號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "18:23~18:33",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "645",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "三塊厝43號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "18:25~18:35",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "5967",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "三塊厝295號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "18:31~18:41",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "7326",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "三塊厝7-66號 (加油站)",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "18:40~18:50",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "7684",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "渡子頭92-11號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "18:46~18:56",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "5707",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "渡子頭20號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "18:56~19:06",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "3832",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "渡子頭81號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "19:01~19:11",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "8068",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "渡子頭225號 (水門)",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "19:05~19:15",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "11237",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "三塊厝65-11號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "19:08~19:18",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        },
+        {
+            "seq": "12699",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "三塊厝67-13號",
+            "lng": 120.319802,
+            "lat": 23.196475,
+            "task_type": "沿街",
+            "estimated_time": "19:10~19:20",
+            "days": "二.四.六.",
+            "car_licence": "KET-3009"
+        }
+    ]
+}

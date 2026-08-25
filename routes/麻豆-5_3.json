@@ -1,0 +1,151 @@
+{
+    "linename": "麻豆-5",
+    "clearsec": "3",
+    "stop_count": 12,
+    "stops": [
+        {
+            "seq": "11500",
+            "area": "麻豆區",
+            "village": "港尾里",
+            "caption": "潮音寺邊",
+            "lng": 120.247778,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "18:06~18:16",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "4255",
+            "area": "麻豆區",
+            "village": "港尾里",
+            "caption": "謝正宮旁巷道",
+            "lng": 120.247778,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "18:14~18:24",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "10138",
+            "area": "麻豆區",
+            "village": "港尾里",
+            "caption": "姓陳寮保玄宮前",
+            "lng": 120.247778,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "18:22~18:32",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "3441",
+            "area": "麻豆區",
+            "village": "海埔里",
+            "caption": "海埔歡迎門  埤子尾23-10號",
+            "lng": 120.247778,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "18:25~18:35",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "2073",
+            "area": "麻豆區",
+            "village": "海埔里",
+            "caption": "埤子尾6號",
+            "lng": 120.247778,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "18:32~18:42",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "2496",
+            "area": "麻豆區",
+            "village": "海埔里",
+            "caption": "池王府廟前",
+            "lng": 120.247778,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "18:41~18:51",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "5489",
+            "area": "麻豆區",
+            "village": "海埔里",
+            "caption": "海埔43-15號",
+            "lng": 120.247778,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "18:46~18:56",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "9112",
+            "area": "麻豆區",
+            "village": "海埔里",
+            "caption": "大山里長宅前",
+            "lng": 120.247778,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "19:00~19:10",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "13894",
+            "area": "麻豆區",
+            "village": "海埔里",
+            "caption": "大山國小後邊販厝",
+            "lng": 120.247778,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "19:06~19:16",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "13383",
+            "area": "麻豆區",
+            "village": "埤頭里",
+            "caption": "永安宮廟前",
+            "lng": 120.247778,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "19:10~19:20",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "48",
+            "area": "麻豆區",
+            "village": "北勢里",
+            "caption": "西平寮西安宮前",
+            "lng": 120.247778,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "19:27~19:37",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        },
+        {
+            "seq": "7816",
+            "area": "麻豆區",
+            "village": "北勢里",
+            "caption": "北勢國小(終點) 北勢里10號",
+            "lng": 120.247778,
+            "lat": 23.204682,
+            "task_type": "沿街",
+            "estimated_time": "19:35~19:45",
+            "days": "一.四.",
+            "car_licence": "375-UT"
+        }
+    ]
+}

@@ -1,0 +1,151 @@
+{
+    "linename": "南區-03",
+    "clearsec": "2",
+    "stop_count": 12,
+    "stops": [
+        {
+            "seq": "5985",
+            "area": "南區",
+            "village": "新昌里",
+            "caption": "國華街169號",
+            "lng": 120.194512,
+            "lat": 22.937625,
+            "task_type": "沿街",
+            "estimated_time": "16:55~17:05",
+            "days": "一.四.",
+            "car_licence": "463-N3"
+        },
+        {
+            "seq": "6193",
+            "area": "南區",
+            "village": "新昌里",
+            "caption": "府緯街與國華街口",
+            "lng": 120.194512,
+            "lat": 22.937625,
+            "task_type": "沿街",
+            "estimated_time": "17:05~17:15",
+            "days": "一.四.",
+            "car_licence": "463-N3"
+        },
+        {
+            "seq": "5605",
+            "area": "南區",
+            "village": "新昌里",
+            "caption": "大德街141巷與府緯街交叉口",
+            "lng": 120.194512,
+            "lat": 22.937625,
+            "task_type": "沿街",
+            "estimated_time": "17:10~17:20",
+            "days": "一.四.",
+            "car_licence": "463-N3"
+        },
+        {
+            "seq": "9152",
+            "area": "南區",
+            "village": "新昌里",
+            "caption": "建安宮廟前",
+            "lng": 120.194512,
+            "lat": 22.937625,
+            "task_type": "沿街",
+            "estimated_time": "17:17~17:27",
+            "days": "一.四.",
+            "car_licence": "463-N3"
+        },
+        {
+            "seq": "13891",
+            "area": "南區",
+            "village": "廣州里",
+            "caption": "建南路與福吉一街交叉口",
+            "lng": 120.194512,
+            "lat": 22.937625,
+            "task_type": "沿街",
+            "estimated_time": "17:23~17:33",
+            "days": "一.四.",
+            "car_licence": "463-N3"
+        },
+        {
+            "seq": "5974",
+            "area": "南區",
+            "village": "廣州里",
+            "caption": "福吉二街46號邊",
+            "lng": 120.194512,
+            "lat": 22.937625,
+            "task_type": "沿街",
+            "estimated_time": "17:27~17:37",
+            "days": "一.四.",
+            "car_licence": "463-N3"
+        },
+        {
+            "seq": "13268",
+            "area": "南區",
+            "village": "廣州里",
+            "caption": "福吉二街與福吉路口",
+            "lng": 120.194512,
+            "lat": 22.937625,
+            "task_type": "沿街",
+            "estimated_time": "17:31~17:41",
+            "days": "一.四.",
+            "car_licence": "463-N3"
+        },
+        {
+            "seq": "9980",
+            "area": "南區",
+            "village": "廣州里",
+            "caption": "福吉三街48號邊",
+            "lng": 120.194512,
+            "lat": 22.937625,
+            "task_type": "沿街",
+            "estimated_time": "17:36~17:46",
+            "days": "一.四.",
+            "car_licence": "463-N3"
+        },
+        {
+            "seq": "3714",
+            "area": "南區",
+            "village": "廣州里",
+            "caption": "福吉四街78號邊",
+            "lng": 120.194512,
+            "lat": 22.937625,
+            "task_type": "沿街",
+            "estimated_time": "17:39~17:49",
+            "days": "一.四.",
+            "car_licence": "463-N3"
+        },
+        {
+            "seq": "5683",
+            "area": "南區",
+            "village": "廣州里",
+            "caption": "福吉四街47巷口",
+            "lng": 120.194512,
+            "lat": 22.937625,
+            "task_type": "沿街",
+            "estimated_time": "17:43~17:53",
+            "days": "一.四.",
+            "car_licence": "463-N3"
+        },
+        {
+            "seq": "8096",
+            "area": "南區",
+            "village": "廣州里",
+            "caption": "福吉四街與福吉路口",
+            "lng": 120.194512,
+            "lat": 22.937625,
+            "task_type": "沿街",
+            "estimated_time": "17:46~17:56",
+            "days": "一.四.",
+            "car_licence": "463-N3"
+        },
+        {
+            "seq": "9468",
+            "area": "南區",
+            "village": "廣州里",
+            "caption": "福吉路64號前",
+            "lng": 120.194512,
+            "lat": 22.937625,
+            "task_type": "沿街",
+            "estimated_time": "17:49~17:59",
+            "days": "一.四.",
+            "car_licence": "463-N3"
+        }
+    ]
+}

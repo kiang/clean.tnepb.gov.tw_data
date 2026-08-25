@@ -1,0 +1,103 @@
+{
+    "linename": "官田-1",
+    "clearsec": "3",
+    "stop_count": 8,
+    "stops": [
+        {
+            "seq": "662",
+            "area": "官田區",
+            "village": "隆本里",
+            "caption": "勝利路48巷22號",
+            "lng": 120.318207,
+            "lat": 23.194313,
+            "task_type": "沿街",
+            "estimated_time": "18:20~18:30",
+            "days": "二.四.六.",
+            "car_licence": "KER-2161"
+        },
+        {
+            "seq": "5863",
+            "area": "官田區",
+            "village": "隆本里",
+            "caption": "中山路二段60號",
+            "lng": 120.318207,
+            "lat": 23.194313,
+            "task_type": "沿街",
+            "estimated_time": "18:28~18:38",
+            "days": "二.四.六.",
+            "car_licence": "KER-2161"
+        },
+        {
+            "seq": "13169",
+            "area": "官田區",
+            "village": "隆本里",
+            "caption": "中山路二段207號",
+            "lng": 120.318207,
+            "lat": 23.194313,
+            "task_type": "沿街",
+            "estimated_time": "18:33~18:43",
+            "days": "二.四.六.",
+            "car_licence": "KER-2161"
+        },
+        {
+            "seq": "8396",
+            "area": "官田區",
+            "village": "隆本里",
+            "caption": "和平街二段60號",
+            "lng": 120.318207,
+            "lat": 23.194313,
+            "task_type": "沿街",
+            "estimated_time": "18:40~18:50",
+            "days": "二.四.六.",
+            "car_licence": "KER-2161"
+        },
+        {
+            "seq": "2610",
+            "area": "官田區",
+            "village": "隆本里",
+            "caption": "信義街一段90號",
+            "lng": 120.318207,
+            "lat": 23.194313,
+            "task_type": "沿街",
+            "estimated_time": "18:45~18:55",
+            "days": "二.四.六.",
+            "car_licence": "KER-2161"
+        },
+        {
+            "seq": "5066",
+            "area": "官田區",
+            "village": "隆本里",
+            "caption": "中華路二段83巷3號",
+            "lng": 120.318207,
+            "lat": 23.194313,
+            "task_type": "沿街",
+            "estimated_time": "18:50~19:00",
+            "days": "二.四.六.",
+            "car_licence": "KER-2161"
+        },
+        {
+            "seq": "7112",
+            "area": "官田區",
+            "village": "官田里",
+            "caption": "官田里223-18號",
+            "lng": 120.318207,
+            "lat": 23.194313,
+            "task_type": "沿街",
+            "estimated_time": "18:55~19:05",
+            "days": "二.四.六.",
+            "car_licence": "KER-2161"
+        },
+        {
+            "seq": "2464",
+            "area": "官田區",
+            "village": "渡拔里",
+            "caption": "渡頭235號",
+            "lng": 120.318207,
+            "lat": 23.194313,
+            "task_type": "沿街",
+            "estimated_time": "19:05~19:15",
+            "days": "二.四.六.",
+            "car_licence": "KER-2161"
+        }
+    ]
+}

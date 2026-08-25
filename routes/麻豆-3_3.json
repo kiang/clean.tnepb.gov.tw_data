@@ -1,0 +1,163 @@
+{
+    "linename": "麻豆-3",
+    "clearsec": "3",
+    "stop_count": 13,
+    "stops": [
+        {
+            "seq": "5525",
+            "area": "麻豆區",
+            "village": "中興里",
+            "caption": "三民路19號",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "18:00~18:10",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "10710",
+            "area": "麻豆區",
+            "village": "中興里",
+            "caption": "三民路大樓前",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "18:08~18:18",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "12670",
+            "area": "麻豆區",
+            "village": "興農里",
+            "caption": "培文國小旁巷內",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "18:16~18:26",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "9590",
+            "area": "麻豆區",
+            "village": "興農里",
+            "caption": "麻豆吊車宅前",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "18:19~18:29",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "8030",
+            "area": "麻豆區",
+            "village": "麻口里",
+            "caption": "果菜市場路口",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "18:45~18:55",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "6501",
+            "area": "麻豆區",
+            "village": "麻口里",
+            "caption": "王子麗緹",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "18:50~19:00",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "8235",
+            "area": "麻豆區",
+            "village": "麻口里",
+            "caption": "麻佳路美而美巷口",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "18:55~19:05",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "8741",
+            "area": "麻豆區",
+            "village": "麻口里",
+            "caption": "麻口里27-2號",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "19:00~19:10",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "5457",
+            "area": "麻豆區",
+            "village": "麻口里",
+            "caption": "麻口里68-16號",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "19:07~19:17",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "3471",
+            "area": "麻豆區",
+            "village": "麻口里",
+            "caption": "麻佳路旺旺自助餐",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "19:11~19:21",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "9727",
+            "area": "麻豆區",
+            "village": "麻口里",
+            "caption": "麻佳路大金城",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "19:13~19:23",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "13119",
+            "area": "麻豆區",
+            "village": "麻口里",
+            "caption": "麻佳路惠光化學前",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "19:19~19:29",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        },
+        {
+            "seq": "674",
+            "area": "麻豆區",
+            "village": "新興里",
+            "caption": "勝發電機(終點)",
+            "lng": 120.248123,
+            "lat": 23.204827,
+            "task_type": "沿街",
+            "estimated_time": "19:23~19:33",
+            "days": "二.六.",
+            "car_licence": "078-UT"
+        }
+    ]
+}

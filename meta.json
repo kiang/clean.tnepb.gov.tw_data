@@ -1,7 +1,8 @@
 {
     "built_at": "2026-08-25T07:39:27+00:00",
-    "vehicle_count": 154,
+    "vehicle_count": 141,
     "route_count": 283,
     "source": "https://clean.tnepb.gov.tw",
-    "data_date": "2025-06-10"
+    "data_date": "2026-08-25",
+    "vehicles_updated_at": "2026-08-25T07:49:25+00:00"
 }

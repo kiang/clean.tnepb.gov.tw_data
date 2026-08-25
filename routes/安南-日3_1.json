@@ -1,0 +1,151 @@
+{
+    "linename": "安南-日3",
+    "clearsec": "1",
+    "stop_count": 12,
+    "stops": [
+        {
+            "seq": "2656",
+            "area": "安南區",
+            "village": "原佃里",
+            "caption": "本原街一段160號(原佃里大廟)",
+            "lng": 120.126532,
+            "lat": 23.06079,
+            "task_type": "沿街",
+            "estimated_time": "06:40~06:40",
+            "days": "",
+            "car_licence": "012-N3"
+        },
+        {
+            "seq": "11040",
+            "area": "安南區",
+            "village": "砂崙里",
+            "caption": "城北路871巷大廟",
+            "lng": 120.126532,
+            "lat": 23.06079,
+            "task_type": "沿街",
+            "estimated_time": "07:15~07:15",
+            "days": "",
+            "car_licence": "012-N3"
+        },
+        {
+            "seq": "8865",
+            "area": "安南區",
+            "village": "青草里",
+            "caption": "青砂街二段372巷口",
+            "lng": 120.126532,
+            "lat": 23.06079,
+            "task_type": "沿街",
+            "estimated_time": "07:25~07:25",
+            "days": "",
+            "car_licence": "012-N3"
+        },
+        {
+            "seq": "3975",
+            "area": "安南區",
+            "village": "青草里",
+            "caption": "青砂街一段695巷",
+            "lng": 120.126532,
+            "lat": 23.06079,
+            "task_type": "沿街",
+            "estimated_time": "07:30~07:30",
+            "days": "",
+            "car_licence": "012-N3"
+        },
+        {
+            "seq": "1953",
+            "area": "安南區",
+            "village": "砂崙里",
+            "caption": "青砂一段630巷20弄口大廟",
+            "lng": 120.126532,
+            "lat": 23.06079,
+            "task_type": "沿街",
+            "estimated_time": "07:35~07:35",
+            "days": "",
+            "car_licence": "012-N3"
+        },
+        {
+            "seq": "4165",
+            "area": "安南區",
+            "village": "城西里",
+            "caption": "城西街三段1050號",
+            "lng": 120.126532,
+            "lat": 23.06079,
+            "task_type": "沿街",
+            "estimated_time": "07:55~07:55",
+            "days": "",
+            "car_licence": "012-N3"
+        },
+        {
+            "seq": "12400",
+            "area": "安南區",
+            "village": "城西里",
+            "caption": "城西街三段431號活動中心",
+            "lng": 120.126532,
+            "lat": 23.06079,
+            "task_type": "沿街",
+            "estimated_time": "08:00~08:00",
+            "days": "",
+            "car_licence": "012-N3"
+        },
+        {
+            "seq": "13226",
+            "area": "安南區",
+            "village": "顯宮里",
+            "caption": "媽祖宮路110號",
+            "lng": 120.126532,
+            "lat": 23.06079,
+            "task_type": "沿街",
+            "estimated_time": "08:50~08:50",
+            "days": "",
+            "car_licence": "012-N3"
+        },
+        {
+            "seq": "13897",
+            "area": "安南區",
+            "village": "顯宮里",
+            "caption": "媽祖宮一街136號",
+            "lng": 120.126532,
+            "lat": 23.06079,
+            "task_type": "沿街",
+            "estimated_time": "08:54~08:54",
+            "days": "",
+            "car_licence": "012-N3"
+        },
+        {
+            "seq": "5541",
+            "area": "安南區",
+            "village": "鹿耳里",
+            "caption": "北汕尾2路661巷19弄30號",
+            "lng": 120.126532,
+            "lat": 23.06079,
+            "task_type": "沿街",
+            "estimated_time": "08:59~08:59",
+            "days": "",
+            "car_licence": "012-N3"
+        },
+        {
+            "seq": "5583",
+            "area": "安南區",
+            "village": "鹿耳里",
+            "caption": "北汕尾2路800巷9弄43號",
+            "lng": 120.126532,
+            "lat": 23.06079,
+            "task_type": "沿街",
+            "estimated_time": "09:02~09:02",
+            "days": "",
+            "car_licence": "012-N3"
+        },
+        {
+            "seq": "10227",
+            "area": "安南區",
+            "village": "溪頂里",
+            "caption": "府安路四段220號(北安橋下)",
+            "lng": 120.126532,
+            "lat": 23.06079,
+            "task_type": "沿街",
+            "estimated_time": "09:30~09:30",
+            "days": "",
+            "car_licence": "012-N3"
+        }
+    ]
+}

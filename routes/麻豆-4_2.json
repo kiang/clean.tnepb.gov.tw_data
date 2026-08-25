@@ -1,0 +1,139 @@
+{
+    "linename": "麻豆-4",
+    "clearsec": "2",
+    "stop_count": 11,
+    "stops": [
+        {
+            "seq": "10321",
+            "area": "麻豆區",
+            "village": "北勢里",
+            "caption": "保濟宮(起點)加輦邦10-9號",
+            "lng": 120.24871,
+            "lat": 23.204718,
+            "task_type": "沿街",
+            "estimated_time": "16:52~16:52",
+            "days": "一.四.",
+            "car_licence": "KEF-1523"
+        },
+        {
+            "seq": "3121",
+            "area": "麻豆區",
+            "village": "北勢里",
+            "caption": "龍隱寺",
+            "lng": 120.24871,
+            "lat": 23.204718,
+            "task_type": "沿街",
+            "estimated_time": "16:56~16:56",
+            "days": "一.四.",
+            "car_licence": "KEF-1523"
+        },
+        {
+            "seq": "5369",
+            "area": "麻豆區",
+            "village": "北勢里",
+            "caption": "麻愛幼稚園",
+            "lng": 120.24871,
+            "lat": 23.204718,
+            "task_type": "沿街",
+            "estimated_time": "16:58~16:58",
+            "days": "一.四.",
+            "car_licence": "KEF-1523"
+        },
+        {
+            "seq": "11193",
+            "area": "麻豆區",
+            "village": "巷口里",
+            "caption": "沈國民宅前",
+            "lng": 120.24871,
+            "lat": 23.204718,
+            "task_type": "沿街",
+            "estimated_time": "17:04~17:04",
+            "days": "一.四.",
+            "car_licence": "KEF-1523"
+        },
+        {
+            "seq": "3046",
+            "area": "麻豆區",
+            "village": "南勢里",
+            "caption": "新台康樂傳播公司",
+            "lng": 120.24871,
+            "lat": 23.204718,
+            "task_type": "沿街",
+            "estimated_time": "17:09~17:09",
+            "days": "一.四.",
+            "car_licence": "KEF-1523"
+        },
+        {
+            "seq": "5305",
+            "area": "麻豆區",
+            "village": "南勢里",
+            "caption": "國中社區玉芬美髮店",
+            "lng": 120.24871,
+            "lat": 23.204718,
+            "task_type": "沿街",
+            "estimated_time": "17:13~17:13",
+            "days": "一.四.",
+            "car_licence": "KEF-1523"
+        },
+        {
+            "seq": "5147",
+            "area": "麻豆區",
+            "village": "清水里",
+            "caption": "總爺庄97號",
+            "lng": 120.24871,
+            "lat": 23.204718,
+            "task_type": "沿街",
+            "estimated_time": "17:20~17:20",
+            "days": "一.四.",
+            "car_licence": "KEF-1523"
+        },
+        {
+            "seq": "7696",
+            "area": "麻豆區",
+            "village": "巷口里",
+            "caption": "柯厝建南街74巷10-7號",
+            "lng": 120.24871,
+            "lat": 23.204718,
+            "task_type": "沿街",
+            "estimated_time": "17:26~17:26",
+            "days": "一.四.",
+            "car_licence": "KEF-1523"
+        },
+        {
+            "seq": "2085",
+            "area": "麻豆區",
+            "village": "謝厝寮里",
+            "caption": "紀安宮廟後巷道",
+            "lng": 120.24871,
+            "lat": 23.204718,
+            "task_type": "沿街",
+            "estimated_time": "17:36~17:36",
+            "days": "一.四.",
+            "car_licence": "KEF-1523"
+        },
+        {
+            "seq": "5587",
+            "area": "麻豆區",
+            "village": "謝厝寮里",
+            "caption": "謝厝寮14-5號前巷道",
+            "lng": 120.24871,
+            "lat": 23.204718,
+            "task_type": "沿街",
+            "estimated_time": "17:41~17:41",
+            "days": "一.四.",
+            "car_licence": "KEF-1523"
+        },
+        {
+            "seq": "6171",
+            "area": "麻豆區",
+            "village": "安業里",
+            "caption": "麻豆護生園區",
+            "lng": 120.24871,
+            "lat": 23.204718,
+            "task_type": "沿街",
+            "estimated_time": "17:47~17:47",
+            "days": "一.四.",
+            "car_licence": "KEF-1523"
+        }
+    ]
+}

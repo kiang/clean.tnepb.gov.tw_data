@@ -1,0 +1,43 @@
+{
+    "linename": "新市-10",
+    "clearsec": "3",
+    "stop_count": 3,
+    "stops": [
+        {
+            "seq": "7557",
+            "area": "新市區",
+            "village": "永就里",
+            "caption": "永就64-90號(茂盛公司前)",
+            "lng": 120.283118,
+            "lat": 23.042473,
+            "task_type": "沿街",
+            "estimated_time": "19:50~19:50",
+            "days": "二.四.六.",
+            "car_licence": "036-UT"
+        },
+        {
+            "seq": "13511",
+            "area": "新市區",
+            "village": "永就里",
+            "caption": "永新C、D區",
+            "lng": 120.283118,
+            "lat": 23.042473,
+            "task_type": "沿街",
+            "estimated_time": "20:00~20:00",
+            "days": "二.四.六.",
+            "car_licence": "036-UT"
+        },
+        {
+            "seq": "336",
+            "area": "新市區",
+            "village": "永就里",
+            "caption": "永新E區",
+            "lng": 120.283118,
+            "lat": 23.042473,
+            "task_type": "沿街",
+            "estimated_time": "20:11~20:11",
+            "days": "二.四.六.",
+            "car_licence": "036-UT"
+        }
+    ]
+}

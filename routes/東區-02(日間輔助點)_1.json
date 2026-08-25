@@ -1,0 +1,67 @@
+{
+    "linename": "東區-02(日間輔助點)",
+    "clearsec": "1",
+    "stop_count": 5,
+    "stops": [
+        {
+            "seq": "6705",
+            "area": "東區",
+            "village": "後甲里",
+            "caption": "裕文路與裕忠路口",
+            "lng": 120.232123,
+            "lat": 22.97702,
+            "task_type": "沿街",
+            "estimated_time": "06:50~06:50",
+            "days": "",
+            "car_licence": "AAQ-083"
+        },
+        {
+            "seq": "13873",
+            "area": "東區",
+            "village": "小東里",
+            "caption": "東平路與東安路口",
+            "lng": 120.232123,
+            "lat": 22.97702,
+            "task_type": "沿街",
+            "estimated_time": "07:40~07:40",
+            "days": "",
+            "car_licence": "AAQ-083"
+        },
+        {
+            "seq": "2099",
+            "area": "東區",
+            "village": "莊敬里",
+            "caption": "東和路與東興路口",
+            "lng": 120.232123,
+            "lat": 22.97702,
+            "task_type": "沿街",
+            "estimated_time": "07:55~07:55",
+            "days": "",
+            "car_licence": "AAQ-083"
+        },
+        {
+            "seq": "5",
+            "area": "東區",
+            "village": "富強里",
+            "caption": "中華東路二段與東門路二段口（千越加油站旁）",
+            "lng": 120.232123,
+            "lat": 22.97702,
+            "task_type": "沿街",
+            "estimated_time": "08:20~08:20",
+            "days": "",
+            "car_licence": "AAQ-083"
+        },
+        {
+            "seq": "5153",
+            "area": "東區",
+            "village": "後甲里",
+            "caption": "裕永路-後甲公園前",
+            "lng": 120.232123,
+            "lat": 22.97702,
+            "task_type": "沿街",
+            "estimated_time": "09:00~09:00",
+            "days": "",
+            "car_licence": "AAQ-083"
+        }
+    ]
+}

@@ -1,0 +1,115 @@
+{
+    "linename": "東區-03(日間輔助點)",
+    "clearsec": "1",
+    "stop_count": 9,
+    "stops": [
+        {
+            "seq": "13130",
+            "area": "東區",
+            "village": "東光里",
+            "caption": "東寧路495號旁",
+            "lng": 120.237252,
+            "lat": 22.961657,
+            "task_type": "沿街",
+            "estimated_time": "07:00~07:00",
+            "days": "",
+            "car_licence": "KER-3593"
+        },
+        {
+            "seq": "9047",
+            "area": "東區",
+            "village": "圍下里",
+            "caption": "前鋒路與衛民街口(國民就業輔導中心前)",
+            "lng": 120.237252,
+            "lat": 22.961657,
+            "task_type": "沿街",
+            "estimated_time": "07:20~07:20",
+            "days": "",
+            "car_licence": "KER-3593"
+        },
+        {
+            "seq": "10052",
+            "area": "東區",
+            "village": "中西里",
+            "caption": "勝利路（勝利國小前）",
+            "lng": 120.237252,
+            "lat": 22.961657,
+            "task_type": "沿街",
+            "estimated_time": "07:40~07:40",
+            "days": "",
+            "car_licence": "KER-3593"
+        },
+        {
+            "seq": "7662",
+            "area": "東區",
+            "village": "龍山里",
+            "caption": "林森路一段418號（衛生局前）",
+            "lng": 120.237252,
+            "lat": 22.961657,
+            "task_type": "沿街",
+            "estimated_time": "08:00~08:00",
+            "days": "",
+            "car_licence": "KER-3593"
+        },
+        {
+            "seq": "585",
+            "area": "東區",
+            "village": "德光里",
+            "caption": "崇德路（臺南監理站旁）",
+            "lng": 120.237252,
+            "lat": 22.961657,
+            "task_type": "沿街",
+            "estimated_time": "08:20~08:20",
+            "days": "",
+            "car_licence": "KER-3593"
+        },
+        {
+            "seq": "4286",
+            "area": "東區",
+            "village": "大福里",
+            "caption": "大同國小後門(中華東路三段陸橋下)",
+            "lng": 120.237252,
+            "lat": 22.961657,
+            "task_type": "沿街",
+            "estimated_time": "08:40~08:40",
+            "days": "",
+            "car_licence": "KER-3593"
+        },
+        {
+            "seq": "8189",
+            "area": "東區",
+            "village": "大同里",
+            "caption": "大同路一段175巷口",
+            "lng": 120.237252,
+            "lat": 22.961657,
+            "task_type": "沿街",
+            "estimated_time": "09:00~09:00",
+            "days": "",
+            "car_licence": "KER-3593"
+        },
+        {
+            "seq": "10012",
+            "area": "東區",
+            "village": "東門里",
+            "caption": "東榮街與新樓街口",
+            "lng": 120.237252,
+            "lat": 22.961657,
+            "task_type": "沿街",
+            "estimated_time": "09:20~09:20",
+            "days": "",
+            "car_licence": "KER-3593"
+        },
+        {
+            "seq": "10745",
+            "area": "東區",
+            "village": "裕農里",
+            "caption": "裕農路345巷口",
+            "lng": 120.237252,
+            "lat": 22.961657,
+            "task_type": "沿街",
+            "estimated_time": "09:50~09:50",
+            "days": "",
+            "car_licence": "KER-3593"
+        }
+    ]
+}

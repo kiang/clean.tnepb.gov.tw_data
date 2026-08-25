@@ -1,0 +1,67 @@
+{
+    "linename": "永康-日間5",
+    "clearsec": "1",
+    "stop_count": 5,
+    "stops": [
+        {
+            "seq": "2710",
+            "area": "永康區",
+            "village": "崑山里",
+            "caption": "崑山國小大門",
+            "lng": 120.243827,
+            "lat": 23.049737,
+            "task_type": "沿街",
+            "estimated_time": "06:28~06:28",
+            "days": "",
+            "car_licence": "KER-2025"
+        },
+        {
+            "seq": "12027",
+            "area": "永康區",
+            "village": "西灣里",
+            "caption": "國光七街和大勇路口",
+            "lng": 120.243827,
+            "lat": 23.049737,
+            "task_type": "沿街",
+            "estimated_time": "06:45~06:45",
+            "days": "",
+            "car_licence": "KER-2025"
+        },
+        {
+            "seq": "12967",
+            "area": "永康區",
+            "village": "大灣里",
+            "caption": "大灣農會旁",
+            "lng": 120.243827,
+            "lat": 23.049737,
+            "task_type": "沿街",
+            "estimated_time": "07:00~07:00",
+            "days": "",
+            "car_licence": "KER-2025"
+        },
+        {
+            "seq": "4100",
+            "area": "永康區",
+            "village": "西勢里",
+            "caption": "廣興宮",
+            "lng": 120.243827,
+            "lat": 23.049737,
+            "task_type": "沿街",
+            "estimated_time": "07:17~07:17",
+            "days": "",
+            "car_licence": "KER-2025"
+        },
+        {
+            "seq": "13039",
+            "area": "永康區",
+            "village": "永明里",
+            "caption": "永明街和國民路口",
+            "lng": 120.243827,
+            "lat": 23.049737,
+            "task_type": "沿街",
+            "estimated_time": "07:35~07:35",
+            "days": "",
+            "car_licence": "KER-2025"
+        }
+    ]
+}

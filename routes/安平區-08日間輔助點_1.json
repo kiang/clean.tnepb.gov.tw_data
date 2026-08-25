@@ -1,0 +1,115 @@
+{
+    "linename": "安平區-08日間輔助點",
+    "clearsec": "1",
+    "stop_count": 9,
+    "stops": [
+        {
+            "seq": "1453",
+            "area": "安平區",
+            "village": "平安里",
+            "caption": "安平路78號前",
+            "lng": 120.17765,
+            "lat": 22.989187,
+            "task_type": "沿街",
+            "estimated_time": "06:45~06:45",
+            "days": "",
+            "car_licence": "KEV-0983"
+        },
+        {
+            "seq": "6137",
+            "area": "安平區",
+            "village": "天妃里",
+            "caption": "安平路與安北路交叉路口靠",
+            "lng": 120.17765,
+            "lat": 22.989187,
+            "task_type": "沿街",
+            "estimated_time": "07:00~07:00",
+            "days": "",
+            "car_licence": "KEV-0983"
+        },
+        {
+            "seq": "5671",
+            "area": "安平區",
+            "village": "天妃里",
+            "caption": "古堡街62號對面",
+            "lng": 120.17765,
+            "lat": 22.989187,
+            "task_type": "沿街",
+            "estimated_time": "07:40~07:40",
+            "days": "",
+            "car_licence": "KEV-0983"
+        },
+        {
+            "seq": "9716",
+            "area": "安平區",
+            "village": "天妃里",
+            "caption": "運河路22號對面",
+            "lng": 120.17765,
+            "lat": 22.989187,
+            "task_type": "沿街",
+            "estimated_time": "08:15~08:15",
+            "days": "",
+            "car_licence": "KEV-0983"
+        },
+        {
+            "seq": "2903",
+            "area": "安平區",
+            "village": "平安里",
+            "caption": "安平路550巷口前",
+            "lng": 120.17765,
+            "lat": 22.989187,
+            "task_type": "沿街",
+            "estimated_time": "08:35~08:35",
+            "days": "",
+            "car_licence": "KEV-0983"
+        },
+        {
+            "seq": "8898",
+            "area": "安平區",
+            "village": "平安里",
+            "caption": "安平路446巷尾(民權路四段)",
+            "lng": 120.17765,
+            "lat": 22.989187,
+            "task_type": "沿街",
+            "estimated_time": "08:55~08:55",
+            "days": "",
+            "car_licence": "KEV-0983"
+        },
+        {
+            "seq": "4405",
+            "area": "安平區",
+            "village": "華平里",
+            "caption": "國平路與育平九街口(華平活動中心旁)",
+            "lng": 120.17765,
+            "lat": 22.989187,
+            "task_type": "沿街",
+            "estimated_time": "09:30~09:30",
+            "days": "",
+            "car_licence": "KEV-0983"
+        },
+        {
+            "seq": "8601",
+            "area": "安平區",
+            "village": "平安里",
+            "caption": "安平路606巷公有停車場旁",
+            "lng": 120.17765,
+            "lat": 22.989187,
+            "task_type": "沿街",
+            "estimated_time": "09:55~09:55",
+            "days": "",
+            "car_licence": "KEV-0983"
+        },
+        {
+            "seq": "7435",
+            "area": "安平區",
+            "village": "金城里",
+            "caption": "世平路69號",
+            "lng": 120.17765,
+            "lat": 22.989187,
+            "task_type": "沿街",
+            "estimated_time": "10:25~10:25",
+            "days": "",
+            "car_licence": "KEV-0983"
+        }
+    ]
+}

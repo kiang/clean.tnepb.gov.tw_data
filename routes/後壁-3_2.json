@@ -1,0 +1,79 @@
+{
+    "linename": "後壁-3",
+    "clearsec": "2",
+    "stop_count": 6,
+    "stops": [
+        {
+            "seq": "3421",
+            "area": "後壁區",
+            "village": "菁豐里",
+            "caption": "菁豐里106-15號鐵道旁第一點",
+            "lng": 120.314667,
+            "lat": 23.34793,
+            "task_type": "沿街",
+            "estimated_time": "16:27~16:27",
+            "days": "二.六.",
+            "car_licence": "KET-3003"
+        },
+        {
+            "seq": "12316",
+            "area": "後壁區",
+            "village": "菁豐里",
+            "caption": "崁頂83-101號",
+            "lng": 120.314667,
+            "lat": 23.34793,
+            "task_type": "沿街",
+            "estimated_time": "16:47~16:47",
+            "days": "二.六.",
+            "car_licence": "KET-3003"
+        },
+        {
+            "seq": "2167",
+            "area": "後壁區",
+            "village": "菁寮里",
+            "caption": "菁寮309號(土庫內)",
+            "lng": 120.314667,
+            "lat": 23.34793,
+            "task_type": "沿街",
+            "estimated_time": "16:53~16:53",
+            "days": "二.六.",
+            "car_licence": "KET-3003"
+        },
+        {
+            "seq": "10581",
+            "area": "後壁區",
+            "village": "菁寮里",
+            "caption": "後廍50號牌樓",
+            "lng": 120.314667,
+            "lat": 23.34793,
+            "task_type": "沿街",
+            "estimated_time": "17:19~17:19",
+            "days": "二.六.",
+            "car_licence": "KET-3003"
+        },
+        {
+            "seq": "8152",
+            "area": "後壁區",
+            "village": "菁豐里",
+            "caption": "菁豐里108-3號新天地社區",
+            "lng": 120.314667,
+            "lat": 23.34793,
+            "task_type": "沿街",
+            "estimated_time": "17:33~17:33",
+            "days": "二.六.",
+            "car_licence": "KET-3003"
+        },
+        {
+            "seq": "13142",
+            "area": "後壁區",
+            "village": "長短樹里",
+            "caption": "長短樹里66號魚寮",
+            "lng": 120.314667,
+            "lat": 23.34793,
+            "task_type": "沿街",
+            "estimated_time": "17:42~17:42",
+            "days": "二.六.",
+            "car_licence": "KET-3003"
+        }
+    ]
+}

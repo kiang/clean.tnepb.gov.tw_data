@@ -1,0 +1,43 @@
+{
+    "linename": "後壁-3",
+    "clearsec": "3",
+    "stop_count": 3,
+    "stops": [
+        {
+            "seq": "5872",
+            "area": "後壁區",
+            "village": "新東里",
+            "caption": "新東里123-2號北營",
+            "lng": 120.314667,
+            "lat": 23.34793,
+            "task_type": "沿街",
+            "estimated_time": "18:30~18:30",
+            "days": "二.六.",
+            "car_licence": "KET-3003"
+        },
+        {
+            "seq": "6571",
+            "area": "後壁區",
+            "village": "新東里",
+            "caption": "新東里144-5號",
+            "lng": 120.314667,
+            "lat": 23.34793,
+            "task_type": "沿街",
+            "estimated_time": "18:50~18:50",
+            "days": "二.六.",
+            "car_licence": "KET-3003"
+        },
+        {
+            "seq": "8849",
+            "area": "後壁區",
+            "village": "新東里",
+            "caption": "新東里188-37號天鵝湖社區",
+            "lng": 120.314667,
+            "lat": 23.34793,
+            "task_type": "沿街",
+            "estimated_time": "19:03~19:03",
+            "days": "二.六.",
+            "car_licence": "KET-3003"
+        }
+    ]
+}

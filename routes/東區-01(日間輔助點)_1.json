@@ -1,0 +1,139 @@
+{
+    "linename": "東區-01(日間輔助點)",
+    "clearsec": "1",
+    "stop_count": 11,
+    "stops": [
+        {
+            "seq": "2084",
+            "area": "東區",
+            "village": "崇明里",
+            "caption": "崇明路266巷口（小北百貨）",
+            "lng": 120.218963,
+            "lat": 22.97854,
+            "task_type": "沿街",
+            "estimated_time": "06:55~06:55",
+            "days": "",
+            "car_licence": "KEN-2897"
+        },
+        {
+            "seq": "5539",
+            "area": "東區",
+            "village": "崇明里",
+            "caption": "崇明路-崇明國中旁（停車場前）",
+            "lng": 120.218963,
+            "lat": 22.97854,
+            "task_type": "沿街",
+            "estimated_time": "07:10~07:10",
+            "days": "",
+            "car_licence": "KEN-2897"
+        },
+        {
+            "seq": "7547",
+            "area": "東區",
+            "village": "崇學里",
+            "caption": "崇學路100號（東區區公所前）",
+            "lng": 120.218963,
+            "lat": 22.97854,
+            "task_type": "沿街",
+            "estimated_time": "07:30~07:30",
+            "days": "",
+            "car_licence": "KEN-2897"
+        },
+        {
+            "seq": "4038",
+            "area": "東區",
+            "village": "崇文里",
+            "caption": "崇善路與生產路口（警察局第一分局後面）",
+            "lng": 120.218963,
+            "lat": 22.97854,
+            "task_type": "沿街",
+            "estimated_time": "07:50~07:50",
+            "days": "",
+            "car_licence": "KEN-2897"
+        },
+        {
+            "seq": "8945",
+            "area": "東區",
+            "village": "忠孝里",
+            "caption": "崇明路304號（文化大廈前）",
+            "lng": 120.218963,
+            "lat": 22.97854,
+            "task_type": "沿街",
+            "estimated_time": "08:10~08:10",
+            "days": "",
+            "car_licence": "KEN-2897"
+        },
+        {
+            "seq": "11191",
+            "area": "東區",
+            "village": "崇善里",
+            "caption": "崇善8街口",
+            "lng": 120.218963,
+            "lat": 22.97854,
+            "task_type": "沿街",
+            "estimated_time": "08:30~08:30",
+            "days": "",
+            "car_licence": "KEN-2897"
+        },
+        {
+            "seq": "1011",
+            "area": "東區",
+            "village": "崇德里",
+            "caption": "中華東路三段（中油加油站-華東站）",
+            "lng": 120.218963,
+            "lat": 22.97854,
+            "task_type": "沿街",
+            "estimated_time": "08:45~08:45",
+            "days": "",
+            "car_licence": "KEN-2897"
+        },
+        {
+            "seq": "2115",
+            "area": "東區",
+            "village": "崇學里",
+            "caption": "中華東路三段（中油加油站-華西站）",
+            "lng": 120.218963,
+            "lat": 22.97854,
+            "task_type": "沿街",
+            "estimated_time": "08:55~08:55",
+            "days": "",
+            "car_licence": "KEN-2897"
+        },
+        {
+            "seq": "7711",
+            "area": "東區",
+            "village": "大智里",
+            "caption": "崇善路(德高國小對面停車場旁)",
+            "lng": 120.218963,
+            "lat": 22.97854,
+            "task_type": "沿街",
+            "estimated_time": "09:10~09:10",
+            "days": "",
+            "car_licence": "KEN-2897"
+        },
+        {
+            "seq": "5566",
+            "area": "東區",
+            "village": "和平里",
+            "caption": "仁和路與文化六街口",
+            "lng": 120.218963,
+            "lat": 22.97854,
+            "task_type": "沿街",
+            "estimated_time": "09:30~09:30",
+            "days": "",
+            "car_licence": "KEN-2897"
+        },
+        {
+            "seq": "12710",
+            "area": "東區",
+            "village": "新東里",
+            "caption": "裕農路43巷35號旁（新東里里長服務處）",
+            "lng": 120.218963,
+            "lat": 22.97854,
+            "task_type": "沿街",
+            "estimated_time": "10:04~10:04",
+            "days": "",
+            "car_licence": "KEN-2897"
+        }
+    ]
+}

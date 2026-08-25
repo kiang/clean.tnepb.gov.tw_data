@@ -1,0 +1,31 @@
+{
+    "linename": "下營-日間輔助點週二、四線",
+    "clearsec": "1",
+    "stop_count": 2,
+    "stops": [
+        {
+            "seq": "1417",
+            "area": "下營區",
+            "village": "茅營里",
+            "caption": "中營市場 中營579號",
+            "lng": 120.293847,
+            "lat": 23.261208,
+            "task_type": "沿街",
+            "estimated_time": "09:50~09:50",
+            "days": "二.四.",
+            "car_licence": "426-VG"
+        },
+        {
+            "seq": "4171",
+            "area": "下營區",
+            "village": "下營里",
+            "caption": "下營市場入口 中正南路22號",
+            "lng": 120.293847,
+            "lat": 23.261208,
+            "task_type": "沿街",
+            "estimated_time": "10:10~10:10",
+            "days": "二.四.",
+            "car_licence": "426-VG"
+        }
+    ]
+}

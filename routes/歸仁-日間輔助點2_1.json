@@ -4,28 +4,28 @@
     "stop_count": 2,
     "stops": [
         {
-            "seq": "727",
+            "seq": "7196",
             "area": "歸仁區",
             "village": "許厝里",
             "caption": "文化中心(信義南路方向)",
-            "lng": 120.296043,
-            "lat": 22.972772,
+            "lng": 120.281828,
+            "lat": 22.997813,
             "task_type": "沿街",
-            "estimated_time": "07:01~07:11",
+            "estimated_time": "07:00~07:00",
             "days": "一.二.四.六.",
-            "car_licence": "087-UT"
+            "car_licence": "KET-3332"
         },
         {
-            "seq": "10288",
+            "seq": "35",
             "area": "歸仁區",
             "village": "南興里",
             "caption": "歸南北極殿",
-            "lng": 120.296043,
-            "lat": 22.972772,
+            "lng": 120.281828,
+            "lat": 22.997813,
             "task_type": "沿街",
-            "estimated_time": "08:16~08:26",
+            "estimated_time": "08:15~08:15",
             "days": "一.二.四.六.",
-            "car_licence": "087-UT"
+            "car_licence": "KET-3332"
         }
     ]
 }

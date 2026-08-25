@@ -1,79 +1,67 @@
 {
     "linename": "後壁-4",
     "clearsec": "2",
-    "stop_count": 6,
+    "stop_count": 5,
     "stops": [
         {
-            "seq": "14171",
+            "seq": "10181",
             "area": "後壁區",
             "village": "頂安里",
             "caption": "頂安54-30號加油站",
-            "lng": 120.352928,
-            "lat": 23.338232,
+            "lng": 120.314857,
+            "lat": 23.348033,
             "task_type": "沿街",
-            "estimated_time": "16:16~16:26",
+            "estimated_time": "16:30~16:30",
             "days": "一.四.",
-            "car_licence": "429-VG"
+            "car_licence": "KET-3318"
         },
         {
-            "seq": "12671",
+            "seq": "13069",
             "area": "後壁區",
             "village": "頂安里",
             "caption": "頂安里92-50號北極殿",
-            "lng": 120.352928,
-            "lat": 23.338232,
+            "lng": 120.314857,
+            "lat": 23.348033,
             "task_type": "沿街",
-            "estimated_time": "16:33~16:43",
+            "estimated_time": "16:47~16:47",
             "days": "一.四.",
-            "car_licence": "429-VG"
+            "car_licence": "KET-3318"
         },
         {
-            "seq": "14142",
-            "area": "後壁區",
-            "village": "福安里",
-            "caption": "福安里200號7-11便利商店長榮社區",
-            "lng": 120.352928,
-            "lat": 23.338232,
-            "task_type": "沿街",
-            "estimated_time": "16:56~17:06",
-            "days": "一.四.",
-            "car_licence": "429-VG"
-        },
-        {
-            "seq": "1102",
+            "seq": "5264",
             "area": "後壁區",
             "village": "長安里",
             "caption": "長安里185號張代書停車場",
-            "lng": 120.352928,
-            "lat": 23.338232,
+            "lng": 120.314857,
+            "lat": 23.348033,
             "task_type": "沿街",
-            "estimated_time": "17:16~17:26",
+            "estimated_time": "17:30~17:30",
             "days": "一.四.",
-            "car_licence": "429-VG"
+            "car_licence": "KET-3318"
         },
         {
-            "seq": "5973",
+            "seq": "6896",
             "area": "後壁區",
             "village": "長安里",
             "caption": "長安里50號後壁農會安溪辦事處",
-            "lng": 120.352928,
-            "lat": 23.338232,
+            "lng": 120.314857,
+            "lat": 23.348033,
             "task_type": "沿街",
-            "estimated_time": "17:31~17:41",
+            "estimated_time": "17:45~17:45",
             "days": "一.四.",
-            "car_licence": "429-VG"
+            "car_licence": "KET-3318"
         },
         {
-            "seq": "9061",
+            "seq": "8490",
             "area": "後壁區",
             "village": "福安里",
             "caption": "烏樹44-30號路口",
-            "lng": 120.352928,
-            "lat": 23.338232,
+            "lng": 120.314857,
+            "lat": 23.348033,
             "task_type": "沿街",
-            "estimated_time": "17:37~17:47",
+            "estimated_time": "17:51~17:51",
             "days": "一.四.",
-            "car_licence": "429-VG"
+            "car_licence": "KET-3318"
         }
     ]
 }

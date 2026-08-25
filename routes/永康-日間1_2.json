@@ -1,0 +1,79 @@
+{
+    "linename": "永康-日間1",
+    "clearsec": "2",
+    "stop_count": 6,
+    "stops": [
+        {
+            "seq": "3256",
+            "area": "永康區",
+            "village": "鹽行里",
+            "caption": "中正路515號",
+            "lng": 120.230888,
+            "lat": 22.928222,
+            "task_type": "沿街",
+            "estimated_time": "12:00~12:00",
+            "days": "二.六.",
+            "car_licence": "KEP-5860"
+        },
+        {
+            "seq": "9075",
+            "area": "永康區",
+            "village": "鹽行里",
+            "caption": "中正路339號",
+            "lng": 120.230888,
+            "lat": 22.928222,
+            "task_type": "沿街",
+            "estimated_time": "12:03~12:03",
+            "days": "二.六.",
+            "car_licence": "KEP-5860"
+        },
+        {
+            "seq": "12760",
+            "area": "永康區",
+            "village": "鹽行里",
+            "caption": "中正路798號",
+            "lng": 120.230888,
+            "lat": 22.928222,
+            "task_type": "沿街",
+            "estimated_time": "12:03~12:03",
+            "days": "二.六.",
+            "car_licence": "KEP-5860"
+        },
+        {
+            "seq": "2367",
+            "area": "永康區",
+            "village": "鹽行里",
+            "caption": "中正路854號",
+            "lng": 120.230888,
+            "lat": 22.928222,
+            "task_type": "沿街",
+            "estimated_time": "12:10~12:10",
+            "days": "二.六.",
+            "car_licence": "KEP-5860"
+        },
+        {
+            "seq": "12361",
+            "area": "永康區",
+            "village": "鹽行里",
+            "caption": "中正路888號",
+            "lng": 120.230888,
+            "lat": 22.928222,
+            "task_type": "沿街",
+            "estimated_time": "12:12~12:12",
+            "days": "二.六.",
+            "car_licence": "KEP-5860"
+        },
+        {
+            "seq": "9276",
+            "area": "永康區",
+            "village": "鹽行里",
+            "caption": "中正路1006號",
+            "lng": 120.230888,
+            "lat": 22.928222,
+            "task_type": "沿街",
+            "estimated_time": "12:19~12:19",
+            "days": "二.六.",
+            "car_licence": "KEP-5860"
+        }
+    ]
+}

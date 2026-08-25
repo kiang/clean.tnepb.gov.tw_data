@@ -6,1166 +6,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.206558,
-                    23.01212
-                ]
-            },
-            "properties": {
-                "car_licence": "010-N3",
-                "caption": "成德里 和緯路2段201號",
-                "dt": "2026-08-25 15:57:36",
-                "direction": "←",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.123312,
-                    23.059292
-                ]
-            },
-            "properties": {
-                "car_licence": "012-N3",
-                "caption": "臺南市南區 市2 城西街二段",
-                "dt": "2026-08-25 15:57:51",
-                "direction": "↙",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.187545,
-                    23.022855
-                ]
-            },
-            "properties": {
-                "car_licence": "013-N3",
-                "caption": "台南市安南區 國安街156巷",
-                "dt": "2026-08-25 15:57:45",
-                "direction": "↑",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.295378,
-                    23.070267
-                ]
-            },
-            "properties": {
-                "car_licence": "036-UT",
-                "caption": "台南市新市區 台1 中山路",
-                "dt": "2026-08-25 15:57:29",
-                "direction": "↗",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.272993,
-                    23.23566
-                ]
-            },
-            "properties": {
-                "car_licence": "082-UT",
-                "caption": "台南市下營區 台19甲 中興南路",
-                "dt": "2026-08-25 15:57:34",
-                "direction": "↗",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.170037,
-                    23.17838
-                ]
-            },
-            "properties": {
-                "car_licence": "089-UT",
-                "caption": "台南市佳里區 海澄里",
-                "dt": "2026-08-25 15:44:22",
-                "direction": "→",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.315673,
-                    23.329957
-                ]
-            },
-            "properties": {
-                "car_licence": "095-UT",
-                "caption": "臺南市新營區 許丑路",
-                "dt": "2026-08-25 15:57:41",
-                "direction": "←",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.194755,
-                    23.009607
-                ]
-            },
-            "properties": {
-                "car_licence": "130-N3",
-                "caption": "文成里 和緯路三段381號",
-                "dt": "2026-08-25 15:57:45",
-                "direction": "→",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.229248,
-                    23.019383
-                ]
-            },
-            "properties": {
-                "car_licence": "180-UT",
-                "caption": "大橋里 大橋一街139巷44弄42號",
-                "dt": "2026-08-25 15:57:50",
-                "direction": "↗",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.254165,
-                    22.964883
-                ]
-            },
-            "properties": {
-                "car_licence": "212-UW",
-                "caption": "台南市仁德區 中正路二段892巷",
-                "dt": "2026-08-25 15:57:43",
-                "direction": "↑",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.316452,
-                    23.346332
-                ]
-            },
-            "properties": {
-                "car_licence": "215-UW",
-                "caption": "臺南市後壁區 南78",
-                "dt": "2026-08-25 15:57:50",
-                "direction": "↗",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.264518,
-                    23.016727
-                ]
-            },
-            "properties": {
-                "car_licence": "217-UW",
-                "caption": "北興里 大同街425巷1弄8號",
-                "dt": "2026-08-25 15:57:49",
-                "direction": "↙",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.23069,
-                    22.927965
-                ]
-            },
-            "properties": {
-                "car_licence": "219-UW",
-                "caption": "台南市仁德區 保安村",
-                "dt": "2026-08-25 15:57:50",
-                "direction": "↗",
-                "status": "95",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.247147,
-                    22.997465
-                ]
-            },
-            "properties": {
-                "car_licence": "220-UW",
-                "caption": "台南市永康區 建國里",
-                "dt": "2026-08-25 15:56:06",
-                "direction": "→",
-                "status": "95",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.332763,
-                    23.079935
-                ]
-            },
-            "properties": {
-                "car_licence": "250-UT",
-                "caption": "台南市新市區 潭頂村",
-                "dt": "2026-08-25 15:57:34",
-                "direction": "↗",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.183182,
-                    23.050492
-                ]
-            },
-            "properties": {
-                "car_licence": "259-VL",
-                "caption": "台南市安南區 智安四街",
-                "dt": "2026-08-25 15:57:42",
-                "direction": "↙",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.259833,
-                    23.027127
-                ]
-            },
-            "properties": {
-                "car_licence": "260-VL",
-                "caption": "永康里 中山北路108號",
-                "dt": "2026-08-25 15:57:50",
-                "direction": "↗",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.219482,
-                    22.978218
-                ]
-            },
-            "properties": {
-                "car_licence": "261-VL",
-                "caption": "台南市東區 崇明路",
-                "dt": "2026-08-25 15:57:46",
-                "direction": "↘",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.175477,
-                    23.021703
-                ]
-            },
-            "properties": {
-                "car_licence": "327-R3",
-                "caption": "台南市安南區 台17 安明路一段",
-                "dt": "2026-08-25 15:57:47",
-                "direction": "↖",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.1239,
-                    23.037888
-                ]
-            },
-            "properties": {
-                "car_licence": "360-N3",
-                "caption": "台南市安南區 顯草街三段1巷",
-                "dt": "2026-08-25 15:56:17",
-                "direction": "↗",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.229537,
-                    22.980768
-                ]
-            },
-            "properties": {
-                "car_licence": "401-US",
-                "caption": "臺南市東區 縣182 東門路三段",
-                "dt": "2026-08-25 15:57:48",
-                "direction": "↑",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.294922,
-                    23.246715
-                ]
-            },
-            "properties": {
-                "car_licence": "426-VG",
-                "caption": "台南市下營區 賀建村",
-                "dt": "2026-08-25 15:57:44",
-                "direction": "↗",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.234008,
-                    23.000322
-                ]
-            },
-            "properties": {
-                "car_licence": "430-UG",
-                "caption": "勝利里 勝利街30巷7弄",
-                "dt": "2026-08-25 15:57:41",
-                "direction": "↘",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.245033,
-                    23.011925
-                ]
-            },
-            "properties": {
-                "car_licence": "433-UG",
-                "caption": "台南市永康區 復華六街93巷",
-                "dt": "2026-08-25 15:57:47",
-                "direction": "↑",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.194595,
-                    22.937597
-                ]
-            },
-            "properties": {
-                "car_licence": "460-N3",
-                "caption": "台南市南區 萬年路580巷",
-                "dt": "2026-08-25 15:57:46",
-                "direction": "↙",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.194458,
-                    22.937763
-                ]
-            },
-            "properties": {
-                "car_licence": "462-N3",
-                "caption": "台南市南區 萬年路580巷",
-                "dt": "2026-08-25 15:57:49",
-                "direction": "↗",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.194358,
-                    22.93765
-                ]
-            },
-            "properties": {
-                "car_licence": "489-N3",
-                "caption": "台南市南區 省躬里",
-                "dt": "2026-08-25 15:44:21",
-                "direction": "→",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.200698,
-                    23.005867
-                ]
-            },
-            "properties": {
-                "car_licence": "490-N3",
-                "caption": "和順里 臨安路二段249巷67號",
-                "dt": "2026-08-25 15:57:40",
-                "direction": "↘",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.206802,
-                    23.043345
-                ]
-            },
-            "properties": {
-                "car_licence": "491-N3",
-                "caption": "台南市安南區 頂安街",
-                "dt": "2026-08-25 15:57:46",
-                "direction": "←",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.263442,
-                    23.233097
-                ]
-            },
-            "properties": {
-                "car_licence": "492-N3",
-                "caption": "營前里 中正南路103號",
-                "dt": "2026-08-25 15:57:44",
-                "direction": "↘",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.294013,
-                    23.335042
-                ]
-            },
-            "properties": {
-                "car_licence": "495-N3",
-                "caption": "台南市新營區 護鎮里",
-                "dt": "2026-08-25 15:57:46",
-                "direction": "↘",
-                "status": "95",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.203528,
-                    23.010455
-                ]
-            },
-            "properties": {
-                "car_licence": "499-N3",
-                "caption": "台南市北區 育德二路",
-                "dt": "2026-08-25 15:57:40",
-                "direction": "↓",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.180335,
-                    22.933073
-                ]
-            },
-            "properties": {
-                "car_licence": "501-US",
-                "caption": "臺南市南區 灣裡路",
-                "dt": "2026-08-25 15:57:40",
-                "direction": "↓",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.211297,
-                    22.984088
-                ]
-            },
-            "properties": {
-                "car_licence": "503-US",
-                "caption": "台南市東區 大同路一段197巷",
-                "dt": "2026-08-25 15:57:50",
-                "direction": "←",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.194403,
-                    22.937223
-                ]
-            },
-            "properties": {
-                "car_licence": "506-US",
-                "caption": "台南市南區 省躬里",
-                "dt": "2026-08-25 15:56:03",
-                "direction": "↘",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.194382,
-                    22.938057
-                ]
-            },
-            "properties": {
-                "car_licence": "507-US",
-                "caption": "台南市南區 萬年路580巷",
-                "dt": "2026-08-25 15:31:51",
-                "direction": "↗",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.221107,
-                    22.982207
-                ]
-            },
-            "properties": {
-                "car_licence": "522-N3",
-                "caption": "台南市東區 崇善路",
-                "dt": "2026-08-25 15:57:47",
-                "direction": "↖",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.205292,
-                    23.012445
-                ]
-            },
-            "properties": {
-                "car_licence": "523-N3",
-                "caption": "台南市北區 文成路",
-                "dt": "2026-08-25 15:57:49",
-                "direction": "←",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.194305,
-                    22.937867
-                ]
-            },
-            "properties": {
-                "car_licence": "526-N3",
-                "caption": "台南市南區 省躬里",
-                "dt": "2026-08-25 15:57:44",
-                "direction": "↖",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.10324,
-                    23.046805
-                ]
-            },
-            "properties": {
-                "car_licence": "527-US",
-                "caption": "台南市安南區 安清路二段",
-                "dt": "2026-08-25 15:57:47",
-                "direction": "→",
-                "status": "71",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.194267,
-                    22.937822
-                ]
-            },
-            "properties": {
-                "car_licence": "532-US",
-                "caption": "台南市南區 省躬里",
-                "dt": "2026-08-25 15:57:38",
-                "direction": "↙",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.237303,
-                    22.961673
-                ]
-            },
-            "properties": {
-                "car_licence": "547-US",
-                "caption": "台南市東區 德高里",
-                "dt": "2026-08-25 15:57:48",
-                "direction": "↖",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.193305,
-                    23.022952
-                ]
-            },
-            "properties": {
-                "car_licence": "550-US",
-                "caption": "台南市安南區 安寧街79巷",
-                "dt": "2026-08-25 15:57:47",
-                "direction": "↘",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.205768,
-                    22.991757
-                ]
-            },
-            "properties": {
-                "car_licence": "613-Y5",
-                "caption": "永華里 開山路17號",
-                "dt": "2026-08-25 15:57:52",
-                "direction": "↖",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.074153,
-                    23.044708
-                ]
-            },
-            "properties": {
-                "car_licence": "615-Y5",
-                "caption": "城西焚化廠",
-                "dt": "2026-08-25 19:37:55",
-                "direction": "↖",
-                "status": "96",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.191268,
-                    22.999603
-                ]
-            },
-            "properties": {
-                "car_licence": "662-Y5",
-                "caption": "藥王里 臨安路一段與大新街47巷口",
-                "dt": "2026-08-25 15:57:51",
-                "direction": "↗",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.227438,
-                    22.964017
-                ]
-            },
-            "properties": {
-                "car_licence": "691-US",
-                "caption": "台南市東區 崇德路",
-                "dt": "2026-08-25 15:57:34",
-                "direction": "↑",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.222832,
-                    22.974185
-                ]
-            },
-            "properties": {
-                "car_licence": "693-US",
-                "caption": "台南市東區 台1 中華東路三段",
-                "dt": "2026-08-25 15:56:03",
-                "direction": "↗",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.187272,
-                    23.008707
-                ]
-            },
-            "properties": {
-                "car_licence": "768-N3",
-                "caption": "台南市北區 武聖路",
-                "dt": "2026-08-25 15:57:40",
-                "direction": "↘",
-                "status": "95",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.082007,
-                    23.045958
-                ]
-            },
-            "properties": {
-                "car_licence": "769-N3",
-                "caption": "台南市南區 城西里",
-                "dt": "2026-08-25 15:57:35",
-                "direction": "↙",
-                "status": "71",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.194657,
-                    22.937707
-                ]
-            },
-            "properties": {
-                "car_licence": "770-N3",
-                "caption": "台南市南區 萬年路580巷",
-                "dt": "2026-08-25 15:57:49",
-                "direction": "↙",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.205368,
-                    23.031163
-                ]
-            },
-            "properties": {
-                "car_licence": "771-N3",
-                "caption": "安西里 安通三街31號",
-                "dt": "2026-08-25 15:57:38",
-                "direction": "↑",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.190055,
-                    23.032047
-                ]
-            },
-            "properties": {
-                "car_licence": "772-N3",
-                "caption": "理想里 海佃路二段118巷口",
-                "dt": "2026-08-25 15:57:38",
-                "direction": "↓",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.202797,
-                    23.040823
-                ]
-            },
-            "properties": {
-                "car_licence": "773-N3",
-                "caption": "台南市安南區 北安路三段145巷",
-                "dt": "2026-08-25 15:57:46",
-                "direction": "↓",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.213568,
-                    23.04168
-                ]
-            },
-            "properties": {
-                "car_licence": "775-N3",
-                "caption": "新順里 興安路110號前",
-                "dt": "2026-08-25 15:57:37",
-                "direction": "↖",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.202948,
-                    23.026635
-                ]
-            },
-            "properties": {
-                "car_licence": "776-N3",
-                "caption": "溪東里 府安路五段11巷59弄37號前",
-                "dt": "2026-08-25 15:57:44",
-                "direction": "↗",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.20774,
-                    23.063988
-                ]
-            },
-            "properties": {
-                "car_licence": "777-N3",
-                "caption": "台南市安南區 長和街四段2巷",
-                "dt": "2026-08-25 15:57:47",
-                "direction": "↘",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.172653,
-                    23.147417
-                ]
-            },
-            "properties": {
-                "car_licence": "780-N3",
-                "caption": "臺南市佳里區 南37",
-                "dt": "2026-08-25 15:57:44",
-                "direction": "↑",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.305,
-                    22.949603
-                ]
-            },
-            "properties": {
-                "car_licence": "801-N3",
-                "caption": "台南市歸仁區 台86 17.0公里 台南－關廟快速公路",
-                "dt": "2026-08-25 15:57:52",
-                "direction": "↗",
-                "status": "96",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.17521,
-                    22.993255
-                ]
-            },
-            "properties": {
-                "car_licence": "916-BS",
-                "caption": "華平里 華平路483號",
-                "dt": "2026-08-25 15:57:31",
-                "direction": "↖",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.233657,
-                    22.971222
-                ]
-            },
-            "properties": {
-                "car_licence": "957-T5",
-                "caption": "仁和里 仁和路111巷18號",
-                "dt": "2026-08-25 15:57:44",
-                "direction": "→",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.254898,
-                    22.970268
-                ]
-            },
-            "properties": {
-                "car_licence": "AAQ-007",
-                "caption": "台南市仁德區 仁義一街",
-                "dt": "2026-08-25 15:57:41",
-                "direction": "↖",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.255905,
-                    22.992348
-                ]
-            },
-            "properties": {
-                "car_licence": "AAQ-009",
-                "caption": "臺南市仁德區 永大路一段",
-                "dt": "2026-08-25 15:57:51",
-                "direction": "↙",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.249382,
-                    23.233268
-                ]
-            },
-            "properties": {
-                "car_licence": "AAQ-057",
-                "caption": "臺南市下營區 縣174",
-                "dt": "2026-08-25 15:57:38",
-                "direction": "←",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.293922,
-                    23.335033
+                    120.293862,
+                    23.33498
                 ]
             },
             "properties": {
                 "car_licence": "AAQ-067",
                 "caption": "台南市新營區 護鎮里",
-                "dt": "2026-08-25 15:57:43",
+                "dt": "2026-08-25 15:59:13",
                 "direction": "←",
                 "status": "95",
                 "cartype": "N"
@@ -1176,16 +24,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.234062,
-                    22.992258
+                    120.234618,
+                    22.997742
                 ]
             },
             "properties": {
                 "car_licence": "AAQ-083",
                 "caption": "台南市東區 台1 中華東路一段",
-                "dt": "2026-08-25 15:57:46",
+                "dt": "2026-08-25 15:59:16",
                 "direction": "↑",
-                "status": "90",
+                "status": "0",
                 "cartype": "N"
             }
         },
@@ -1194,15 +42,15 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.217848,
-                    22.987198
+                    120.217042,
+                    22.986948
                 ]
             },
             "properties": {
                 "car_licence": "AAQ-085",
-                "caption": "中西區 東門路一段267巷口",
-                "dt": "2026-08-25 15:57:49",
-                "direction": "↖",
+                "caption": "龍山區 東門路一段320號（糧食局）",
+                "dt": "2026-08-25 15:59:19",
+                "direction": "↘",
                 "status": "90",
                 "cartype": "N"
             }
@@ -1212,16 +60,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.224143,
-                    22.919493
+                    120.224868,
+                    22.918598
                 ]
             },
             "properties": {
                 "car_licence": "AAQ-086",
-                "caption": "台南市仁德區 二行一路153巷",
-                "dt": "2026-08-25 15:57:43",
-                "direction": "↘",
-                "status": "0",
+                "caption": "臺南市仁德區 南155 二行一路",
+                "dt": "2026-08-25 15:59:13",
+                "direction": "↓",
+                "status": "90",
                 "cartype": "N"
             }
         },
@@ -1230,16 +78,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.205027,
-                    22.99678
+                    120.20541,
+                    22.995812
                 ]
             },
             "properties": {
                 "car_licence": "KEA-1001",
-                "caption": "台南市中西區 中成路",
-                "dt": "2026-08-25 15:57:42",
-                "direction": "↓",
-                "status": "0",
+                "caption": "赤嵌里 民族路二段213號旁",
+                "dt": "2026-08-25 15:59:12",
+                "direction": "↘",
+                "status": "90",
                 "cartype": "N"
             }
         },
@@ -1248,16 +96,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.193163,
-                    23.001208
+                    120.193265,
+                    23.001302
                 ]
             },
             "properties": {
                 "car_licence": "KEA-1003",
-                "caption": "兌悅里 臨安路一段201號與和美街口",
-                "dt": "2026-08-25 15:57:37",
+                "caption": "兌悅里 臨安路一段235號",
+                "dt": "2026-08-25 15:59:07",
                 "direction": "↗",
-                "status": "0",
+                "status": "90",
                 "cartype": "N"
             }
         },
@@ -1266,14 +114,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.188972,
-                    23.006428
+                    120.188973,
+                    23.00642
                 ]
             },
             "properties": {
                 "car_licence": "KEA-1005",
                 "caption": "光賢里 武聖路197巷10弄9號",
-                "dt": "2026-08-25 15:57:35",
+                "dt": "2026-08-25 15:59:05",
                 "direction": "↘",
                 "status": "90",
                 "cartype": "N"
@@ -1284,14 +132,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.175365,
-                    23.021763
+                    120.173173,
+                    23.024137
                 ]
             },
             "properties": {
                 "car_licence": "KEA-1006",
-                "caption": "台南市安南區 台17 安明路一段",
-                "dt": "2026-08-25 15:57:47",
+                "caption": "台南市安南區 台17 安明路二段",
+                "dt": "2026-08-25 15:59:17",
                 "direction": "↖",
                 "status": "0",
                 "cartype": "N"
@@ -1302,16 +150,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.205023,
-                    23.027685
+                    120.204032,
+                    23.029552
                 ]
             },
             "properties": {
                 "car_licence": "KEB-5937",
-                "caption": "台南市安南區 北安路二段",
-                "dt": "2026-08-25 15:57:38",
-                "direction": "↖",
-                "status": "90",
+                "caption": "臺南市安南區 安通路五段",
+                "dt": "2026-08-25 15:59:08",
+                "direction": "←",
+                "status": "0",
                 "cartype": "N"
             }
         },
@@ -1320,14 +168,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.304373,
-                    22.948553
+                    120.30442,
+                    22.94849
                 ]
             },
             "properties": {
                 "car_licence": "KED-6832",
                 "caption": "台南市歸仁區 台86 17.0公里 台南－關廟快速公路",
-                "dt": "2026-08-25 15:57:46",
+                "dt": "2026-08-25 15:59:16",
                 "direction": "↙",
                 "status": "95",
                 "cartype": "N"
@@ -1339,13 +187,13 @@
                 "type": "Point",
                 "coordinates": [
                     120.248695,
-                    23.204737
+                    23.20478
                 ]
             },
             "properties": {
                 "car_licence": "KEF-1523",
                 "caption": "台南市麻豆區 北勢里",
-                "dt": "2026-08-25 15:57:36",
+                "dt": "2026-08-25 15:59:06",
                 "direction": "↑",
                 "status": "95",
                 "cartype": "N"
@@ -1356,51 +204,15 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.187103,
-                    23.020317
+                    120.185952,
+                    23.019495
                 ]
             },
             "properties": {
                 "car_licence": "KEH-0539",
-                "caption": "幸福里 府安路六段103巷99弄口",
-                "dt": "2026-08-25 15:56:05",
-                "direction": "↑",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.483398,
-                    23.342033
-                ]
-            },
-            "properties": {
-                "car_licence": "KEH-0551",
-                "caption": "臺南市白河區 縣172",
-                "dt": "2026-08-25 15:57:53",
+                "caption": "海南里 府安路六段103巷75弄",
+                "dt": "2026-08-25 15:59:20",
                 "direction": "↘",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.192352,
-                    23.163548
-                ]
-            },
-            "properties": {
-                "car_licence": "KEH-1569",
-                "caption": "台南市佳里區 民安里",
-                "dt": "2026-08-25 15:57:40",
-                "direction": "↙",
                 "status": "90",
                 "cartype": "N"
             }
@@ -1410,32 +222,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.352517,
-                    22.97174
+                    120.493208,
+                    23.340875
                 ]
             },
             "properties": {
-                "car_licence": "KEH-2065",
-                "caption": "臺南市關廟區 南169",
-                "dt": "2026-08-25 15:57:48",
-                "direction": "↗",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.131438,
-                    23.061212
-                ]
-            },
-            "properties": {
-                "car_licence": "KEH-2070",
-                "caption": "臺南市南區 市2-1 安中路六段",
-                "dt": "2026-08-25 15:57:36",
+                "car_licence": "KEH-0551",
+                "caption": "臺南市白河區 縣172",
+                "dt": "2026-08-25 15:59:23",
                 "direction": "→",
                 "status": "0",
                 "cartype": "N"
@@ -1446,14 +240,68 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.239037,
-                    23.019558
+                    120.192017,
+                    23.162505
+                ]
+            },
+            "properties": {
+                "car_licence": "KEH-1569",
+                "caption": "台南市佳里區 民安里",
+                "dt": "2026-08-25 15:59:10",
+                "direction": "↓",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.357223,
+                    22.973662
+                ]
+            },
+            "properties": {
+                "car_licence": "KEH-2065",
+                "caption": "臺南市關廟區 南169-2",
+                "dt": "2026-08-25 15:59:18",
+                "direction": "↗",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.133705,
+                    23.060818
+                ]
+            },
+            "properties": {
+                "car_licence": "KEH-2070",
+                "caption": "臺南市南區 市2-1 安中路六段",
+                "dt": "2026-08-25 15:59:21",
+                "direction": "↓",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.239058,
+                    23.01956
                 ]
             },
             "properties": {
                 "car_licence": "KEH-2071",
                 "caption": "台南市永康區 東橋二街",
-                "dt": "2026-08-25 15:57:23",
+                "dt": "2026-08-25 15:58:53",
                 "direction": "↑",
                 "status": "95",
                 "cartype": "N"
@@ -1464,16 +312,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.242867,
-                    22.982462
+                    120.242797,
+                    22.982513
                 ]
             },
             "properties": {
                 "car_licence": "KEH-2072",
                 "caption": "台南市東區 裕文路",
-                "dt": "2026-08-25 15:57:36",
+                "dt": "2026-08-25 15:59:06",
                 "direction": "↘",
-                "status": "90",
+                "status": "0",
                 "cartype": "N"
             }
         },
@@ -1500,16 +348,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.265213,
-                    23.000943
+                    120.26828,
+                    23.000915
                 ]
             },
             "properties": {
                 "car_licence": "KEH-6509",
-                "caption": "南灣里 南興路112巷105號",
-                "dt": "2026-08-25 15:57:40",
-                "direction": "→",
-                "status": "0",
+                "caption": "台南市永康區 民族路145巷",
+                "dt": "2026-08-25 15:59:10",
+                "direction": "↗",
+                "status": "71",
                 "cartype": "N"
             }
         },
@@ -1518,14 +366,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.343795,
-                    22.966557
+                    120.343872,
+                    22.966393
                 ]
             },
             "properties": {
                 "car_licence": "KEJ-6793",
                 "caption": "台南市關廟區 國3 359公里 福爾摩莎高速公路",
-                "dt": "2026-08-25 15:57:42",
+                "dt": "2026-08-25 15:59:12",
                 "direction": "↖",
                 "status": "90",
                 "cartype": "N"
@@ -1536,14 +384,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.257102,
-                    23.02269
+                    120.257148,
+                    23.022672
                 ]
             },
             "properties": {
                 "car_licence": "KEJ-6795",
                 "caption": "台南市永康區 永平街",
-                "dt": "2026-08-25 15:57:47",
+                "dt": "2026-08-25 15:59:17",
                 "direction": "↘",
                 "status": "90",
                 "cartype": "N"
@@ -1554,14 +402,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.200322,
+                    120.200317,
                     22.994173
                 ]
             },
             "properties": {
                 "car_licence": "KEL-2895",
                 "caption": "台南市中西區 民生路一段",
-                "dt": "2026-08-25 15:57:23",
+                "dt": "2026-08-25 15:59:23",
                 "direction": "↖",
                 "status": "90",
                 "cartype": "N"
@@ -1572,33 +420,15 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.216157,
-                    22.981733
+                    120.215942,
+                    22.981782
                 ]
             },
             "properties": {
                 "car_licence": "KEN-2897",
-                "caption": "台南市東區 崇明路",
-                "dt": "2026-08-25 15:57:49",
+                "caption": "臺南市東區 崇明路",
+                "dt": "2026-08-25 15:59:19",
                 "direction": "↖",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.435462,
-                    23.33616
-                ]
-            },
-            "properties": {
-                "car_licence": "KEN-3017",
-                "caption": "台南市白河區 國3 313公里 福爾摩莎高速公路",
-                "dt": "2026-08-25 15:57:40",
-                "direction": "↑",
                 "status": "0",
                 "cartype": "N"
             }
@@ -1608,14 +438,32 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.293823,
-                    23.334937
+                    120.434928,
+                    23.343158
+                ]
+            },
+            "properties": {
+                "car_licence": "KEN-3017",
+                "caption": "台南市白河區 河東里",
+                "dt": "2026-08-25 15:59:10",
+                "direction": "↖",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.293847,
+                    23.334917
                 ]
             },
             "properties": {
                 "car_licence": "KEN-3063",
                 "caption": "台南市新營區 護鎮里",
-                "dt": "2026-08-25 15:57:28",
+                "dt": "2026-08-25 15:58:58",
                 "direction": "←",
                 "status": "95",
                 "cartype": "N"
@@ -1626,14 +474,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.27449,
-                    23.233488
+                    120.274482,
+                    23.23347
                 ]
             },
             "properties": {
                 "car_licence": "KEN-3065",
                 "caption": "新興里 昭鴻裕農街370號",
-                "dt": "2026-08-25 15:57:45",
+                "dt": "2026-08-25 15:59:15",
                 "direction": "←",
                 "status": "90",
                 "cartype": "N"
@@ -1645,13 +493,13 @@
                 "type": "Point",
                 "coordinates": [
                     120.271385,
-                    22.91431
+                    22.914257
                 ]
             },
             "properties": {
                 "car_licence": "KEN-3200",
                 "caption": "臺南市歸仁區 南149 中正南路三段",
-                "dt": "2026-08-25 15:57:46",
+                "dt": "2026-08-25 15:59:16",
                 "direction": "↑",
                 "status": "90",
                 "cartype": "N"
@@ -1662,15 +510,15 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.247328,
-                    22.998662
+                    120.246353,
+                    22.999917
                 ]
             },
             "properties": {
                 "car_licence": "KEN-3201",
-                "caption": "臺南市永康區 縣180 復興路",
-                "dt": "2026-08-25 15:57:48",
-                "direction": "←",
+                "caption": "台南市永康區 復國路55巷",
+                "dt": "2026-08-25 15:59:18",
+                "direction": "↑",
                 "status": "0",
                 "cartype": "N"
             }
@@ -1699,13 +547,13 @@
                 "type": "Point",
                 "coordinates": [
                     120.227698,
-                    22.972265
+                    22.972258
                 ]
             },
             "properties": {
                 "car_licence": "KEP-0272",
                 "caption": "臺南市東區 崇德路",
-                "dt": "2026-08-25 15:57:46",
+                "dt": "2026-08-25 15:59:16",
                 "direction": "↖",
                 "status": "90",
                 "cartype": "N"
@@ -1716,32 +564,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.193717,
-                    22.938035
+                    120.184372,
+                    22.934862
                 ]
             },
             "properties": {
                 "car_licence": "KEP-0273",
-                "caption": "台南市南區 明興路925巷",
-                "dt": "2026-08-25 15:56:17",
-                "direction": "↖",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.228903,
-                    22.974177
-                ]
-            },
-            "properties": {
-                "car_licence": "KEP-3308",
-                "caption": "台南市東區 崇德八街",
-                "dt": "2026-08-25 15:57:38",
+                "caption": "台南市南區 台86 3.0公里 台南－關廟快速公路",
+                "dt": "2026-08-25 15:59:17",
                 "direction": "←",
                 "status": "0",
                 "cartype": "N"
@@ -1752,14 +582,32 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.304557,
-                    22.949165
+                    120.226585,
+                    22.974748
+                ]
+            },
+            "properties": {
+                "car_licence": "KEP-3308",
+                "caption": "台南市東區 崇德路",
+                "dt": "2026-08-25 15:59:08",
+                "direction": "↖",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.304657,
+                    22.949197
                 ]
             },
             "properties": {
                 "car_licence": "KEP-3603",
                 "caption": "台南市歸仁區 台86 17.0公里 台南－關廟快速公路",
-                "dt": "2026-08-25 15:57:39",
+                "dt": "2026-08-25 15:59:09",
                 "direction": "↖",
                 "status": "95",
                 "cartype": "N"
@@ -1770,15 +618,15 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.170798,
-                    23.053632
+                    120.171218,
+                    23.054117
                 ]
             },
             "properties": {
                 "car_licence": "KEP-5851",
-                "caption": "台南市安南區 安中路四段290巷291弄",
-                "dt": "2026-08-25 15:57:44",
-                "direction": "↗",
+                "caption": "淵西里 安中路四段290巷325弄85號",
+                "dt": "2026-08-25 15:59:14",
+                "direction": "↘",
                 "status": "90",
                 "cartype": "N"
             }
@@ -1806,15 +654,15 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.251092,
-                    23.08878
+                    120.247778,
+                    23.105207
                 ]
             },
             "properties": {
                 "car_licence": "KEP-5896",
-                "caption": "台南市新市區 國1 315.5公里 台南系統交流道",
-                "dt": "2026-08-25 15:57:53",
-                "direction": "↑",
+                "caption": "台南市安定區 國1 313公里 中山高速公路",
+                "dt": "2026-08-25 15:59:23",
+                "direction": "↖",
                 "status": "0",
                 "cartype": "N"
             }
@@ -1824,14 +672,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.237463,
-                    22.961578
+                    120.237418,
+                    22.961612
                 ]
             },
             "properties": {
                 "car_licence": "KEP-5981",
                 "caption": "台南市東區 德高里",
-                "dt": "2026-08-25 15:57:41",
+                "dt": "2026-08-25 15:59:11",
                 "direction": "↗",
                 "status": "90",
                 "cartype": "N"
@@ -1860,16 +708,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.14192,
-                    23.075858
+                    120.434937,
+                    23.335823
                 ]
             },
             "properties": {
-                "car_licence": "KER-2113",
-                "caption": "學東里 慈興七街與慈興六街口",
-                "dt": "2026-08-25 15:57:32",
-                "direction": "↗",
-                "status": "0",
+                "car_licence": "KER-2093",
+                "caption": "台南市白河區 國3 313公里 福爾摩莎高速公路",
+                "dt": "2026-08-25 15:59:18",
+                "direction": "↙",
+                "status": "90",
                 "cartype": "N"
             }
         },
@@ -1878,14 +726,32 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.145628,
-                    23.049965
+                    120.143875,
+                    23.07593
+                ]
+            },
+            "properties": {
+                "car_licence": "KER-2113",
+                "caption": "台南市安南區 慈興六街",
+                "dt": "2026-08-25 15:59:17",
+                "direction": "→",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.135153,
+                    23.057595
                 ]
             },
             "properties": {
                 "car_licence": "KER-2156",
-                "caption": "台南市安南區 安明路三段",
-                "dt": "2026-08-25 15:57:29",
+                "caption": "台南市安南區 台17 安明路四段",
+                "dt": "2026-08-25 15:58:59",
                 "direction": "↖",
                 "status": "0",
                 "cartype": "N"
@@ -1896,14 +762,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.149672,
-                    23.047003
+                    120.134253,
+                    23.058463
                 ]
             },
             "properties": {
                 "car_licence": "KER-2159",
-                "caption": "台南市安南區 安明路三段",
-                "dt": "2026-08-25 15:56:16",
+                "caption": "台南市安南區 台17 安明路四段",
+                "dt": "2026-08-25 15:59:16",
                 "direction": "↖",
                 "status": "90",
                 "cartype": "N"
@@ -1914,15 +780,15 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.177505,
-                    23.180927
+                    120.17073,
+                    23.182318
                 ]
             },
             "properties": {
                 "car_licence": "KER-2160",
-                "caption": "台南市佳里區 海澄里",
-                "dt": "2026-08-25 15:57:51",
-                "direction": "←",
+                "caption": "臺南市佳里區 南28",
+                "dt": "2026-08-25 15:59:21",
+                "direction": "↖",
                 "status": "0",
                 "cartype": "N"
             }
@@ -1933,13 +799,13 @@
                 "type": "Point",
                 "coordinates": [
                     120.259208,
-                    22.969278
+                    22.969307
                 ]
             },
             "properties": {
                 "car_licence": "KER-2163",
                 "caption": "仁義里 仁義路222號(聖人骨科斜對面)",
-                "dt": "2026-08-25 15:57:39",
+                "dt": "2026-08-25 15:59:09",
                 "direction": "↑",
                 "status": "90",
                 "cartype": "N"
@@ -1950,14 +816,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.194527,
-                    22.937867
+                    120.194458,
+                    22.937858
                 ]
             },
             "properties": {
                 "car_licence": "KER-2691",
                 "caption": "台南市南區 萬年路580巷",
-                "dt": "2026-08-25 15:57:38",
+                "dt": "2026-08-25 15:59:08",
                 "direction": "↘",
                 "status": "95",
                 "cartype": "N"
@@ -1968,14 +834,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.19416,
-                    22.937267
+                    120.194107,
+                    22.937193
                 ]
             },
             "properties": {
                 "car_licence": "KER-3275",
                 "caption": "台南市南區 省躬里",
-                "dt": "2026-08-25 15:57:36",
+                "dt": "2026-08-25 15:59:06",
                 "direction": "↑",
                 "status": "95",
                 "cartype": "N"
@@ -2004,33 +870,15 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.18354,
-                    23.037137
+                    120.183525,
+                    23.03618
                 ]
             },
             "properties": {
                 "car_licence": "KER-3591",
-                "caption": "台南市安南區 海環街205巷",
-                "dt": "2026-08-25 15:57:48",
-                "direction": "↘",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.237303,
-                    22.961717
-                ]
-            },
-            "properties": {
-                "car_licence": "KER-3593",
-                "caption": "台南市東區 德高里",
-                "dt": "2026-08-25 15:57:42",
-                "direction": "↗",
+                "caption": "台南市安南區 海環街205巷51弄",
+                "dt": "2026-08-25 15:59:18",
+                "direction": "↓",
                 "status": "0",
                 "cartype": "N"
             }
@@ -2040,15 +888,33 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.304862,
-                    22.950113
+                    120.237418,
+                    22.962243
+                ]
+            },
+            "properties": {
+                "car_licence": "KER-3593",
+                "caption": "台南市東區 仁和路",
+                "dt": "2026-08-25 15:59:12",
+                "direction": "↖",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.304633,
+                    22.94923
                 ]
             },
             "properties": {
                 "car_licence": "KER-3682",
-                "caption": "台南市歸仁區 台86 17.5公里 台南－關廟快速公路",
-                "dt": "2026-08-25 15:57:46",
-                "direction": "↖",
+                "caption": "台南市歸仁區 台86 17.0公里 台南－關廟快速公路",
+                "dt": "2026-08-25 15:59:16",
+                "direction": "↓",
                 "status": "96",
                 "cartype": "N"
             }
@@ -2058,15 +924,15 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.122115,
-                    23.049628
+                    120.104758,
+                    23.04693
                 ]
             },
             "properties": {
                 "car_licence": "KER-3690",
-                "caption": "台南市南區 城南里",
-                "dt": "2026-08-25 15:57:54",
-                "direction": "↙",
+                "caption": "台南市南區 城西里",
+                "dt": "2026-08-25 15:59:24",
+                "direction": "←",
                 "status": "71",
                 "cartype": "N"
             }
@@ -2076,16 +942,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.133215,
-                    23.04372
+                    120.13742,
+                    23.050462
                 ]
             },
             "properties": {
                 "car_licence": "KER-3691",
-                "caption": "臺南市南區 市3 北汕尾三路",
-                "dt": "2026-08-25 15:57:50",
+                "caption": "台南市安南區 北汕尾三路",
+                "dt": "2026-08-25 15:59:20",
                 "direction": "↗",
-                "status": "0",
+                "status": "90",
                 "cartype": "N"
             }
         },
@@ -2094,14 +960,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.230583,
-                    22.961925
+                    120.23059,
+                    22.961883
                 ]
             },
             "properties": {
                 "car_licence": "KER-3716",
                 "caption": "大智里 德東街101號路口",
-                "dt": "2026-08-25 15:57:43",
+                "dt": "2026-08-25 15:59:13",
                 "direction": "↓",
                 "status": "90",
                 "cartype": "N"
@@ -2112,14 +978,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.236243,
-                    22.988737
+                    120.236207,
+                    22.988752
                 ]
             },
             "properties": {
                 "car_licence": "KER-3717",
                 "caption": "臺南市東區 市南10 裕農路",
-                "dt": "2026-08-25 15:57:39",
+                "dt": "2026-08-25 15:58:39",
                 "direction": "→",
                 "status": "90",
                 "cartype": "N"
@@ -2130,14 +996,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.250015,
-                    22.943963
+                    120.248855,
+                    22.94069
                 ]
             },
             "properties": {
                 "car_licence": "KER-3726",
-                "caption": "台南市仁德區 國1 330.7公里 仁德系統交流道",
-                "dt": "2026-08-25 15:57:36",
+                "caption": "上崙里 中正路一段778號(774巷口)",
+                "dt": "2026-08-25 15:59:06",
                 "direction": "↙",
                 "status": "90",
                 "cartype": "N"
@@ -2148,16 +1014,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.246727,
-                    23.021015
+                    120.249388,
+                    23.022088
                 ]
             },
             "properties": {
                 "car_licence": "KER-3730",
-                "caption": "台南市永康區 台20 中山南路",
-                "dt": "2026-08-25 15:57:39",
+                "caption": "台南市永康區 國1 322公里 中山高速公路",
+                "dt": "2026-08-25 15:59:09",
                 "direction": "↗",
-                "status": "0",
+                "status": "90",
                 "cartype": "N"
             }
         },
@@ -2166,16 +1032,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.239768,
-                    23.007292
+                    120.23986,
+                    23.006372
                 ]
             },
             "properties": {
                 "car_licence": "KER-3731",
-                "caption": "中興里 中興街71號",
-                "dt": "2026-08-25 15:57:52",
+                "caption": "中興里 中興街34號",
+                "dt": "2026-08-25 15:59:22",
                 "direction": "↓",
-                "status": "0",
+                "status": "90",
                 "cartype": "N"
             }
         },
@@ -2184,16 +1050,34 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.32302,
-                    23.360203
+                    120.243522,
+                    23.048935
+                ]
+            },
+            "properties": {
+                "car_licence": "KER-3760",
+                "caption": "台南市永康區 三民里",
+                "dt": "2026-08-25 15:59:14",
+                "direction": "↑",
+                "status": "96",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.329605,
+                    23.366247
                 ]
             },
             "properties": {
                 "car_licence": "KET-3003",
-                "caption": "臺南市後壁區 南83",
-                "dt": "2026-08-25 15:57:39",
+                "caption": "臺南市後壁區 南85",
+                "dt": "2026-08-25 15:59:09",
                 "direction": "↗",
-                "status": "0",
+                "status": "90",
                 "cartype": "N"
             }
         },
@@ -2202,14 +1086,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.304702,
-                    22.94951
+                    120.304663,
+                    22.949487
                 ]
             },
             "properties": {
                 "car_licence": "KET-3006",
                 "caption": "台南市歸仁區 台86 17.0公里 台南－關廟快速公路",
-                "dt": "2026-08-25 15:57:42",
+                "dt": "2026-08-25 15:59:12",
                 "direction": "↙",
                 "status": "95",
                 "cartype": "N"
@@ -2220,32 +1104,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.256347,
-                    22.999642
+                    120.202193,
+                    23.012223
                 ]
             },
             "properties": {
-                "car_licence": "KET-3008",
-                "caption": "臺南市永康區 縣180 大灣路",
-                "dt": "2026-08-25 15:57:40",
-                "direction": "→",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.273307,
-                    23.053295
-                ]
-            },
-            "properties": {
-                "car_licence": "KET-3291",
-                "caption": "台南市永康區 王行東路",
-                "dt": "2026-08-25 15:57:43",
+                "car_licence": "010-N3",
+                "caption": "台南市北區 和緯路二段",
+                "dt": "2026-08-25 15:59:06",
                 "direction": "↙",
                 "status": "0",
                 "cartype": "N"
@@ -2256,14 +1122,194 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.312272,
-                    23.344897
+                    120.119705,
+                    23.058295
                 ]
             },
             "properties": {
-                "car_licence": "KET-3318",
-                "caption": "台南市後壁區 竹新村",
-                "dt": "2026-08-25 15:57:49",
+                "car_licence": "012-N3",
+                "caption": "臺南市南區 市2 城西街二段",
+                "dt": "2026-08-25 15:59:21",
+                "direction": "↙",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.187447,
+                    23.023477
+                ]
+            },
+            "properties": {
+                "car_licence": "013-N3",
+                "caption": "海佃里 國安街156巷48號",
+                "dt": "2026-08-25 15:59:15",
+                "direction": "↑",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.300582,
+                    23.073758
+                ]
+            },
+            "properties": {
+                "car_licence": "036-UT",
+                "caption": "台南市新市區 台1 中山路",
+                "dt": "2026-08-25 15:58:59",
+                "direction": "↗",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.273552,
+                    23.237322
+                ]
+            },
+            "properties": {
+                "car_licence": "082-UT",
+                "caption": "台南市下營區 台19甲 中興南路",
+                "dt": "2026-08-25 15:59:04",
+                "direction": "↗",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.170037,
+                    23.17838
+                ]
+            },
+            "properties": {
+                "car_licence": "089-UT",
+                "caption": "台南市佳里區 海澄里",
+                "dt": "2026-08-25 15:44:22",
+                "direction": "→",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.306128,
+                    23.330383
+                ]
+            },
+            "properties": {
+                "car_licence": "095-UT",
+                "caption": "臺南市新營區 南74 建國路",
+                "dt": "2026-08-25 15:59:11",
+                "direction": "←",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.335572,
+                    23.029105
+                ]
+            },
+            "properties": {
+                "car_licence": "106-UT",
+                "caption": "台南市新化區 中興路104巷",
+                "dt": "2026-08-25 15:59:08",
+                "direction": "↑",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.19477,
+                    23.009642
+                ]
+            },
+            "properties": {
+                "car_licence": "130-N3",
+                "caption": "台南市北區 和緯路三段",
+                "dt": "2026-08-25 15:59:15",
+                "direction": "→",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.229758,
+                    23.019672
+                ]
+            },
+            "properties": {
+                "car_licence": "180-UT",
+                "caption": "台南市永康區 大橋一街139巷44弄",
+                "dt": "2026-08-25 15:59:20",
+                "direction": "↗",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.25415,
+                    22.964883
+                ]
+            },
+            "properties": {
+                "car_licence": "212-UW",
+                "caption": "台南市仁德區 中正路二段892巷",
+                "dt": "2026-08-25 15:59:13",
+                "direction": "↓",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.325287,
+                    23.340323
+                ]
+            },
+            "properties": {
+                "car_licence": "215-UW",
+                "caption": "臺南市後壁區 南78",
+                "dt": "2026-08-25 15:59:20",
                 "direction": "↘",
                 "status": "0",
                 "cartype": "N"
@@ -2274,14 +1320,248 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.210623,
-                    23.01697
+                    120.26435,
+                    23.016487
                 ]
             },
             "properties": {
-                "car_licence": "KET-3319",
-                "caption": "台南市北區 北安路一段94巷1弄",
-                "dt": "2026-08-25 15:57:43",
+                "car_licence": "217-UW",
+                "caption": "北興里 大同街425巷1弄8號",
+                "dt": "2026-08-25 15:59:19",
+                "direction": "↘",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.23069,
+                    22.927965
+                ]
+            },
+            "properties": {
+                "car_licence": "219-UW",
+                "caption": "台南市仁德區 保安村",
+                "dt": "2026-08-25 15:59:20",
+                "direction": "↗",
+                "status": "95",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.247147,
+                    22.997462
+                ]
+            },
+            "properties": {
+                "car_licence": "220-UW",
+                "caption": "台南市永康區 建國里",
+                "dt": "2026-08-25 15:59:06",
+                "direction": "→",
+                "status": "95",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.332787,
+                    23.079983
+                ]
+            },
+            "properties": {
+                "car_licence": "250-UT",
+                "caption": "台南市新市區 潭頂村",
+                "dt": "2026-08-25 15:59:04",
+                "direction": "←",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.183608,
+                    23.049547
+                ]
+            },
+            "properties": {
+                "car_licence": "259-VL",
+                "caption": "溪心里 功安四街與仁安八街口",
+                "dt": "2026-08-25 15:59:12",
+                "direction": "↑",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.2602,
+                    23.027325
+                ]
+            },
+            "properties": {
+                "car_licence": "260-VL",
+                "caption": "台南市永康區 台20 中山北路",
+                "dt": "2026-08-25 15:59:20",
+                "direction": "↗",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.221627,
+                    22.975982
+                ]
+            },
+            "properties": {
+                "car_licence": "261-VL",
+                "caption": "台南市東區 崇明路",
+                "dt": "2026-08-25 15:59:16",
+                "direction": "↘",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.173497,
+                    23.023845
+                ]
+            },
+            "properties": {
+                "car_licence": "327-R3",
+                "caption": "台南市安南區 台17 安明路二段",
+                "dt": "2026-08-25 15:59:17",
+                "direction": "↖",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.125335,
+                    23.040172
+                ]
+            },
+            "properties": {
+                "car_licence": "360-N3",
+                "caption": "台南市安南區 媽祖宮五街",
+                "dt": "2026-08-25 15:59:17",
+                "direction": "↗",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.231833,
+                    22.983995
+                ]
+            },
+            "properties": {
+                "car_licence": "401-US",
+                "caption": "台南市東區 台1 中華東路二段",
+                "dt": "2026-08-25 15:59:18",
+                "direction": "↗",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.295798,
+                    23.248623
+                ]
+            },
+            "properties": {
+                "car_licence": "426-VG",
+                "caption": "台南市下營區 賀建村",
+                "dt": "2026-08-25 15:59:14",
+                "direction": "←",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.233298,
+                    23.000443
+                ]
+            },
+            "properties": {
+                "car_licence": "430-UG",
+                "caption": "台南市永康區 勝利里",
+                "dt": "2026-08-25 15:59:11",
+                "direction": "↖",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.245277,
+                    23.012365
+                ]
+            },
+            "properties": {
+                "car_licence": "433-UG",
+                "caption": "復國里 復華六街95號",
+                "dt": "2026-08-25 15:59:17",
+                "direction": "→",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.19458,
+                    22.937603
+                ]
+            },
+            "properties": {
+                "car_licence": "460-N3",
+                "caption": "台南市南區 萬年路580巷",
+                "dt": "2026-08-25 15:59:16",
                 "direction": "↙",
                 "status": "90",
                 "cartype": "N"
@@ -2292,14 +1572,770 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.218893,
-                    23.052082
+                    120.194458,
+                    22.937808
+                ]
+            },
+            "properties": {
+                "car_licence": "462-N3",
+                "caption": "台南市南區 萬年路580巷",
+                "dt": "2026-08-25 15:59:19",
+                "direction": "↓",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.194358,
+                    22.93765
+                ]
+            },
+            "properties": {
+                "car_licence": "489-N3",
+                "caption": "台南市南區 省躬里",
+                "dt": "2026-08-25 15:44:21",
+                "direction": "→",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.200843,
+                    23.005608
+                ]
+            },
+            "properties": {
+                "car_licence": "490-N3",
+                "caption": "和順里 民德路105巷30號",
+                "dt": "2026-08-25 15:59:10",
+                "direction": "↗",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.206275,
+                    23.04328
+                ]
+            },
+            "properties": {
+                "car_licence": "491-N3",
+                "caption": "台南市安南區 頂安街",
+                "dt": "2026-08-25 15:59:16",
+                "direction": "↙",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.262452,
+                    23.231737
+                ]
+            },
+            "properties": {
+                "car_licence": "492-N3",
+                "caption": "下營里 衛生所下營區中山路二段137號",
+                "dt": "2026-08-25 15:59:14",
+                "direction": "↙",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.29409,
+                    23.335058
+                ]
+            },
+            "properties": {
+                "car_licence": "495-N3",
+                "caption": "台南市新營區 護鎮里",
+                "dt": "2026-08-25 15:59:16",
+                "direction": "↘",
+                "status": "95",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.203543,
+                    23.009673
+                ]
+            },
+            "properties": {
+                "car_licence": "499-N3",
+                "caption": "台南市北區 育德二路",
+                "dt": "2026-08-25 15:59:10",
+                "direction": "↓",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.182075,
+                    22.933113
+                ]
+            },
+            "properties": {
+                "car_licence": "501-US",
+                "caption": "台南市南區 灣裡路61巷",
+                "dt": "2026-08-25 15:59:10",
+                "direction": "↗",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.211372,
+                    22.987328
+                ]
+            },
+            "properties": {
+                "car_licence": "503-US",
+                "caption": "台南市東區 府東街",
+                "dt": "2026-08-25 15:59:20",
+                "direction": "↗",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.194313,
+                    22.937992
+                ]
+            },
+            "properties": {
+                "car_licence": "506-US",
+                "caption": "台南市南區 明興路925巷",
+                "dt": "2026-08-25 15:59:03",
+                "direction": "↖",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.194382,
+                    22.938057
+                ]
+            },
+            "properties": {
+                "car_licence": "507-US",
+                "caption": "台南市南區 萬年路580巷",
+                "dt": "2026-08-25 15:31:51",
+                "direction": "↗",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.220618,
+                    22.982547
+                ]
+            },
+            "properties": {
+                "car_licence": "522-N3",
+                "caption": "台南市東區 崇善路",
+                "dt": "2026-08-25 15:59:17",
+                "direction": "↖",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.201972,
+                    23.01227
+                ]
+            },
+            "properties": {
+                "car_licence": "523-N3",
+                "caption": "台南市北區 和緯路二段",
+                "dt": "2026-08-25 15:59:04",
+                "direction": "↙",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.194305,
+                    22.937873
+                ]
+            },
+            "properties": {
+                "car_licence": "526-N3",
+                "caption": "台南市南區 省躬里",
+                "dt": "2026-08-25 15:59:14",
+                "direction": "↖",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.113845,
+                    23.046927
+                ]
+            },
+            "properties": {
+                "car_licence": "527-US",
+                "caption": "台南市安南區 安清路二段",
+                "dt": "2026-08-25 15:58:47",
+                "direction": "→",
+                "status": "71",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.194305,
+                    22.937867
+                ]
+            },
+            "properties": {
+                "car_licence": "532-US",
+                "caption": "台南市南區 省躬里",
+                "dt": "2026-08-25 15:59:08",
+                "direction": "↙",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.237373,
+                    22.961725
+                ]
+            },
+            "properties": {
+                "car_licence": "547-US",
+                "caption": "台南市東區 德高里",
+                "dt": "2026-08-25 15:59:18",
+                "direction": "↖",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.193328,
+                    23.022612
+                ]
+            },
+            "properties": {
+                "car_licence": "550-US",
+                "caption": "台南市安南區 安寧街65巷",
+                "dt": "2026-08-25 15:59:17",
+                "direction": "↘",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.20576,
+                    22.992358
+                ]
+            },
+            "properties": {
+                "car_licence": "613-Y5",
+                "caption": "城隍里 青年路9號",
+                "dt": "2026-08-25 15:59:22",
+                "direction": "↘",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.074153,
+                    23.044708
+                ]
+            },
+            "properties": {
+                "car_licence": "615-Y5",
+                "caption": "城西焚化廠",
+                "dt": "2026-08-25 19:37:55",
+                "direction": "↖",
+                "status": "96",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.191275,
+                    22.999602
+                ]
+            },
+            "properties": {
+                "car_licence": "662-Y5",
+                "caption": "藥王里 臨安路一段與大新街47巷口",
+                "dt": "2026-08-25 15:59:21",
+                "direction": "↗",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.218827,
+                    22.964852
+                ]
+            },
+            "properties": {
+                "car_licence": "691-US",
+                "caption": "臺南市東區 市11-1 生產路",
+                "dt": "2026-08-25 15:59:19",
+                "direction": "←",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.217108,
+                    22.980455
+                ]
+            },
+            "properties": {
+                "car_licence": "693-US",
+                "caption": "台南市東區 崇明路",
+                "dt": "2026-08-25 15:59:18",
+                "direction": "↖",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.187172,
+                    23.009
+                ]
+            },
+            "properties": {
+                "car_licence": "768-N3",
+                "caption": "臺南市北區 武聖路",
+                "dt": "2026-08-25 15:59:10",
+                "direction": "↘",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.194648,
+                    22.937702
+                ]
+            },
+            "properties": {
+                "car_licence": "770-N3",
+                "caption": "台南市南區 萬年路580巷",
+                "dt": "2026-08-25 15:59:19",
+                "direction": "↙",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.205497,
+                    23.03172
+                ]
+            },
+            "properties": {
+                "car_licence": "771-N3",
+                "caption": "台南市安南區 安通三街",
+                "dt": "2026-08-25 15:59:08",
+                "direction": "→",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.191352,
+                    23.031218
+                ]
+            },
+            "properties": {
+                "car_licence": "772-N3",
+                "caption": "大安里 大安街26巷口",
+                "dt": "2026-08-25 15:59:08",
+                "direction": "↗",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.202362,
+                    23.038907
+                ]
+            },
+            "properties": {
+                "car_licence": "773-N3",
+                "caption": "梅花里 安中路一段499號",
+                "dt": "2026-08-25 15:59:16",
+                "direction": "↓",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.212722,
+                    23.0419
+                ]
+            },
+            "properties": {
+                "car_licence": "775-N3",
+                "caption": "新順里 興安路115號前",
+                "dt": "2026-08-25 15:59:07",
+                "direction": "↖",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.202927,
+                    23.026935
+                ]
+            },
+            "properties": {
+                "car_licence": "776-N3",
+                "caption": "溪東里 府安路五段11巷59弄37號前",
+                "dt": "2026-08-25 15:59:14",
+                "direction": "↑",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.207855,
+                    23.063792
+                ]
+            },
+            "properties": {
+                "car_licence": "777-N3",
+                "caption": "台南市安南區 長和路四段231巷",
+                "dt": "2026-08-25 15:59:17",
+                "direction": "↘",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.172378,
+                    23.147158
+                ]
+            },
+            "properties": {
+                "car_licence": "780-N3",
+                "caption": "臺南市佳里區 南37",
+                "dt": "2026-08-25 15:59:14",
+                "direction": "↙",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.305,
+                    22.949603
+                ]
+            },
+            "properties": {
+                "car_licence": "801-N3",
+                "caption": "台南市歸仁區 台86 17.0公里 台南－關廟快速公路",
+                "dt": "2026-08-25 15:59:22",
+                "direction": "↗",
+                "status": "96",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.174822,
+                    22.993297
+                ]
+            },
+            "properties": {
+                "car_licence": "916-BS",
+                "caption": "華平里 平通路400號",
+                "dt": "2026-08-25 15:59:01",
+                "direction": "←",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.233833,
+                    22.971183
+                ]
+            },
+            "properties": {
+                "car_licence": "957-T5",
+                "caption": "仁和里 仁和路111巷18號",
+                "dt": "2026-08-25 15:59:14",
+                "direction": "→",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.254097,
+                    22.97034
+                ]
+            },
+            "properties": {
+                "car_licence": "AAQ-007",
+                "caption": "台南市仁德區 仁義一街",
+                "dt": "2026-08-25 15:59:11",
+                "direction": "←",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.255248,
+                    22.991593
+                ]
+            },
+            "properties": {
+                "car_licence": "AAQ-009",
+                "caption": "臺南市仁德區 市南10 太子路",
+                "dt": "2026-08-25 15:59:21",
+                "direction": "↖",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.246208,
+                    23.227497
+                ]
+            },
+            "properties": {
+                "car_licence": "AAQ-057",
+                "caption": "台南市下營區 環營南路二段",
+                "dt": "2026-08-25 15:59:08",
+                "direction": "↘",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.257048,
+                    22.999758
+                ]
+            },
+            "properties": {
+                "car_licence": "KET-3008",
+                "caption": "崑山里 大灣路759號",
+                "dt": "2026-08-25 15:59:10",
+                "direction": "↗",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.271553,
+                    23.053618
+                ]
+            },
+            "properties": {
+                "car_licence": "KET-3291",
+                "caption": "台南市永康區 台1 中正北路",
+                "dt": "2026-08-25 15:59:13",
+                "direction": "↖",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.316597,
+                    23.346452
+                ]
+            },
+            "properties": {
+                "car_licence": "KET-3318",
+                "caption": "臺南市後壁區 南78",
+                "dt": "2026-08-25 15:59:19",
+                "direction": "↗",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.209717,
+                    23.017302
+                ]
+            },
+            "properties": {
+                "car_licence": "KET-3319",
+                "caption": "成功里 北安路1段136號",
+                "dt": "2026-08-25 15:59:13",
+                "direction": "↗",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.218682,
+                    23.054215
                 ]
             },
             "properties": {
                 "car_licence": "KET-3320",
-                "caption": "安順里 安和路四段78號前",
-                "dt": "2026-08-25 15:57:39",
+                "caption": "台南市安南區 台19 安和路四段",
+                "dt": "2026-08-25 15:59:09",
                 "direction": "↖",
                 "status": "90",
                 "cartype": "N"
@@ -2311,14 +2347,14 @@
                 "type": "Point",
                 "coordinates": [
                     120.244773,
-                    22.936203
+                    22.936758
                 ]
             },
             "properties": {
                 "car_licence": "KET-3325",
-                "caption": "台南市仁德區 田厝三街",
-                "dt": "2026-08-25 15:57:50",
-                "direction": "↗",
+                "caption": "文賢 田厝三街93巷32號\\n(迴轉)",
+                "dt": "2026-08-25 15:59:20",
+                "direction": "←",
                 "status": "90",
                 "cartype": "N"
             }
@@ -2328,15 +2364,15 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.240058,
-                    22.958108
+                    120.239792,
+                    22.957413
                 ]
             },
             "properties": {
                 "car_licence": "KET-3326",
-                "caption": "台南市仁德區 成功村",
-                "dt": "2026-08-25 15:57:45",
-                "direction": "↙",
+                "caption": "後壁里 文華路二段1280號",
+                "dt": "2026-08-25 15:59:15",
+                "direction": "↗",
                 "status": "0",
                 "cartype": "N"
             }
@@ -2346,33 +2382,15 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.289452,
-                    23.023212
+                    120.289398,
+                    23.02907
                 ]
             },
             "properties": {
                 "car_licence": "KET-3332",
                 "caption": "臺南市新化區 台39",
-                "dt": "2026-08-25 15:57:41",
+                "dt": "2026-08-25 15:59:11",
                 "direction": "↑",
-                "status": "90",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.252075,
-                    23.048112
-                ]
-            },
-            "properties": {
-                "car_licence": "KET-3367",
-                "caption": "台南市永康區 國1 319公里 中山高速公路",
-                "dt": "2026-08-25 15:57:45",
-                "direction": "↓",
                 "status": "0",
                 "cartype": "N"
             }
@@ -2382,15 +2400,33 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.177162,
-                    23.067948
+                    120.245377,
+                    23.046385
+                ]
+            },
+            "properties": {
+                "car_licence": "KET-3367",
+                "caption": "台南市永康區 鹽行里",
+                "dt": "2026-08-25 15:59:15",
+                "direction": "←",
+                "status": "0",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.176658,
+                    23.067382
                 ]
             },
             "properties": {
                 "car_licence": "KET-3370",
-                "caption": "佃東里 公學路四段54巷46號",
-                "dt": "2026-08-25 15:57:41",
-                "direction": "↓",
+                "caption": "佃東里 公學路四段88之2號",
+                "dt": "2026-08-25 15:59:26",
+                "direction": "↙",
                 "status": "90",
                 "cartype": "N"
             }
@@ -2418,14 +2454,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.23542,
-                    23.005997
+                    120.234252,
+                    23.007927
                 ]
             },
             "properties": {
                 "car_licence": "KET-3373",
                 "caption": "台南市永康區 台1 中華路",
-                "dt": "2026-08-25 15:57:50",
+                "dt": "2026-08-25 15:59:20",
                 "direction": "↖",
                 "status": "0",
                 "cartype": "N"
@@ -2436,16 +2472,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.150405,
-                    23.16293
+                    120.138258,
+                    23.160235
                 ]
             },
             "properties": {
                 "car_licence": "KEV-0201",
-                "caption": "臺南市七股區 南29",
-                "dt": "2026-08-25 15:57:42",
-                "direction": "↓",
-                "status": "0",
+                "caption": "臺南市七股區 南32",
+                "dt": "2026-08-25 15:59:12",
+                "direction": "↙",
+                "status": "71",
                 "cartype": "N"
             }
         },
@@ -2454,16 +2490,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.181412,
-                    22.991038
+                    120.180938,
+                    22.991875
                 ]
             },
             "properties": {
                 "car_licence": "KEV-0981",
-                "caption": "台南市安平區 建平九街",
-                "dt": "2026-08-25 15:57:38",
+                "caption": "台南市安平區 建平九街60巷",
+                "dt": "2026-08-25 15:59:08",
                 "direction": "↑",
-                "status": "90",
+                "status": "0",
                 "cartype": "N"
             }
         },
@@ -2472,50 +2508,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.177573,
-                    22.987788
+                    120.177927,
+                    22.987638
                 ]
             },
             "properties": {
                 "car_licence": "KEV-0983",
-                "caption": "台南市安平區 建平五街132巷",
-                "dt": "2026-08-25 15:57:47",
-                "direction": "↗",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.17173,
-                    22.997352
-                ]
-            },
-            "properties": {
-                "car_licence": "KEV-0993",
-                "caption": "台南市安平區 國平路",
-                "dt": "2026-08-25 15:57:52",
-                "direction": "↖",
-                "status": "0",
-                "cartype": "N"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.23748,
-                    22.97425
-                ]
-            },
-            "properties": {
-                "car_licence": "KEV-8061",
-                "caption": "台南市東區 自由路二段175巷",
-                "dt": "2026-08-25 15:57:36",
+                "caption": "國平里 文平路與建平五街口",
+                "dt": "2026-08-25 15:59:17",
                 "direction": "↑",
                 "status": "90",
                 "cartype": "N"
@@ -2526,16 +2526,52 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.186347,
-                    23.186412
+                    120.169745,
+                    22.998332
+                ]
+            },
+            "properties": {
+                "car_licence": "KEV-0993",
+                "caption": "臺南市南區 市8 安平路",
+                "dt": "2026-08-25 15:59:22",
+                "direction": "↑",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.237427,
+                    22.975687
+                ]
+            },
+            "properties": {
+                "car_licence": "KEV-8061",
+                "caption": "臺南市東區 縣182 東門路三段",
+                "dt": "2026-08-25 15:59:06",
+                "direction": "↑",
+                "status": "90",
+                "cartype": "N"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.184417,
+                    23.182482
                 ]
             },
             "properties": {
                 "car_licence": "KEV-8062",
                 "caption": "台南市佳里區 台19 中央公路",
-                "dt": "2026-08-25 15:57:45",
+                "dt": "2026-08-25 15:59:15",
                 "direction": "↙",
-                "status": "0",
+                "status": "90",
                 "cartype": "N"
             }
         },
@@ -2544,14 +2580,14 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.226218,
-                    23.01096
+                    120.226318,
+                    23.010952
                 ]
             },
             "properties": {
                 "car_licence": "KEV-8063",
                 "caption": "台南市北區 開元路442巷",
-                "dt": "2026-08-25 15:57:44",
+                "dt": "2026-08-25 15:59:14",
                 "direction": "↘",
                 "status": "90",
                 "cartype": "N"
@@ -2562,16 +2598,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    120.232987,
-                    22.977582
+                    120.231132,
+                    22.98007
                 ]
             },
             "properties": {
                 "car_licence": "KEW-0217",
-                "caption": "台南市東區 文化路",
-                "dt": "2026-08-25 15:57:39",
-                "direction": "↗",
-                "status": "0",
+                "caption": "自強里 東門路三段37巷11號",
+                "dt": "2026-08-25 15:59:09",
+                "direction": "↖",
+                "status": "90",
                 "cartype": "N"
             }
         },
@@ -2587,7 +2623,7 @@
             "properties": {
                 "car_licence": "KEW-0239",
                 "caption": "台南市歸仁區 台86 17.0公里 台南－關廟快速公路",
-                "dt": "2026-08-25 15:57:47",
+                "dt": "2026-08-25 15:59:17",
                 "direction": "↑",
                 "status": "95",
                 "cartype": "N"
